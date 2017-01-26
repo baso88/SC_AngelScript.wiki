@@ -11,19 +11,12 @@ See the [Code Comments](#code-comments) section or the [example script](http://w
 ### [](#contents)Contents:
 
 *   [Beam Effects](#beam-effects)  
-
 *   [Explosions & Simple Sprite Effects](#explosions--simple-sprite-effects)  
-
 *   [Sprite-based Particle Effects](#sprite-based-particle-effects)  
-
 *   [Quake-style Effects](#quake-style-effects)  
-
 *   [Gibs & Other Model Effects](#gibs--other-model-effects)  
-
 *   [Tracer Effects](#tracer-effects)  
-
 *   [Decals](#decals)  
-
 *   [Miscellaneous](#miscellaneous)  
 
 ## [](#beam-effects)Beam Effects
@@ -33,7 +26,7 @@ See the [Code Comments](#code-comments) section or the [example script](http://w
 | [TE_BEAMPOINTS](/baso88/SC_AngelScript/wiki/TE_BEAMPOINTS) ![](https://camo.githubusercontent.com/bc6a026dbcfeb67e9858b6be17e8f0d7d28d0c60/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d504f494e54532e474946) | [TE_BEAMENTPOINT](/baso88/SC_AngelScript/wiki/TE_BEAMENTPOINT) ![](https://camo.githubusercontent.com/bbb6a4c39a0cd3adc46058a05cf89f4918ccd8a4/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d454e54504f494e542e474946) |
 | [TE_BEAMENTS](/baso88/SC_AngelScript/wiki/TE_BEAMENTS) ![](https://camo.githubusercontent.com/fea7113e9910a684f736050cece1527bd50421de/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d454e54532e474946) | [TE_BEAMDISK](/baso88/SC_AngelScript/wiki/TE_BEAMDISK) ![](https://camo.githubusercontent.com/9d17e2bb9fe2caa6fc9c1bb1e076b297096b964a/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d4449534b2e474946) |
 | [TE_BEAMCYLINDER](/baso88/SC_AngelScript/wiki/TE_BEAMCYLINDER) ![](https://camo.githubusercontent.com/006d1e02d8a08e9891d4626b988a56a0953aae24/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d43594c494e4445522e474946) | [TE_BEAMTORUS](/baso88/SC_AngelScript/wiki/TE_BEAMTORUS) ![](https://camo.githubusercontent.com/2a2d84fb3d02b3364c26ad6a23ee3cb91c810983/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d544f5255532e474946) |
-| [TE_BEAMRING](/baso88/SC_AngelScript/wiki/TE_BEAMRING) ![](https://camo.githubusercontent.com/df087e3aa96672449f1ed182d9bd0e008b794f19/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d52494e472e474946) | [TE_LIGHTNING](/baso88/SC_AngelScript/wiki/TE_LIGHTNING) ??? |
+| [TE_BEAMRING](/baso88/SC_AngelScript/wiki/TE_BEAMRING) ![](https://camo.githubusercontent.com/df087e3aa96672449f1ed182d9bd0e008b794f19/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d52494e472e474946) | [TE_LIGHTNING](/baso88/SC_AngelScript/wiki/TE_LIGHTNING) |
 | [TE_BEAMSPRITE](/baso88/SC_AngelScript/wiki/TE_BEAMSPRITE) ![](https://camo.githubusercontent.com/58bf3844b3fc0864a53d2fc982dcab4356c58a3b/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d5350524954452e474946) | [TE_BEAMFOLLOW](/baso88/SC_AngelScript/wiki/TE_BEAMFOLLOW) ![](https://camo.githubusercontent.com/9aa3a5b4598b34458104e1cab47b1cb65a4e0ffd/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4245414d464f4c4c4f572e474946) |
 | [TE_KILLBEAM](/baso88/SC_AngelScript/wiki/TE_KILLBEAM) |
 
