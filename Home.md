@@ -2,6 +2,10 @@ Welcome to the Sven Co-op Angelscript wiki!
 
 This wiki contains documentation, tutorials and samples for use with Sven Co-op's Angelscript API.
 
+The content of this wiki is based on Solokiller's SC Angelscript wiki.
+Special thanks to R4to0 for retrieving snapshots of all the individual HTML pages from Google Cache.
+**Notice:** Some of the wiki pages are not fully restored yet. Some of the provided information may be out of date or incomplete.
+
 Please consult the [Angelscript manual](http://www.angelcode.com/angelscript/sdk/docs/manual/doc_script.html) before starting with Angelscript, as it covers many topics and features.
 
 Some tutorials that cover Angelscript itself are available [here](http://angelscript.pbworks.com/w/page/100522576/Tutorials).
