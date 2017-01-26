@@ -22,7 +22,7 @@ API documentation is available here.
 
 <tr>
 
-<td>[Script Fundamentals](/baso88/SC_AngelScript/wiki/Script-Fundamentals)</td>
+<td> [Script Fundamentals](/baso88/SC_AngelScript/wiki/Script-Fundamentals) </td>
 
 <td>Covers some fundamental aspects of writing scripts for Sven Co-op</td>
 
