@@ -13,38 +13,10 @@ A single global instance exists:
 
 ### [](#properties)Properties
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Property</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>IReflectionGroup Engine</td>
-
-<td>Engine group.</td>
-
-</tr>
-
-<tr>
-
-<td>IReflectionGroup Module</td>
-
-<td>Module group.</td>
-
-</tr>
-
+| Property | Description |
+| --- | --- | --- |
+| IReflectionGroup Engine | Engine group. |
+| IReflectionGroup Module | Module group. |
 </tbody>
 
 </table>

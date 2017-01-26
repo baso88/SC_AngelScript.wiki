@@ -14,49 +14,11 @@ A single global instance exists:
 
 Create an entity by class name. Pass keyvalues in using the dictionary, if any. Keyvalues must be strings. The class name can be either one of the entities included with the game or a custom entity.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szClassName</td>
-
-<td>Class name of the entity to create.</td>
-
-</tr>
-
-<tr>
-
-<td>pDictionary</td>
-
-<td>Dictionary of keyvalues to initialize the entity with.</td>
-
-</tr>
-
-<tr>
-
-<td>fSpawn</td>
-
-<td>Whether or not to call DispatchSpawn on the entity.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szClassName | Class name of the entity to create. |
+| pDictionary | Dictionary of keyvalues to initialize the entity with. |
+| fSpawn | Whether or not to call DispatchSpawn on the entity. |
 
 Returns the entity on success, false otherwise.
 
@@ -66,65 +28,13 @@ Returns the entity on success, false otherwise.
 
 Creates an entity by class name.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szClassName</td>
-
-<td>Class name of the entity to create.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to place the entity.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Angles to set on the entity.</td>
-
-</tr>
-
-<tr>
-
-<td>fCreateAndDontSpawn</td>
-
-<td>If true, creates the entity but does not call DispatchSpawn on it.</td>
-
-</tr>
-
-<tr>
-
-<td>entOwner</td>
-
-<td>Entity that owns this entity.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szClassName | Class name of the entity to create. |
+| vecOrigin | Origin in the world to place the entity. |
+| vecAngles | Angles to set on the entity. |
+| fCreateAndDontSpawn | If true, creates the entity but does not call DispatchSpawn on it. |
+| entOwner | Entity that owns this entity. |
 
 Returns the entity on success, false otherwise.
 
@@ -134,49 +44,11 @@ Returns the entity on success, false otherwise.
 
 Creates a decal with the specified name. Creating a decal with no name will only work correctly if done at map spawn time.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szDecalName</td>
-
-<td>Name of the decal texture.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to place the decal.</td>
-
-</tr>
-
-<tr>
-
-<td>szTargetName</td>
-
-<td>If not empty, the decal will not be applied immediately, but instead will be applied when triggered.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szDecalName | Name of the decal texture. |
+| vecOrigin | Origin in the world to place the decal. |
+| szTargetName | If not empty, the decal will not be applied immediately, but instead will be applied when triggered. |
 
 #### [](#createsprite)CreateSprite
 
@@ -184,57 +56,12 @@ Creates a decal with the specified name. Creating a decal with no name will only
 
 Creates a sprite. flFrameRate must be set to a valid value to animate the sprite.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szSpriteName</td>
-
-<td>Name of the sprite file to use. Must be precached.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Location in the world to place the sprite at.</td>
-
-</tr>
-
-<tr>
-
-<td>fAnimated</td>
-
-<td>If true, the sprite is animated.</td>
-
-</tr>
-
-<tr>
-
-<td>flFrameRate</td>
-
-<td>Framerate for animated sprites.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szSpriteName | Name of the sprite file to use. Must be precached. |
+| vecOrigin | Location in the world to place the sprite at. |
+| fAnimated | If true, the sprite is animated. |
+| flFrameRate | Framerate for animated sprites. |
 
 Returns the sprite on success, null otherwise.
 
@@ -244,41 +71,10 @@ Returns the sprite on success, null otherwise.
 
 Creates a beam entity with the given sprite and width set.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szSpriteName</td>
-
-<td>Name of the sprite file to use. Must be precached.</td>
-
-</tr>
-
-<tr>
-
-<td>width</td>
-
-<td>Width of the beam in units.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szSpriteName | Name of the sprite file to use. Must be precached. |
+| width | Width of the beam in units. |
 
 Returns the beam on success, null otherwise.
 
@@ -288,65 +84,13 @@ Returns the beam on success, null otherwise.
 
 Creates an explosion.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecCenter</td>
-
-<td>Center point of the explosion.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Angles of the explosion entity.</td>
-
-</tr>
-
-<tr>
-
-<td>pOwner</td>
-
-<td>Owner of the explosion.</td>
-
-</tr>
-
-<tr>
-
-<td>iMagnitude</td>
-
-<td>Damage and radius of the explosion. Radius is 2.5 times the amount of damage.</td>
-
-</tr>
-
-<tr>
-
-<td>fDoDamage</td>
-
-<td>Whether to do damage or not. Explosions that deal no damage will be a visual effect only.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecCenter | Center point of the explosion. |
+| vecAngles | Angles of the explosion entity. |
+| pOwner | Owner of the explosion. |
+| iMagnitude | Damage and radius of the explosion. Radius is 2.5 times the amount of damage. |
+| fDoDamage | Whether to do damage or not. Explosions that deal no damage will be a visual effect only. |
 
 #### [](#createdisplacerportal)CreateDisplacerPortal
 
@@ -354,65 +98,13 @@ Creates an explosion.
 
 Creates a displacer portal.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world of the displacer portal.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the portal. Determines the direction and speed.</td>
-
-</tr>
-
-<tr>
-
-<td>pOwner</td>
-
-<td>Owner of the portal. Can be null.</td>
-
-</tr>
-
-<tr>
-
-<td>flDamage</td>
-
-<td>Damage to deal on touch and on detonation.</td>
-
-</tr>
-
-<tr>
-
-<td>flRadius</td>
-
-<td>Radius of the detonation.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world of the displacer portal. |
+| vecVelocity | Velocity of the portal. Determines the direction and speed. |
+| pOwner | Owner of the portal. Can be null. |
+| flDamage | Damage to deal on touch and on detonation. |
+| flRadius | Radius of the detonation. |
 
 Returns the portal entity on success, null otherwise.
 
@@ -422,49 +114,11 @@ Returns the portal entity on success, null otherwise.
 
 Creates an rpg rocket.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to place the rocket.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Angles of the rocket. Converted to a velocity.</td>
-
-</tr>
-
-<tr>
-
-<td>pOwner</td>
-
-<td>Owner of the rocket.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world to place the rocket. |
+| vecAngles | Angles of the rocket. Converted to a velocity. |
+| pOwner | Owner of the rocket. |
 
 Returns the rocket entity on success, null otherwise.
 
@@ -476,57 +130,12 @@ Creates an rpg rocket with custom velocity.
 
 Creates an rpg rocket.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to place the rocket.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Angles of the rocket.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the rocket.</td>
-
-</tr>
-
-<tr>
-
-<td>pOwner</td>
-
-<td>Owner of the rocket.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world to place the rocket. |
+| vecAngles | Angles of the rocket. |
+| vecVelocity | Velocity of the rocket. |
+| pOwner | Owner of the rocket. |
 
 Returns the rocket entity on success, null otherwise.
 
@@ -542,57 +151,12 @@ Creates a server side gib.
 
 Spawns a timed (hand) grenade.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevOwner</td>
-
-<td>Owner of the grenade.</td>
-
-</tr>
-
-<tr>
-
-<td>vecStart</td>
-
-<td>Origin in the world to place the grenade.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the grenade.</td>
-
-</tr>
-
-<tr>
-
-<td>flTime</td>
-
-<td>Time in seconds until explosion.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevOwner | Owner of the grenade. |
+| vecStart | Origin in the world to place the grenade. |
+| vecVelocity | Velocity of the grenade. |
+| flTime | Time in seconds until explosion. |
 
 Returns the grenade entity on success, null otherwise.
 
@@ -602,49 +166,11 @@ Returns the grenade entity on success, null otherwise.
 
 Spawns a contact (AR) grenade.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevOwner</td>
-
-<td>Owner of the grenade.</td>
-
-</tr>
-
-<tr>
-
-<td>vecStart</td>
-
-<td>Origin in the world to place the grenade.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the grenade.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevOwner | Owner of the grenade. |
+| vecStart | Origin in the world to place the grenade. |
+| vecVelocity | Velocity of the grenade. |
 
 Returns the grenade entity on success, null otherwise.
 
@@ -654,49 +180,11 @@ Returns the grenade entity on success, null otherwise.
 
 Spawns a mortar grenade.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevOwner</td>
-
-<td>Owner of the mortar.</td>
-
-</tr>
-
-<tr>
-
-<td>vecStart</td>
-
-<td>Origin in the world to place the mortar.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the mortar.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevOwner | Owner of the mortar. |
+| vecStart | Origin in the world to place the mortar. |
+| vecVelocity | Velocity of the mortar. |
 
 Returns the mortar entity on success, null otherwise.
 
@@ -706,49 +194,11 @@ Returns the mortar entity on success, null otherwise.
 
 Spawn a banana bomb.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevOwner</td>
-
-<td>Owner of the bomb.</td>
-
-</tr>
-
-<tr>
-
-<td>vecStart</td>
-
-<td>Origin in the world to place the bomb.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Velocity of the bomb.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevOwner | Owner of the bomb. |
+| vecStart | Origin in the world to place the bomb. |
+| vecVelocity | Velocity of the bomb. |
 
 Returns the bomb entity on success, null otherwise.
 
@@ -772,49 +222,11 @@ Spawns a head gib for the target victim.
 
 Spawns random gibs for the target victim.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevVictim</td>
-
-<td>Entity to spawn gibs for.</td>
-
-</tr>
-
-<tr>
-
-<td>cGibs</td>
-
-<td>Ignored.</td>
-
-</tr>
-
-<tr>
-
-<td>iHuman</td>
-
-<td>Whether the gibs should be human (1) or alien (0).</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevVictim | Entity to spawn gibs for. |
+| cGibs | Ignored. |
+| iHuman | Whether the gibs should be human (1) or alien (0). |
 
 #### [](#spawnstickygibs)SpawnStickyGibs
 
@@ -822,49 +234,11 @@ Spawns random gibs for the target victim.
 
 Spawns sticky gibs for the target victim.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pevVictim</td>
-
-<td>Entity to spawn gibs for.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to spawn the gibs at.</td>
-
-</tr>
-
-<tr>
-
-<td>cGibs</td>
-
-<td>Number of gibs to spawn.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pevVictim | Entity to spawn gibs for. |
+| vecOrigin | Origin in the world to spawn the gibs at. |
+| cGibs | Number of gibs to spawn. |
 
 #### [](#setorigin)SetOrigin
 
@@ -884,49 +258,11 @@ Sets the model of an entity. Also sets the entity's bounds (entvars_t::mins and 
 
 Sets the size of an entity.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pev</td>
-
-<td>Entity whose bounds will be set.</td>
-
-</tr>
-
-<tr>
-
-<td>vecMin</td>
-
-<td>Minimum bounds to set.</td>
-
-</tr>
-
-<tr>
-
-<td>vecMax</td>
-
-<td>Maximum bounds to set.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pev | Entity whose bounds will be set. |
+| vecMin | Minimum bounds to set. |
+| vecMax | Maximum bounds to set. |
 
 #### [](#findentityinsphere)FindEntityInSphere
 
@@ -934,65 +270,13 @@ Sets the size of an entity.
 
 Finds an entity in a sphere. You can optionally filter by keyvalue.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pStartEntity</td>
-
-<td>if null, finds the first entity in the given sphere. Otherwise, finds the next entity after the given entity that is in the sphere.</td>
-
-</tr>
-
-<tr>
-
-<td>vecCenter</td>
-
-<td>Sphere center.</td>
-
-</tr>
-
-<tr>
-
-<td>flRadius</td>
-
-<td>Sphere radius.</td>
-
-</tr>
-
-<tr>
-
-<td>szValue</td>
-
-<td>Value to filter by.</td>
-
-</tr>
-
-<tr>
-
-<td>szKeyword</td>
-
-<td>Key to filter by.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pStartEntity | if null, finds the first entity in the given sphere. Otherwise, finds the next entity after the given entity that is in the sphere. |
+| vecCenter | Sphere center. |
+| flRadius | Sphere radius. |
+| szValue | Value to filter by. |
+| szKeyword | Key to filter by. |
 
 Returns the next entity, or null.
 
@@ -1002,49 +286,11 @@ Returns the next entity, or null.
 
 Finds an entity based on a key value pair.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pStartEntity</td>
-
-<td>if null, finds the first entity that matches the keyvalue pair. Otherwise, finds the next entity after the given entity.</td>
-
-</tr>
-
-<tr>
-
-<td>szKeyword</td>
-
-<td>Key to filter by.</td>
-
-</tr>
-
-<tr>
-
-<td>szValue</td>
-
-<td>Value to filter by.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pStartEntity | if null, finds the first entity that matches the keyvalue pair. Otherwise, finds the next entity after the given entity. |
+| szKeyword | Key to filter by. |
+| szValue | Value to filter by. |
 
 Returns the next entity, or null.
 
@@ -1054,41 +300,10 @@ Returns the next entity, or null.
 
 Finds an entity by class name.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pStartEntity</td>
-
-<td>if null, finds the first entity with the given classname. Otherwise, finds the next entity after the given entity.</td>
-
-</tr>
-
-<tr>
-
-<td>name</td>
-
-<td>Classname to filter by.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pStartEntity | if null, finds the first entity with the given classname. Otherwise, finds the next entity after the given entity. |
+| name | Classname to filter by. |
 
 Returns the next entity, or null.
 
@@ -1098,41 +313,10 @@ Returns the next entity, or null.
 
 Finds an entity by target name.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pStartEntity</td>
-
-<td>if null, finds the first entity with the given targetname. Otherwise, finds the next entity after the given entity.</td>
-
-</tr>
-
-<tr>
-
-<td>name</td>
-
-<td>Targetname to filter by.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pStartEntity | if null, finds the first entity with the given targetname. Otherwise, finds the next entity after the given entity. |
+| name | Targetname to filter by. |
 
 Returns the next entity, or null.
 
@@ -1142,49 +326,11 @@ Returns the next entity, or null.
 
 Finds an entity by target name in a sphere.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szName</td>
-
-<td>Targetname to filter by.</td>
-
-</tr>
-
-<tr>
-
-<td>vecSrc</td>
-
-<td>Sphere center.</td>
-
-</tr>
-
-<tr>
-
-<td>flRadius</td>
-
-<td>Sphere radius.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szName | Targetname to filter by. |
+| vecSrc | Sphere center. |
+| flRadius | Sphere radius. |
 
 Returns the first entity it finds, or null.
 
@@ -1194,49 +340,11 @@ Returns the first entity it finds, or null.
 
 Finds monsters in a sphere.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pArray</td>
-
-<td>Array of entity handles. This array must be resized to the maximum number of entities you wish to find.</td>
-
-</tr>
-
-<tr>
-
-<td>vecCenter</td>
-
-<td>Sphere center.</td>
-
-</tr>
-
-<tr>
-
-<td>flRadius</td>
-
-<td>Sphere radius.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
+| vecCenter | Sphere center. |
+| flRadius | Sphere radius. |
 
 Returns the number of entities it found.
 
@@ -1246,57 +354,12 @@ Returns the number of entities it found.
 
 Finds entities in a box.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pArray</td>
-
-<td>Array of entity handles. This array must be resized to the maximum number of entities you wish to find.</td>
-
-</tr>
-
-<tr>
-
-<td>mins</td>
-
-<td>Minimum bounds.</td>
-
-</tr>
-
-<tr>
-
-<td>maxs</td>
-
-<td>Maximum bounds.</td>
-
-</tr>
-
-<tr>
-
-<td>flagMask</td>
-
-<td>Bit vector containing [EdictFlags](/baso88/SC_AngelScript/wiki/EdictFlags) constants. Ignored if 0, if an entity does not have any of the flags contained in this mask, it is not added to the list.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
+| mins | Minimum bounds. |
+| maxs | Maximum bounds. |
+| flagMask | Bit vector containing [EdictFlags](/baso88/SC_AngelScript/wiki/EdictFlags) constants. Ignored if 0, if an entity does not have any of the flags contained in this mask, it is not added to the list. |
 
 Returns the number of entities it found.
 
@@ -1306,49 +369,11 @@ Returns the number of entities it found.
 
 Finds targets in a box. Anything that could be a target for a monster, like clients, monsters, or brush entities are considered.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pArray</td>
-
-<td>Array of entity handles. This array must be resized to the maximum number of entities you wish to find.</td>
-
-</tr>
-
-<tr>
-
-<td>mins</td>
-
-<td>Minimum bounds.</td>
-
-</tr>
-
-<tr>
-
-<td>maxs</td>
-
-<td>Maximum bounds.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
+| mins | Minimum bounds. |
+| maxs | Maximum bounds. |
 
 Returns the number of entities it found.
 
@@ -1358,49 +383,11 @@ Returns the number of entities it found.
 
 Finds brush entities in a box.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pArray</td>
-
-<td>Array of entity handles. This array must be resized to the maximum number of entities you wish to find.</td>
-
-</tr>
-
-<tr>
-
-<td>mins</td>
-
-<td>Minimum bounds.</td>
-
-</tr>
-
-<tr>
-
-<td>maxs</td>
-
-<td>Maximum bounds.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
+| mins | Minimum bounds. |
+| maxs | Maximum bounds. |
 
 Returns the number of entities it found.
 
@@ -1424,49 +411,11 @@ Dispatches the passing of a key value pair to an entity.
 
 Handles the initialization of keyvalues located in the entity's entvars_t object.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>entity</td>
-
-<td>Entity to initialize a keyvalue for.</td>
-
-</tr>
-
-<tr>
-
-<td>szKeyName</td>
-
-<td>Key to initialize.</td>
-
-</tr>
-
-<tr>
-
-<td>szValue</td>
-
-<td>Value to initialize with.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| entity | Entity to initialize a keyvalue for. |
+| szKeyName | Key to initialize. |
+| szValue | Value to initialize with. |
 
 Returns true if the key existed and was initialized.
 
@@ -1496,73 +445,14 @@ Gets the entity instance based on an edict number.
 
 Triggers targets. If flDelay is nonzero, causes a temporary entity to be spawned to trigger the target at the given time. The temporary entity becomes the caller, not the entity passed in.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szTargetName</td>
-
-<td>Name of the target(s) to trigger.</td>
-
-</tr>
-
-<tr>
-
-<td>pActivator</td>
-
-<td>Activator to pass to the target(s).</td>
-
-</tr>
-
-<tr>
-
-<td>pCaller</td>
-
-<td>Current caller. If flDelay is 0, this will become the caller for the target(s).</td>
-
-</tr>
-
-<tr>
-
-<td>useType</td>
-
-<td>Use type to pass to the target(s).</td>
-
-</tr>
-
-<tr>
-
-<td>flValue</td>
-
-<td>Value to pass to the target(s).</td>
-
-</tr>
-
-<tr>
-
-<td>flDelay</td>
-
-<td>Delay before fire.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| szTargetName | Name of the target(s) to trigger. |
+| pActivator | Activator to pass to the target(s). |
+| pCaller | Current caller. If flDelay is 0, this will become the caller for the target(s). |
+| useType | Use type to pass to the target(s). |
+| flValue | Value to pass to the target(s). |
+| flDelay | Delay before fire. |
 
 #### [](#ismastertriggered)IsMasterTriggered
 
@@ -1600,65 +490,13 @@ Gets the edict for the given index.
 
 Tosses a brass shell from passed origin at passed velocity.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to place the shell at.</td>
-
-</tr>
-
-<tr>
-
-<td>vecVelocity</td>
-
-<td>Direction and speed of the shell.</td>
-
-</tr>
-
-<tr>
-
-<td>flRotation</td>
-
-<td>Initial yaw rotation.</td>
-
-</tr>
-
-<tr>
-
-<td>iModel</td>
-
-<td>Index of the model to use.</td>
-
-</tr>
-
-<tr>
-
-<td>soundtype</td>
-
-<td>Sound type to use. See the [TE_BOUNCE](/baso88/SC_AngelScript/wiki/TE_BOUNCE) enum.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world to place the shell at. |
+| vecVelocity | Direction and speed of the shell. |
+| flRotation | Initial yaw rotation. |
+| iModel | Index of the model to use. |
+| soundtype | Sound type to use. See the [TE_BOUNCE](/baso88/SC_AngelScript/wiki/TE_BOUNCE) enum. |
 
 #### [](#casttoscriptclass)CastToScriptClass
 

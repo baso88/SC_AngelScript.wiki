@@ -39,49 +39,11 @@ Each plugin has its own plugin block, which contains **2 required keyvalues**: *
 
 The **adminlevel** keyvalue is optional, and defines the **minimum admin level** required for players to use console commands and hooks that have the admin flag set, such as the ClientSay hook. You must choose one of these possible values:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Name</th>
-
-<th>Who can use commands</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>ADMIN_NO</td>
-
-<td>All players</td>
-
-</tr>
-
-<tr>
-
-<td>ADMIN_YES</td>
-
-<td>Only admins and the server owner</td>
-
-</tr>
-
-<tr>
-
-<td>ADMIN_OWNER</td>
-
-<td>Only the server owner</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Name | Who can use commands |
+| --- | --- | --- |
+| ADMIN_NO | All players |
+| ADMIN_YES | Only admins and the server owner |
+| ADMIN_OWNER | Only the server owner |
 
 The **concommandns** keyvalue is also optional, and defines the console command namespace used for plugin console commands (see [console command system documentation](/baso88/SC_AngelScript/wiki/ConCommandSystem)).
 
@@ -93,77 +55,13 @@ The list file also allows the use of single line commands that start with "//".
 
 There are a few console commands that apply to plugins:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Command name</th>
-
-<th>Purpose</th>
-
-<th>Admin only?</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>as_listplugins</td>
-
-<td>Shows a list of all plugins currently active on this server</td>
-
-<td>No</td>
-
-</tr>
-
-<tr>
-
-<td>as_reloadplugin</td>
-
-<td>Reloads a plugin that is in the list of plugins</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_reloadplugins</td>
-
-<td>Reloads all plugins from the plugin list file</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_removeplugin</td>
-
-<td>Removes a plugin from the plugin list</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_removeplugins</td>
-
-<td>Removes all plugins</td>
-
-<td>Yes</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Command name | Purpose | Admin only? |
+| --- | --- | --- |
+| as_listplugins | Shows a list of all plugins currently active on this server | No |
+| as_reloadplugin | Reloads a plugin that is in the list of plugins | Yes |
+| as_reloadplugins | Reloads all plugins from the plugin list file | Yes |
+| as_removeplugin | Removes a plugin from the plugin list | Yes |
+| as_removeplugins | Removes all plugins | Yes |
 
 ## [](#api-availability)API availability
 

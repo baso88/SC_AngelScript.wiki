@@ -2,54 +2,12 @@ The HUD enumeration is used by the [CPlayerFuncs::ClientPrint](/baso88/SC_AngelS
 
 The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/HUD.htm).
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Constant</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>HUD_PRINTNOTIFY</td>
-
-<td>Print to notify area. This is the upper left area of the screen.</td>
-
-</tr>
-
-<tr>
-
-<td>HUD_PRINTCONSOLE</td>
-
-<td>Print to the client's console.</td>
-
-</tr>
-
-<tr>
-
-<td>HUD_PRINTTALK</td>
-
-<td>Print to game chat.</td>
-
-</tr>
-
-<tr>
-
-<td>HUD_PRINTCENTER</td>
-
-<td>Print to center of screen.</td>
-
-</tr>
-
+| Constant | Description |
+| --- | --- | --- |
+| HUD_PRINTNOTIFY | Print to notify area. This is the upper left area of the screen. |
+| HUD_PRINTCONSOLE | Print to the client's console. |
+| HUD_PRINTTALK | Print to game chat. |
+| HUD_PRINTCENTER | Print to center of screen. |
 </tbody>
 
 </table>

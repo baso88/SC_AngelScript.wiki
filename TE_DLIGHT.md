@@ -4,77 +4,13 @@ A spherical dynamic light that fades over time.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>radius</td>
-
-<td>Radius of the light sphere (units * 10)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Light color</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display the light (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>decayRate</td>
-
-<td>Light fade speed</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| uint8 | radius | Radius of the light sphere (units * 10) |
+| Color | c | Light color |
+| uint8 | life | Time to display the light (seconds * 0.1) |
+| uint8 | decayRate | Light fade speed |
 
 ### [](#api-function)API Function
 

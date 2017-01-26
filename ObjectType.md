@@ -6,86 +6,16 @@ The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angels
 
 ### [](#methods)Methods
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Method</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>uint GetMethodCount() const</td>
-
-<td>Gets the number of methods this object type has.</td>
-
-</tr>
-
-<tr>
-
-<td>Method@ GetMethodByIndex(uint uiIndex) const</td>
-
-<td>Gets the method at the given index.</td>
-
-</tr>
-
-<tr>
-
-<td>Method@ GetMethod(const string& in szFunctionSignature)</td>
-
-<td>Gets a method by declaration.</td>
-
-</tr>
-
-<tr>
-
-<td>bool MethodExists(const string& in szFunctionSignature)</td>
-
-<td>Returns whether this object type has a method with the given signature.</td>
-
-</tr>
-
-<tr>
-
-<td>bool Equals(const ObjectType@ pObjectType) const</td>
-
-<td>Returns whether the given object type is identical to this one.</td>
-
-</tr>
-
-<tr>
-
-<td>bool IsCompatible(const ObjectType@ pObjectType) const</td>
-
-<td>Returns whether the given object type is compatible with this one.</td>
-
-</tr>
-
-<tr>
-
-<td>bool DerivesFrom(const string& in szName) const</td>
-
-<td>Returns whether this object derives from the given type.</td>
-
-</tr>
-
-<tr>
-
-<td>bool DerivesFrom(const ObjectType@ pObjectType) const</td>
-
-<td>Returns whether this object derives from the given type.</td>
-
-</tr>
-
+| Method | Description |
+| --- | --- | --- |
+| uint GetMethodCount() const | Gets the number of methods this object type has. |
+| Method@ GetMethodByIndex(uint uiIndex) const | Gets the method at the given index. |
+| Method@ GetMethod(const string& in szFunctionSignature) | Gets a method by declaration. |
+| bool MethodExists(const string& in szFunctionSignature) | Returns whether this object type has a method with the given signature. |
+| bool Equals(const ObjectType@ pObjectType) const | Returns whether the given object type is identical to this one. |
+| bool IsCompatible(const ObjectType@ pObjectType) const | Returns whether the given object type is compatible with this one. |
+| bool DerivesFrom(const string& in szName) const | Returns whether this object derives from the given type. |
+| bool DerivesFrom(const ObjectType@ pObjectType) const | Returns whether this object derives from the given type. |
 </tbody>
 
 </table>

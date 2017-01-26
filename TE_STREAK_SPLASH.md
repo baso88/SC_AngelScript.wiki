@@ -4,87 +4,14 @@ Shoots multiple tracers in some direction, affected by gravity.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>dir</td>
-
-<td>Direction of the tracers</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>color</td>
-
-<td>Tracer color (index in [Engine Pallete #2](Temporary-Entities#engine-pallete-2))</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>count</td>
-
-<td>Number of tracers to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>speed</td>
-
-<td>Initial tracer speed</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>speedNoise</td>
-
-<td>Amount to randomize speed and direction</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| Vector | dir | Direction of the tracers |
+| uint8 | color | Tracer color (index in [Engine Pallete #2](Temporary-Entities#engine-pallete-2)) |
+| uint16 | count | Number of tracers to spawn |
+| uint16 | speed | Initial tracer speed |
+| uint16 | speedNoise | Amount to randomize speed and direction |
 
 ### [](#api-function)API Function
 

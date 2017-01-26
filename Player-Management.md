@@ -32,33 +32,9 @@ This plugin uses a configuration file, located in ./Config, named PlayerManageme
 
 The following cfg commands are available:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Name and arguments</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>prefix <custom prefix></td>
-
-<td>Specifies a custom prefix for commands to use. Must not contain whitespace characters.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Name and arguments | Description |
+| --- | --- | --- |
+| prefix <custom prefix> | Specifies a custom prefix for commands to use. Must not contain whitespace characters. |
 
 ## [](#notes)Notes
 

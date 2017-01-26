@@ -4,67 +4,12 @@ Ejects several small clumps of colored particles.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Sarting position for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>dir</td>
-
-<td>Direction of the stream</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>color</td>
-
-<td>Particle color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1))</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>speed</td>
-
-<td>Particle ejection speed</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Sarting position for the effect |
+| Vector | dir | Direction of the stream |
+| uint8 | color | Particle color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | speed | Particle ejection speed |
 
 ### [](#api-function)API Function
 

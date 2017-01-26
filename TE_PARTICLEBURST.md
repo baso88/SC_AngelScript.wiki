@@ -4,67 +4,12 @@ Expanding cube of colored particles.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>radius</td>
-
-<td>Radius of the particle cube when fully expanded</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>color</td>
-
-<td>Particle color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1))</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Duration of the effect (seconds * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| uint16 | radius | Radius of the particle cube when fully expanded |
+| uint8 | color | Particle color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | life | Duration of the effect (seconds * 0.1) |
 
 ### [](#api-function)API Function
 

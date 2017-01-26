@@ -31,47 +31,10 @@ When using a trigger_script, specifying a script name in "Script to load" (m_isz
 
 There are a few console commands that apply to map scripts:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Command name</th>
-
-<th>Purpose</th>
-
-<th>Admin only?</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>as_listmapscriptinfo</td>
-
-<td>Outputs map script information</td>
-
-<td>No</td>
-
-</tr>
-
-<tr>
-
-<td>as_scriptbaseclasses</td>
-
-<td>Shows the custom entity base class implementations (Warning: creates a substantial amount of console output!)</td>
-
-<td>Yes</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Command name | Purpose | Admin only? |
+| --- | --- | --- |
+| as_listmapscriptinfo | Outputs map script information | No |
+| as_scriptbaseclasses | Shows the custom entity base class implementations (Warning: creates a substantial amount of console output!) | Yes |
 
 ## [](#api-availability)API availability
 

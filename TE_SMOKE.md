@@ -4,67 +4,12 @@ An animated sprite that moves upward at 30 units per second. Plays once.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Animated smoke sprite (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scale</td>
-
-<td>Sprite scale * 0.1</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>frameRate</td>
-
-<td>Frame rate of the sprite (FPS * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| string | sprite | Animated smoke sprite (alpha transparency) |
+| uint8 | scale | Sprite scale * 0.1 |
+| uint8 | frameRate | Frame rate of the sprite (FPS * 0.1) |
 
 ### [](#api-function)API Function
 

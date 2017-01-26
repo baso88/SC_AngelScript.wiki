@@ -4,77 +4,13 @@ Shoots a model in some direction. The model has no gravity and kills itself afte
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>velocity</td>
-
-<td>Speed and direction of the model</td>
-
-</tr>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>owner</td>
-
-<td>If set, the projectile will not collide with this entity.</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>model</td>
-
-<td>Model to display</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display model (seconds * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| Vector | velocity | Speed and direction of the model |
+| CBaseEntity@ | owner | If set, the projectile will not collide with this entity. |
+| string | model | Model to display |
+| uint8 | life | Time to display model (seconds * 0.1) |
 
 ### [](#api-function)API Function
 

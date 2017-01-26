@@ -4,127 +4,18 @@ A circular beam drawn between two moving entities. Unlike the other circular bea
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>start</td>
-
-<td>Entity target for the beam to follow (start)</td>
-
-</tr>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>end</td>
-
-<td>Entity target for the beam to follow (end)</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite used to draw the beam</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>startFrame</td>
-
-<td>Starting frame for the beam sprite</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>frameRate</td>
-
-<td>Frame rate of the beam sprite (FPS * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display the beam (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>width</td>
-
-<td>Width of the beam / height of the torus</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>noise</td>
-
-<td>Noise amplitude of the beam (units * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Color of the beam sprite</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scrollSpeed</td>
-
-<td>Scroll speed of the beam sprite</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBaseEntity@ | start | Entity target for the beam to follow (start) |
+| CBaseEntity@ | end | Entity target for the beam to follow (end) |
+| string | sprite | Sprite used to draw the beam |
+| uint8 | startFrame | Starting frame for the beam sprite |
+| uint8 | frameRate | Frame rate of the beam sprite (FPS * 0.1) |
+| uint8 | life | Time to display the beam (seconds * 0.1) |
+| uint8 | width | Width of the beam / height of the torus |
+| uint8 | noise | Noise amplitude of the beam (units * 0.1) |
+| Color | c | Color of the beam sprite |
+| uint8 | scrollSpeed | Scroll speed of the beam sprite |
 
 ### [](#api-function)API Function
 

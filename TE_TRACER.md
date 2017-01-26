@@ -4,47 +4,10 @@ Standard bullet tracer effect.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Starting point for the tracer</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End point for the tracer</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Starting point for the tracer |
+| Vector | end | End point for the tracer |
 
 ### [](#api-function)API Function
 

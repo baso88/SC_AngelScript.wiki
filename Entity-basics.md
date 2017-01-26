@@ -6,81 +6,15 @@ The first is edict_t. edict_t is a data structure used to represent an entity in
 
 edict_t has the following member variables:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Variable</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>int16 get_leafnums(uint)</td>
-
-<td>Get leafnums (implemented as an array property accessor, accessed as edict.leafnums[index])</td>
-
-</tr>
-
-<tr>
-
-<td>const int free</td>
-
-<td>Flag telling whether this edict is free</td>
-
-</tr>
-
-<tr>
-
-<td>const int serialnumber</td>
-
-<td>Serial number</td>
-
-</tr>
-
-<tr>
-
-<td>const int headnode</td>
-
-<td>Head node</td>
-
-</tr>
-
-<tr>
-
-<td>const int num_leafs</td>
-
-<td>Number of leafs</td>
-
-</tr>
-
-<tr>
-
-<td>const float freetime</td>
-
-<td>When this edict was last freed</td>
-
-</tr>
-
-<tr>
-
-<td>entvars_t vars</td>
-
-<td>Entity variables instance</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Variable | Description |
+| --- | --- | --- |
+| int16 get_leafnums(uint) | Get leafnums (implemented as an array property accessor, accessed as edict.leafnums[index]) |
+| const int free | Flag telling whether this edict is free |
+| const int serialnumber | Serial number |
+| const int headnode | Head node |
+| const int num_leafs | Number of leafs |
+| const float freetime | When this edict was last freed |
+| entvars_t vars | Entity variables instance |
 
 Most of these are for advanced users only, for special cases where the existing interfaces don't provide you with the information you need. You will very rarely need to use them, so don't worry about them. The variables you want to know about are free, the serialnumber (used to track whether another entity has taken ownership of this edict), and vars.
 

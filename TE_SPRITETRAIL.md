@@ -4,107 +4,16 @@ Spawns sprites along a line or from a single point. Sprites collide with the wor
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Spawn line start</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>Spawn line end (can be same as start)</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of sprites to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to wait before fading out (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scale</td>
-
-<td>Sprite scale * 0.1</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>speed</td>
-
-<td>Initial speed (direction = start -> end). Has no effect if the start and end points are the same.</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>speedNoise</td>
-
-<td>Amount to randomize speed and direction</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Spawn line start |
+| Vector | end | Spawn line end (can be same as start) |
+| string | sprite | Sprite to display |
+| uint8 | count | Number of sprites to spawn |
+| uint8 | life | Time to wait before fading out (seconds * 0.1) |
+| uint8 | scale | Sprite scale * 0.1 |
+| uint8 | speed | Initial speed (direction = start -> end). Has no effect if the start and end points are the same. |
+| uint8 | speedNoise | Amount to randomize speed and direction |
 
 ### [](#api-function)API Function
 

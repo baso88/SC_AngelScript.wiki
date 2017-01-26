@@ -4,57 +4,11 @@ A large funnel of sprites and green dots getting sucked into (or pushed out of) 
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point of the effect</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (additive)</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>flags</td>
-
-<td>If set to 1, the effect plays in reverse</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point of the effect |
+| string | sprite | Sprite to display (additive) |
+| uint16 | flags | If set to 1, the effect plays in reverse |
 
 ### [](#api-function)API Function
 

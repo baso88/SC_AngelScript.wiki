@@ -4,47 +4,10 @@ Draws a red dotted line between two points that disappears after 30 seconds. Use
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Starting point for the line</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End point for the line</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Starting point for the line |
+| Vector | end | End point for the line |
 
 ### [](#api-function)API Function
 

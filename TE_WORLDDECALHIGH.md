@@ -4,47 +4,10 @@ Applies a decal to a world surface. Uses texture indexes 256 to 511.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center location of the decal. It needs to be witnin a few units of a surface.</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>decal</td>
-
-<td>Texture name from decals.wad</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center location of the decal. It needs to be witnin a few units of a surface. |
+| string | decal | Texture name from decals.wad |
 
 ### [](#api-function)API Function
 

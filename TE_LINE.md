@@ -4,67 +4,12 @@ Draws a dotted line between two points. Colors with green in them don't seem to 
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Starting point for the line</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End point for the line</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>life</td>
-
-<td>Time to display the line (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Line color</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Starting point for the line |
+| Vector | end | End point for the line |
+| uint16 | life | Time to display the line (seconds * 0.1) |
+| Color | c | Line color |
 
 ### [](#api-function)API Function
 

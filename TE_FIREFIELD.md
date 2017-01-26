@@ -4,92 +4,19 @@ Spawns randomly positioned sprites in a cube or on a square plane.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point of the effect</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>radius</td>
-
-<td>Size of the cube or square (distance from center point to a side)</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of sprites to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>flags</td>
-
-<td>Combinable options:  
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point of the effect |
+| uint16 | radius | Size of the cube or square (distance from center point to a side) |
+| string | sprite | Sprite to display (alpha transparency) |
+| uint8 | count | Number of sprites to spawn |
+| uint8 | flags | Combinable options:  
 1 : All sprites will drift upwards  
 2 : 50% of the sprites will drift upwards  
 4 : Loop sprites at 15fps instead of playing one cycle stretched to fit the "life" time  
 8 : Display sprites at 50% opacity  
-16 : Spawn sprites on a flat plane instead of in cube</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display sprites (seconds * 0.1 +/- some random amount)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+16 : Spawn sprites on a flat plane instead of in cube |
+| uint8 | life | Time to display sprites (seconds * 0.1 +/- some random amount) |
 
 ### [](#api-function)API Function
 

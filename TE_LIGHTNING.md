@@ -2,87 +2,14 @@ Appears to be a simpler version of [TE_BEAMPOINTS](/baso88/SC_AngelScript/wiki/T
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Starting position of the beam</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End position of the beam</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite used to display the beam</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>How long to display the beam (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>width</td>
-
-<td>Width of the beam (units * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>noise</td>
-
-<td>Noise amplitude (units * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Starting position of the beam |
+| Vector | end | End position of the beam |
+| string | sprite | Sprite used to display the beam |
+| uint8 | life | How long to display the beam (seconds * 0.1) |
+| uint8 | width | Width of the beam (units * 0.1) |
+| uint8 | noise | Noise amplitude (units * 0.1) |
 
 ### [](#api-function)API Function
 

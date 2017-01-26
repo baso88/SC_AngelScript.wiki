@@ -13,57 +13,11 @@ To do so, you should do the following:
 
 Angelscript has a number of log levels to control console output. This can be set by changing the as_log_level console variable.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Log Level</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>0</td>
-
-<td>Critical</td>
-
-<td>Always output to log. Used for critical information.</td>
-
-</tr>
-
-<tr>
-
-<td>1</td>
-
-<td>Normal</td>
-
-<td>General information.</td>
-
-</tr>
-
-<tr>
-
-<td>2</td>
-
-<td>Verbose</td>
-
-<td>Extended information.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Log Level | Name | Description |
+| --- | --- | --- |
+| 0 | Critical | Always output to log. Used for critical information. |
+| 1 | Normal | General information. |
+| 2 | Verbose | Extended information. |
 
 ## [](#host-errors-and-their-interaction-with-angelscript)Host errors and their interaction with Angelscript
 

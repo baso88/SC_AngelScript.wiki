@@ -10,54 +10,12 @@ The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angels
 
 ### [](#methods)Methods
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Method</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>edict_t@ GetClient() const</td>
-
-<td>Gets the client that this buffer belongs to.</td>
-
-</tr>
-
-<tr>
-
-<td>string GetValue(const string& in szKey) const</td>
-
-<td>Gets a key value.</td>
-
-</tr>
-
-<tr>
-
-<td>void SetValue(const string& in szKey, const string& in szValue) const</td>
-
-<td>Sets a key value.</td>
-
-</tr>
-
-<tr>
-
-<td>void RemoveValue(const string& in szKey)</td>
-
-<td>Removes a key value. If this is a physics key buffer, this will set the key to an empty string instead.</td>
-
-</tr>
-
+| Method | Description |
+| --- | --- | --- |
+| edict_t@ GetClient() const | Gets the client that this buffer belongs to. |
+| string GetValue(const string& in szKey) const | Gets a key value. |
+| void SetValue(const string& in szKey, const string& in szValue) const | Sets a key value. |
+| void RemoveValue(const string& in szKey) | Removes a key value. If this is a physics key buffer, this will set the key to an empty string instead. |
 </tbody>
 
 </table>

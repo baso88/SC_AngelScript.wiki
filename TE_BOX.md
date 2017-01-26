@@ -4,67 +4,12 @@ Draws an axis-aligned box made up of dotted lines.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>mins</td>
-
-<td>Bottom-left-back corner of the box</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>maxs</td>
-
-<td>Top-right-front corner of the box</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>life</td>
-
-<td>Time to display the box (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Line color</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | mins | Bottom-left-back corner of the box |
+| Vector | maxs | Top-right-front corner of the box |
+| uint16 | life | Time to display the box (seconds * 0.1) |
+| Color | c | Line color |
 
 ### [](#api-function)API Function
 

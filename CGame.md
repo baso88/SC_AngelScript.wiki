@@ -52,41 +52,10 @@ Precaches a monster entity.
 
 This effectively instances a monster entity with the given class name, calls precache on it, and removes the entity.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>szClassName</td>
-
-<td>Entity class name.</td>
-
-</tr>
-
-<tr>
-
-<td>fAlly</td>
-
-<td>Whether this is an ally or enemy monster.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Description |
+| --- | --- | --- |
+| szClassName | Entity class name. |
+| fAlly | Whether this is an ally or enemy monster. |
 
 #### [](#precachegeneric)PrecacheGeneric
 

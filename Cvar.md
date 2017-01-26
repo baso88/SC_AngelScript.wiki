@@ -6,76 +6,17 @@ The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angels
 
 ### [](#methods)Methods
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Method</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>string GetName()</td>
-
-<td>Gets the name of the cvar.</td>
-
-</tr>
-
-<tr>
-
-<td>string GetString()</td>
-
-<td>Gets the value of the cvar as a string.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Method | Description |
+| --- | --- | --- |
+| string GetName() | Gets the name of the cvar. |
+| string GetString() | Gets the value of the cvar as a string. |
 
 ### [](#properties)Properties
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Property</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>const int flags</td>
-
-<td>The flags of this cvar.</td>
-
-</tr>
-
-<tr>
-
-<td>const float value</td>
-
-<td>The value of this cvar as a float.</td>
-
-</tr>
-
+| Property | Description |
+| --- | --- | --- |
+| const int flags | The flags of this cvar. |
+| const float value | The value of this cvar as a float. |
 </tbody>
 
 </table>

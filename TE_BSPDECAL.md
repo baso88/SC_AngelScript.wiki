@@ -4,47 +4,10 @@ I've haven't been able to get this working - you can't load just any texture sto
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center location of the decal. It needs to be witnin a few units of a surface.</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>decal</td>
-
-<td>Decal name from the map .bsp</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center location of the decal. It needs to be witnin a few units of a surface. |
+| string | decal | Decal name from the map .bsp |
 
 ### [](#api-function)API Function
 

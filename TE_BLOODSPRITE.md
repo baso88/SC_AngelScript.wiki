@@ -4,77 +4,13 @@ A downward spray of sprites with an animated sprite in the center.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point of the effect</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite1</td>
-
-<td>Animated sprite in the center (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite2</td>
-
-<td>Animated sprites sprayed down from the center point (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>color</td>
-
-<td>Sprite color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1))</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scale</td>
-
-<td>Sprite scale * 0.1</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point of the effect |
+| string | sprite1 | Animated sprite in the center (alpha transparency) |
+| string | sprite2 | Animated sprites sprayed down from the center point (alpha transparency) |
+| uint8 | color | Sprite color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | scale | Sprite scale * 0.1 |
 
 ### [](#api-function)API Function
 

@@ -4,67 +4,12 @@ Group of tracers moving towards a point.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>radius</td>
-
-<td>Starting distance for the tracers</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of tracers to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Duration of the effect (seconds * 0.1). Longer duration = slower and shorter tracers</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| uint8 | radius | Starting distance for the tracers |
+| uint8 | count | Number of tracers to spawn |
+| uint8 | life | Duration of the effect (seconds * 0.1). Longer duration = slower and shorter tracers |
 
 ### [](#api-function)API Function
 

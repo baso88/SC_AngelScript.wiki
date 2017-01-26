@@ -2,37 +2,9 @@ Kills all beams attached to the target entity.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>target</td>
-
-<td>Entity to remove beams from</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBaseEntity@ | target | Entity to remove beams from |
 
 ### [](#api-function)API Function
 

@@ -8,257 +8,27 @@ HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscrip
 
 ### [](#constants)Constants
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Constant</th>
-
-<th>Skill value</th>
-
-<th>Damage types</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>BULLET_NONE</td>
-
-<td>None</td>
-
-<td>DMG_CLUB</td>
-
-<td>No bullet. Always deals 50 melee damage, and creates impact decals on glass surfaces only.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_9MM</td>
-
-<td>sk_plr_9mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>9mm bullet. The Glock/Beretta pistol uses this.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_MP5</td>
-
-<td>sk_plr_9mmAR_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>MP5 bullet. The MP5 uses this.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_SAW</td>
-
-<td>sk_556_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>5.56 NATO bullet. The M249 SAW and M16 use this.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_SNIPER</td>
-
-<td>sk_plr_762_bullet</td>
-
-<td>DMG_SNIPER</td>
-
-<td>7.62 NATO bullet. The sniper rifle uses this.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_357</td>
-
-<td>sk_plr_357_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>.357 revolver bullet. The Python uses this.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_EAGLE</td>
-
-<td>( sk_plr_357_bullet ) / 3 * 2</td>
-
-<td>DMG_BULLET</td>
-
-<td>.357 revolver bullet. The Desert Eagle uses this. This is the same skill value, modified for the Eagle's speed over damage advantage.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_BUCKSHOT</td>
-
-<td>sk_plr_buckshot</td>
-
-<td>DMG_BULLET, DMG_LAUNCH</td>
-
-<td>12 gauge buckshot shell. The shotgun uses this. The shotgun passes in a value of 8 for the number of bullets to fire to simulate 8 pellets in the shell in single shot mode, and 14 for weaponmode_shotgun's double barreled secondary attack.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_CROWBAR</td>
-
-<td>sk_plr_9mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Crowbar swipe. Since FireBullets is not meant to be used by the crowbar, this will use 9mm bullet settings instead.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_CROWBAR_ELECTRIC</td>
-
-<td>sk_plr_9mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Crowbar swipe. Since FireBullets is not meant to be used by the crowbar, this will use 9mm bullet settings instead.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_PLAYER_CUSTOMDAMAGE</td>
-
-<td>None</td>
-
-<td>DMG_BULLET</td>
-
-<td>Used in conjunction with custom bullet damage (the iDamage argument).</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_9MM</td>
-
-<td>sk_9mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Monster 9mm bullet.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_MP5</td>
-
-<td>sk_9mmAR_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Monster MP5 bullet.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_SAW</td>
-
-<td>sk_556_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Monster 5.56 NATO bullet. Uses the same skill setting as player 5.56 bullets.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_12MM</td>
-
-<td>sk_12mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Monster 12mm bullet. Used for large guns like the Apache's machine gun and fixed gun emplacements.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_EAGLE</td>
-
-<td>sk_otis_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Monster .357 revolver bullet.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_SNIPER</td>
-
-<td>sk_massassin_sniper</td>
-
-<td>DMG_SNIPER</td>
-
-<td>Monster 7.62 NATO bullet.</td>
-
-</tr>
-
-<tr>
-
-<td>BULLET_MONSTER_BUCKSHOT</td>
-
-<td>sk_grunt_buckshot</td>
-
-<td>DMG_BULLET, DMG_LAUNCH</td>
-
-<td>Monster 12 gauge buckshot shell. All monsters currently use the sk_hgrunt_pellets skill setting to determine how many pellets are fired.</td>
-
-</tr>
-
-<tr>
-
-<td>DECAL_SCORCH_MARK</td>
-
-<td>sk_plr_9mm_bullet</td>
-
-<td>DMG_BULLET</td>
-
-<td>Decal scorch mark. This constant isn't used by FireBullets, and will fall back to the default of using the player's 9mm settings.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Constant | Skill value | Damage types | Description |
+| --- | --- | --- |
+| BULLET_NONE | None | DMG_CLUB | No bullet. Always deals 50 melee damage, and creates impact decals on glass surfaces only. |
+| BULLET_PLAYER_9MM | sk_plr_9mm_bullet | DMG_BULLET | 9mm bullet. The Glock/Beretta pistol uses this. |
+| BULLET_PLAYER_MP5 | sk_plr_9mmAR_bullet | DMG_BULLET | MP5 bullet. The MP5 uses this. |
+| BULLET_PLAYER_SAW | sk_556_bullet | DMG_BULLET | 5.56 NATO bullet. The M249 SAW and M16 use this. |
+| BULLET_PLAYER_SNIPER | sk_plr_762_bullet | DMG_SNIPER | 7.62 NATO bullet. The sniper rifle uses this. |
+| BULLET_PLAYER_357 | sk_plr_357_bullet | DMG_BULLET | .357 revolver bullet. The Python uses this. |
+| BULLET_PLAYER_EAGLE | ( sk_plr_357_bullet ) / 3 * 2 | DMG_BULLET | .357 revolver bullet. The Desert Eagle uses this. This is the same skill value, modified for the Eagle's speed over damage advantage. |
+| BULLET_PLAYER_BUCKSHOT | sk_plr_buckshot | DMG_BULLET, DMG_LAUNCH | 12 gauge buckshot shell. The shotgun uses this. The shotgun passes in a value of 8 for the number of bullets to fire to simulate 8 pellets in the shell in single shot mode, and 14 for weaponmode_shotgun's double barreled secondary attack. |
+| BULLET_PLAYER_CROWBAR | sk_plr_9mm_bullet | DMG_BULLET | Crowbar swipe. Since FireBullets is not meant to be used by the crowbar, this will use 9mm bullet settings instead. |
+| BULLET_PLAYER_CROWBAR_ELECTRIC | sk_plr_9mm_bullet | DMG_BULLET | Crowbar swipe. Since FireBullets is not meant to be used by the crowbar, this will use 9mm bullet settings instead. |
+| BULLET_PLAYER_CUSTOMDAMAGE | None | DMG_BULLET | Used in conjunction with custom bullet damage (the iDamage argument). |
+| BULLET_MONSTER_9MM | sk_9mm_bullet | DMG_BULLET | Monster 9mm bullet. |
+| BULLET_MONSTER_MP5 | sk_9mmAR_bullet | DMG_BULLET | Monster MP5 bullet. |
+| BULLET_MONSTER_SAW | sk_556_bullet | DMG_BULLET | Monster 5.56 NATO bullet. Uses the same skill setting as player 5.56 bullets. |
+| BULLET_MONSTER_12MM | sk_12mm_bullet | DMG_BULLET | Monster 12mm bullet. Used for large guns like the Apache's machine gun and fixed gun emplacements. |
+| BULLET_MONSTER_EAGLE | sk_otis_bullet | DMG_BULLET | Monster .357 revolver bullet. |
+| BULLET_MONSTER_SNIPER | sk_massassin_sniper | DMG_SNIPER | Monster 7.62 NATO bullet. |
+| BULLET_MONSTER_BUCKSHOT | sk_grunt_buckshot | DMG_BULLET, DMG_LAUNCH | Monster 12 gauge buckshot shell. All monsters currently use the sk_hgrunt_pellets skill setting to determine how many pellets are fired. |
+| DECAL_SCORCH_MARK | sk_plr_9mm_bullet | DMG_BULLET | Decal scorch mark. This constant isn't used by FireBullets, and will fall back to the default of using the player's 9mm settings. |
 
 The following types will also launch enemies (DMG_LAUNCH) if custom damage is specified, and the bullet type is not BULLET_PLAYER_CUSTOMDAMAGE:
 

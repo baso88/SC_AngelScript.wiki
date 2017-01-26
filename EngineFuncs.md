@@ -48,57 +48,12 @@ Converts a vector to euler angles.
 
 Moves an entity that can fly (pev.flags & FL_FLY), swim (pev.flags & FL_SWIM), or is on ground (pev.flags & FL_ONGROUND) to a location in the world.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEntity</td>
-
-<td>Entity to move.</td>
-
-</tr>
-
-<tr>
-
-<td>vecGoal</td>
-
-<td>Destination origin.</td>
-
-</tr>
-
-<tr>
-
-<td>flDist</td>
-
-<td>Number of units to move.</td>
-
-</tr>
-
-<tr>
-
-<td>iMoveType</td>
-
-<td>Indicates how the entity should move. (Note: constants are missing: [https://github.com/baso88/SC_AngelScript/issues/30](https://github.com/baso88/SC_AngelScript/issues/30))</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEntity | Entity to move. |
+| vecGoal | Destination origin. |
+| flDist | Number of units to move. |
+| iMoveType | Indicates how the entity should move. (Note: constants are missing: [https://github.com/baso88/SC_AngelScript/issues/30](https://github.com/baso88/SC_AngelScript/issues/30)) |
 
 #### [](#changeyaw)ChangeYaw
 
@@ -174,57 +129,12 @@ Make entity walk.
 
 The entity must be capable of flying (FL_FLY) or swimming (FL_SWIM), or be on the ground (FL_ONGROUND).
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEntity</td>
-
-<td>Entity to move.</td>
-
-</tr>
-
-<tr>
-
-<td>flYaw</td>
-
-<td>Yaw distance. This is the entity's current movement direction in the XY plane.</td>
-
-</tr>
-
-<tr>
-
-<td>flDist</td>
-
-<td>Distance to move, in units.</td>
-
-</tr>
-
-<tr>
-
-<td>iMove</td>
-
-<td>Movement type. See the [WALKMOVE](/baso88/SC_AngelScript/wiki/WALKMOVE) enum.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEntity | Entity to move. |
+| flYaw | Yaw distance. This is the entity's current movement direction in the XY plane. |
+| flDist | Distance to move, in units. |
+| iMove | Movement type. See the [WALKMOVE](/baso88/SC_AngelScript/wiki/WALKMOVE) enum. |
 
 Returns 1 if the move succeeded (no obstacles in the way), 0 otherwise.
 
@@ -236,49 +146,11 @@ Get the aim vector for the given entity. Assumes MakeVectors was called with pEn
 
 The aim vector is the autoaim vector used when sv_aim is enabled. It will snap to entities that are close to the entity's forward vector axis.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEntity</td>
-
-<td>Entity to retrieve the aim vector for.</td>
-
-</tr>
-
-<tr>
-
-<td>flSpeed</td>
-
-<td>Unused.</td>
-
-</tr>
-
-<tr>
-
-<td>vecReturn</td>
-
-<td>Aim vector.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEntity | Entity to retrieve the aim vector for. |
+| flSpeed | Unused. |
+| vecReturn | Aim vector. |
 
 #### [](#servercommand)ServerCommand
 
@@ -302,57 +174,12 @@ Plugins only.
 
 Emit a particle effect.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to emit the effect at.</td>
-
-</tr>
-
-<tr>
-
-<td>vecDir</td>
-
-<td>Direction that the effect will move in.</td>
-
-</tr>
-
-<tr>
-
-<td>flColor</td>
-
-<td>Color of the effect.</td>
-
-</tr>
-
-<tr>
-
-<td>flCount</td>
-
-<td>Number of particles to create.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world to emit the effect at. |
+| vecDir | Direction that the effect will move in. |
+| flColor | Color of the effect. |
+| flCount | Number of particles to create. |
 
 #### [](#lightstyle)LightStyle
 
@@ -360,41 +187,10 @@ Emit a particle effect.
 
 Set a light style.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>iStyle</td>
-
-<td>Light style index. Normally, values below 32 are used for built-in styles, so avoid using them. Half-Life supports up to 64 styles (determined by reverse engineering).</td>
-
-</tr>
-
-<tr>
-
-<td>szVal</td>
-
-<td>Light pattern. See light entity documentation for custom appearance.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| iStyle | Light style index. Normally, values below 32 are used for built-in styles, so avoid using them. Half-Life supports up to 64 styles (determined by reverse engineering). |
+| szVal | Light pattern. See light entity documentation for custom appearance. |
 
 #### [](#decalindex)DecalIndex
 
@@ -470,57 +266,12 @@ Animation auto move. Does nothing, remove from the API.
 
 Get the bone position of the given entity's model.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEdict</td>
-
-<td>Entity whose bone position should be retrieved.</td>
-
-</tr>
-
-<tr>
-
-<td>iBone</td>
-
-<td>Bone index.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Bone position.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Bone angles.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEdict | Entity whose bone position should be retrieved. |
+| iBone | Bone index. |
+| vecOrigin | Bone position. |
+| vecAngles | Bone angles. |
 
 #### [](#clientprintf)ClientPrintf
 
@@ -560,57 +311,12 @@ Gets the number of command arguments from the command that is currently being ex
 
 Get attachment position and angles. The position is an absolute world position, the angles are absolute angles in the world.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEdict</td>
-
-<td>Entity whose model will be queried for the attachment position.</td>
-
-</tr>
-
-<tr>
-
-<td>iAttachment</td>
-
-<td>Attachment index.</td>
-
-</tr>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Attachment origin.</td>
-
-</tr>
-
-<tr>
-
-<td>vecAngles</td>
-
-<td>Attachment angles.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEdict | Entity whose model will be queried for the attachment position. |
+| iAttachment | Attachment index. |
+| vecOrigin | Attachment origin. |
+| vecAngles | Attachment angles. |
 
 #### [](#setview)SetView
 
@@ -648,89 +354,16 @@ Set client max speed. Bounded by sv_maxspeed. Sets pEdict.vars.maxspeed, and the
 
 Run player move. Used to move bots.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEdict</td>
-
-<td>client to move. Must be a fake client.</td>
-
-</tr>
-
-<tr>
-
-<td>vecViewAngles</td>
-
-<td>Client view angles.</td>
-
-</tr>
-
-<tr>
-
-<td>flForwardMove</td>
-
-<td>Velocity X value.</td>
-
-</tr>
-
-<tr>
-
-<td>flSideMove</td>
-
-<td>Velocity Y value.</td>
-
-</tr>
-
-<tr>
-
-<td>flUpMove</td>
-
-<td>Velocity Z value.</td>
-
-</tr>
-
-<tr>
-
-<td>iButtons</td>
-
-<td>Buttons that are currently pressed in. Equivalent to player pev.button.</td>
-
-</tr>
-
-<tr>
-
-<td>iImpulse</td>
-
-<td>Impulse commands to execute. Equivalent to player pev.impulse.</td>
-
-</tr>
-
-<tr>
-
-<td>iMsec</td>
-
-<td>Time between now and previous RunPlayerMove call.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEdict | client to move. Must be a fake client. |
+| vecViewAngles | Client view angles. |
+| flForwardMove | Velocity X value. |
+| flSideMove | Velocity Y value. |
+| flUpMove | Velocity Z value. |
+| iButtons | Buttons that are currently pressed in. Equivalent to player pev.button. |
+| iImpulse | Impulse commands to execute. Equivalent to player pev.impulse. |
+| iMsec | Time between now and previous RunPlayerMove call. |
 
 #### [](#numberofentities)NumberOfEntities
 
@@ -774,57 +407,12 @@ Returns whether the given map is valid. A map is considered valid if the bsp exi
 
 Project a static decal. Only allowed while the map is loading. Only works on brush models.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>vecOrigin</td>
-
-<td>Origin in the world to project the decal at.</td>
-
-</tr>
-
-<tr>
-
-<td>iDecalIndex</td>
-
-<td>Index of the decal. Must be retrieved using DecalIndex.</td>
-
-</tr>
-
-<tr>
-
-<td>iEntityIndex</td>
-
-<td>Index of the entity to project the decal onto.</td>
-
-</tr>
-
-<tr>
-
-<td>iModelIndex</td>
-
-<td>Index of the model to project the decal onto.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| vecOrigin | Origin in the world to project the decal at. |
+| iDecalIndex | Index of the decal. Must be retrieved using DecalIndex. |
+| iEntityIndex | Index of the entity to project the decal onto. |
+| iModelIndex | Index of the model to project the decal onto. |
 
 #### [](#getplayeruserid)GetPlayerUserId
 
@@ -854,49 +442,11 @@ See [Cvar](/baso88/SC_AngelScript/wiki/Cvar).
 
 Get player stats.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>pEdict</td>
-
-<td>Client to get stats from.</td>
-
-</tr>
-
-<tr>
-
-<td>iPing</td>
-
-<td>Current ping.</td>
-
-</tr>
-
-<tr>
-
-<td>iPacketLoss</td>
-
-<td>Current packet loss, measured in percentage.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| pEdict | Client to get stats from. |
+| iPing | Current ping. |
+| iPacketLoss | Current packet loss, measured in percentage. |
 
 #### [](#voice_getclientlistening)Voice_GetClientListening
 
@@ -904,41 +454,10 @@ Get player stats.
 
 Returns whether the given client receives voice data sent by the given sender (voice muting).
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>iReceiver</td>
-
-<td>Entity index of the receiving client.</td>
-
-</tr>
-
-<tr>
-
-<td>iSender</td>
-
-<td>Entity index of the sending client.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| iReceiver | Entity index of the receiving client. |
+| iSender | Entity index of the sending client. |
 
 Note: return type is currently incorrect.
 
@@ -950,49 +469,11 @@ Sets whether the given client receives voice data sent by the given sender (voic
 
 Note: the game will override these settings.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Argument</th>
-
-<th>Purpose</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>iReceiver</td>
-
-<td>Entity index of the receiving client.</td>
-
-</tr>
-
-<tr>
-
-<td>iSender</td>
-
-<td>Entity index of the sending client.</td>
-
-</tr>
-
-<tr>
-
-<td>fListen</td>
-
-<td>Whether or not the receiver should be able to hear the sender.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Argument | Purpose |
+| --- | --- | --- |
+| iReceiver | Entity index of the receiving client. |
+| iSender | Entity index of the sending client. |
+| fListen | Whether or not the receiver should be able to hear the sender. |
 
 #### [](#getplayerauthid)GetPlayerAuthId
 

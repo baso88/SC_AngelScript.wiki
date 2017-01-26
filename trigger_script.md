@@ -18,65 +18,13 @@ This allows you to execute a script function by triggering this entity.
 
 In think mode, triggering the entity can change its state. This entity responds to USE_TYPE inputs as follows:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Use Type</th>
-
-<th>Behavior</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>USE_OFF</td>
-
-<td>Disables think mode</td>
-
-</tr>
-
-<tr>
-
-<td>USE_ON</td>
-
-<td>Enables think mode</td>
-
-</tr>
-
-<tr>
-
-<td>USE_TOGGLE</td>
-
-<td>Toggles think mode</td>
-
-</tr>
-
-<tr>
-
-<td>USE_SET</td>
-
-<td>Ignored</td>
-
-</tr>
-
-<tr>
-
-<td>USE_KILL</td>
-
-<td>Ignored</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Use Type | Behavior |
+| --- | --- | --- |
+| USE_OFF | Disables think mode |
+| USE_ON | Enables think mode |
+| USE_TOGGLE | Toggles think mode |
+| USE_SET | Ignored |
+| USE_KILL | Ignored |
 
 In think mode, a given script function is executed every so often.
 

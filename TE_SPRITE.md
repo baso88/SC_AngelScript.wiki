@@ -4,67 +4,12 @@ An animated sprite. Plays once.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Animated sprite (additive)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scale</td>
-
-<td>Sprite scale * 0.1</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>alpha</td>
-
-<td>Sprite opacity</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| string | sprite | Animated sprite (additive) |
+| uint8 | scale | Sprite scale * 0.1 |
+| uint8 | alpha | Sprite opacity |
 
 ### [](#api-function)API Function
 

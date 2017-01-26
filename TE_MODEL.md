@@ -4,90 +4,17 @@ Throws a rotating model with gravity, collisions, and sound effects. Models don'
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Sarting position for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>velocity</td>
-
-<td>Speed and direction of the model</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>yaw</td>
-
-<td>Initial yaw rotation of the model</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>model</td>
-
-<td>Model to display</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>bounceSound</td>
-
-<td>Possible values:  
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Sarting position for the effect |
+| Vector | velocity | Speed and direction of the model |
+| float | yaw | Initial yaw rotation of the model |
+| string | model | Model to display |
+| uint8 | bounceSound | Possible values:  
 0 : No Sound  
 1 : Bullet casing  
-2 : Shotgun shell</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display model (seconds * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+2 : Shotgun shell |
+| uint8 | life | Time to display model (seconds * 0.1) |
 
 ### [](#api-function)API Function
 

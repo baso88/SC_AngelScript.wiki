@@ -4,57 +4,11 @@ Spawns randomly positioned sprites inside of a brush entity. The sprites float f
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>brushEnt</td>
-
-<td>Brush entity to spawn sprites inside of</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>density</td>
-
-<td>Number of sprites to spawn</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBaseEntity@ | brushEnt | Brush entity to spawn sprites inside of |
+| string | sprite | Sprite to display (alpha transparency) |
+| uint8 | density | Number of sprites to spawn |
 
 ### [](#api-function)API Function
 

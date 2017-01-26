@@ -4,77 +4,13 @@ Spawns multiple rotating models with gravity, collisions, particle trails, and f
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>velocity</td>
-
-<td>Ejection speed for all models</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>model</td>
-
-<td>Model to display</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>count</td>
-
-<td>Number of models to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display all models (seconds * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| float | velocity | Ejection speed for all models |
+| string | model | Model to display |
+| uint16 | count | Number of models to spawn |
+| uint8 | life | Time to display all models (seconds * 0.1) |
 
 ### [](#api-function)API Function
 

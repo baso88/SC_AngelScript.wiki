@@ -2,150 +2,23 @@ Basically just a game_text. Don't bother using the NetworkMessage version as the
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>string</td>
-
-<td>test</td>
-
-<td>Text to display (max 512 characters)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>channel</td>
-
-<td>Text Channel (only 0-3 are valid?)</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>x</td>
-
-<td>X position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16)</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>y</td>
-
-<td>Y position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>effect</td>
-
-<td>Possible effects:  
+| Type | Name | Description |
+| --- | --- | --- |
+| string | test | Text to display (max 512 characters) |
+| uint8 | channel | Text Channel (only 0-3 are valid?) |
+| uint16 | x | X position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16) |
+| uint16 | y | Y position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16) |
+| uint8 | effect | Possible effects:  
 0 : fade in/out  
 1 : flickery credits  
-2 : Scan in (write char by char)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>textColor</td>
-
-<td>Color of the text</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>effectColor</td>
-
-<td>Text color during effect animation</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>fadeInTime</td>
-
-<td>Time to fade in</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>fadeOutTime</td>
-
-<td>Time to fade in</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>fadeInTime</td>
-
-<td>Time to fade out</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>holdTime</td>
-
-<td>Time to display text after the initial animation/fade in</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>scanTime</td>
-
-<td>Time between character prints when effect is "2"</td>
-
-</tr>
-
-</tbody>
-
-</table>
+2 : Scan in (write char by char) |
+| Color | textColor | Color of the text |
+| Color | effectColor | Text color during effect animation |
+| uint16 | fadeInTime | Time to fade in |
+| uint16 | fadeOutTime | Time to fade in |
+| uint16 | fadeInTime | Time to fade out |
+| uint16 | holdTime | Time to display text after the initial animation/fade in |
+| uint16 | scanTime | Time between character prints when effect is "2" |
 
 ### [](#api-function)API Function
 

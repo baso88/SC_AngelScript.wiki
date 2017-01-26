@@ -4,87 +4,14 @@ Throws sprites in some direction. Sprites have gravity, fade out, and pass throu
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Point to spray sprites from</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>dir</td>
-
-<td>Direction of the spray</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of sprites to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>speed</td>
-
-<td>Initial sprite speed</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>noise</td>
-
-<td>Amount to randomize speed and direction</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Point to spray sprites from |
+| Vector | dir | Direction of the spray |
+| string | sprite | Sprite to display (alpha transparency) |
+| uint8 | count | Number of sprites to spawn |
+| uint8 | speed | Initial sprite speed |
+| uint8 | noise | Amount to randomize speed and direction |
 
 ### [](#api-function)API Function
 

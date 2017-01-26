@@ -2,37 +2,9 @@ Removes attachments created with [TE_PLAYERATTACHMENT](/baso88/SC_AngelScript/wi
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBasePlayer@</td>
-
-<td>target</td>
-
-<td>Player to remove attachements from</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBasePlayer@ | target | Player to remove attachements from |
 
 ### [](#api-function)API Function
 

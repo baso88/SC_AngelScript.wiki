@@ -6,101 +6,16 @@ This is the effect used when you destroy a func_breakable.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>size</td>
-
-<td>Radius of the box where the models spawn randomly inside</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>velocity</td>
-
-<td>Speed and direction of the models</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>speedNoise</td>
-
-<td>Amount to randomize speed and direction</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>model</td>
-
-<td>Model to display</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of models to spawn</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display all models (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>flags</td>
-
-<td>Choose only one of the following flags:  
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| Vector | size | Radius of the box where the models spawn randomly inside |
+| Vector | velocity | Speed and direction of the models |
+| uint8 | speedNoise | Amount to randomize speed and direction |
+| string | model | Model to display |
+| uint8 | count | Number of models to spawn |
+| uint8 | life | Time to display all models (seconds * 0.1) |
+| uint8 | flags | Choose only one of the following flags:  
 1 : Glass sounds and models draw at 50% opacity  
 2 : Metal sounds  
 4 : Flesh sounds  
@@ -109,13 +24,7 @@ This is the effect used when you destroy a func_breakable.
 
 The following flags can be enabled in addition to the flag selected above:  
 16 : Particle trails  
-32 : 50% opacity</td>
-
-</tr>
-
-</tbody>
-
-</table>
+32 : 50% opacity |
 
 ### [](#api-function)API Function
 

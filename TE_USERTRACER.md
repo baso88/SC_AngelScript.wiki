@@ -6,88 +6,15 @@ Due to the low precision of the **life** parameter, the tracer distance is much 
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point for the effect</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>dir</td>
-
-<td>Direction of the tracer</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>speed</td>
-
-<td>Initial tracer speed. The default speed is 6000</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>color</td>
-
-<td>Tracer color (index in [Engine Pallete #2](Temporary-Entities#engine-pallete-2)).  
-Only values 0-12 are allowed. The default color index is 4.</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display tracer (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>length</td>
-
-<td>Tracer sprite length</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point for the effect |
+| Vector | dir | Direction of the tracer |
+| float | speed | Initial tracer speed. The default speed is 6000 |
+| uint8 | color | Tracer color (index in [Engine Pallete #2](Temporary-Entities#engine-pallete-2)).  
+Only values 0-12 are allowed. The default color index is 4. |
+| uint8 | life | Time to display tracer (seconds * 0.1) |
+| uint8 | length | Tracer sprite length |
 
 ### [](#api-function)API Function
 

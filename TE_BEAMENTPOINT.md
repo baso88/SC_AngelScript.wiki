@@ -4,127 +4,18 @@ An additive sprite beam between a moving entity and a static point.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>target</td>
-
-<td>Entity target for the beam to follow</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End position of the beam</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite used to display the beam</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>frameStart</td>
-
-<td>Starting frame for the beam sprite</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>frameRate</td>
-
-<td>Frame rate of the beam sprite (FPS * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>How long to display the beam (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>width</td>
-
-<td>Width of the beam (units * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>noise</td>
-
-<td>Noise amplitude (units * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Beam color and brightness</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scroll</td>
-
-<td>Scroll rate of the beam sprite</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBaseEntity@ | target | Entity target for the beam to follow |
+| Vector | end | End position of the beam |
+| string | sprite | Sprite used to display the beam |
+| uint8 | frameStart | Starting frame for the beam sprite |
+| uint8 | frameRate | Frame rate of the beam sprite (FPS * 0.1) |
+| uint8 | life | How long to display the beam (seconds * 0.1) |
+| uint8 | width | Width of the beam (units * 0.1) |
+| uint8 | noise | Noise amplitude (units * 0.1) |
+| Color | c | Beam color and brightness |
+| uint8 | scroll | Scroll rate of the beam sprite |
 
 ### [](#api-function)API Function
 

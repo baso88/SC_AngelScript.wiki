@@ -35,67 +35,12 @@ Called after 0.1 seconds of game activity, this is used to simplify the triggeri
 
 There are a few console commands that apply to all scripts:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Command name</th>
-
-<th>Purpose</th>
-
-<th>Admin only?</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>as_generate_config</td>
-
-<td>Outputs a file that contains the entire API as a config. Defaults to "asconfig"</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_generate_includes</td>
-
-<td>Outputs the automatically included headers for a given module type to a file</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_globals</td>
-
-<td>Outputs a list of global variables that exist in the API to a file. Defaults to "asglobals"</td>
-
-<td>Yes</td>
-
-</tr>
-
-<tr>
-
-<td>as_showversioninfo</td>
-
-<td>Shows Angelscript version info</td>
-
-<td>No</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Command name | Purpose | Admin only? |
+| --- | --- | --- |
+| as_generate_config | Outputs a file that contains the entire API as a config. Defaults to "asconfig" | Yes |
+| as_generate_includes | Outputs the automatically included headers for a given module type to a file | Yes |
+| as_globals | Outputs a list of global variables that exist in the API to a file. Defaults to "asglobals" | Yes |
+| as_showversioninfo | Shows Angelscript version info | No |
 
 ## [](#variadic-arguments)Variadic arguments
 

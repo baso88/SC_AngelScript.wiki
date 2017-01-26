@@ -14,113 +14,23 @@ Server commands can only be used by the host and/or through rcon. Client command
 
 Commands can have a number of flags set on them:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Flag</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>ConCommandFlag::None</td>
-
-<td>Constant used to indicate the absence of flags.</td>
-
-</tr>
-
-<tr>
-
-<td>ConCommandFlag::AdminOnly</td>
-
-<td>If set, the invoking player (if any) must have admin access.</td>
-
-</tr>
-
-<tr>
-
-<td>ConCommandFlag::Cheat</td>
-
-<td>If set, the invoking player (if any) must have cheat access.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Flag | Description |
+| --- | --- | --- |
+| ConCommandFlag::None | Constant used to indicate the absence of flags. |
+| ConCommandFlag::AdminOnly | If set, the invoking player (if any) must have admin access. |
+| ConCommandFlag::Cheat | If set, the invoking player (if any) must have cheat access. |
 
 ## [](#classes)Classes
 
 The following classes are part of the command system API:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Class</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>[CCommand](/baso88/SC_AngelScript/wiki/CCommand)</td>
-
-<td>Contains the arguments that were given for this command, including the command name itself.</td>
-
-</tr>
-
-<tr>
-
-<td>[CConCommand](/baso88/SC_AngelScript/wiki/CConCommand)</td>
-
-<td>Represents a server command.</td>
-
-</tr>
-
-<tr>
-
-<td>[CCVar](/baso88/SC_AngelScript/wiki/CCVar)</td>
-
-<td>Represents a server variable.</td>
-
-</tr>
-
-<tr>
-
-<td>[CClientCommand](/baso88/SC_AngelScript/wiki/CClientCommand)</td>
-
-<td>Represents a client command.</td>
-
-</tr>
-
-<tr>
-
-<td>[CConCommandSystem](/baso88/SC_AngelScript/wiki/CConCommandSystem)</td>
-
-<td>Represents the console command system as a whole.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Class | Description |
+| --- | --- | --- |
+| [CCommand](/baso88/SC_AngelScript/wiki/CCommand) | Contains the arguments that were given for this command, including the command name itself. |
+| [CConCommand](/baso88/SC_AngelScript/wiki/CConCommand) | Represents a server command. |
+| [CCVar](/baso88/SC_AngelScript/wiki/CCVar) | Represents a server variable. |
+| [CClientCommand](/baso88/SC_AngelScript/wiki/CClientCommand) | Represents a client command. |
+| [CConCommandSystem](/baso88/SC_AngelScript/wiki/CConCommandSystem) | Represents the console command system as a whole. |
 
 ## [](#creating-custom-commands)Creating custom commands
 

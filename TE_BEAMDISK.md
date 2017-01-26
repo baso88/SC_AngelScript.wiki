@@ -4,108 +4,17 @@ An additive sprite disk that expands over time. The orientation of the disk can'
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Center point of the disk</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>radius</td>
-
-<td>Max radius of the disk</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite used to cover the disk</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>startFrame</td>
-
-<td>Starting frame for the disk sprite</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>frameRate</td>
-
-<td>Frame rate of the disk sprite (FPS * 0.1) **(has no effect)**</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time to display the disk (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Color of the disk sprite</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>scrollSpeed</td>
-
-<td>If set to 10 or greater, the disk starts out fully stretched to infinity and appears to rotate.  
-Values < 10 have no effect.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Center point of the disk |
+| float | radius | Max radius of the disk |
+| string | sprite | Sprite used to cover the disk |
+| uint8 | startFrame | Starting frame for the disk sprite |
+| uint8 | frameRate | Frame rate of the disk sprite (FPS * 0.1) **(has no effect)** |
+| uint8 | life | Time to display the disk (seconds * 0.1) |
+| Color | c | Color of the disk sprite |
+| uint8 | scrollSpeed | If set to 10 or greater, the disk starts out fully stretched to infinity and appears to rotate.  
+Values < 10 have no effect. |
 
 ### [](#api-function)API Function
 

@@ -4,57 +4,11 @@ Fills the player's collision box with sprites. A single sprite floats up and awa
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBasePlayer@</td>
-
-<td>target</td>
-
-<td>Player to surround with sprites</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of sprites to spawn</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBasePlayer@ | target | Player to surround with sprites |
+| string | sprite | Sprite to display (alpha transparency) |
+| uint8 | count | Number of sprites to spawn |
 
 ### [](#api-function)API Function
 

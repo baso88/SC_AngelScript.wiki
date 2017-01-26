@@ -6,67 +6,12 @@ It appears to be completely useless since it's only visible for a single frame a
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>start</td>
-
-<td>Starting position of the beam</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>end</td>
-
-<td>End position of the beam</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>beamSprite</td>
-
-<td>Sprite used to display the beam</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>endSprite</td>
-
-<td>Additive sprite drawn at the end of the beam</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | start | Starting position of the beam |
+| Vector | end | End position of the beam |
+| string | beamSprite | Sprite used to display the beam |
+| string | endSprite | Additive sprite drawn at the end of the beam |
 
 ### [](#api-function)API Function
 

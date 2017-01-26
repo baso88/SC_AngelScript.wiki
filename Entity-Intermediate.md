@@ -73,143 +73,24 @@ Use functions are used to trigger entities. When an entity is "used", it respond
 
 There are a few ObjectCaps flags that affect how player use behaves with specific entities:
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Flag</th>
-
-<th>Behavior</th>
-
-<th>Parameters</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>FCAP_IMPULSE_USE</td>
-
-<td>The entity is triggered when the player presses the use button. Holding down the button or releasing it does not trigger it again.</td>
-
-<td>USE_SET with value 1</td>
-
-</tr>
-
-<tr>
-
-<td>FCAP_CONTINUOUS_USE</td>
-
-<td>Every frame that the use button is pressed, the entity is triggered.</td>
-
-<td>USE_SET with value 1</td>
-
-</tr>
-
-<tr>
-
-<td>FCAP_ONOFF_USE</td>
-
-<td>Similar to impulse use, but if the player releases the use button and this entity is the target, it is triggered with USE_SET and a value of 0.</td>
-
-<td>USE_SET with value 1, USE_SET with value 0 when use is released</td>
-
-</tr>
-
-<tr>
-
-<td>FCAP_DIRECTIONAL_USE</td>
-
-<td>Used by trains. Does not affect player use. Instead, the entity will receive a trigger when the player presses the forward or back button while in control of this entity. Sent only in the frame that the button press is received, not continuous.</td>
-
-<td>USE_SET with value 1 when forward is pressed, USE_SET with value -1 when back is pressed.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Flag | Behavior | Parameters |
+| --- | --- | --- |
+| FCAP_IMPULSE_USE | The entity is triggered when the player presses the use button. Holding down the button or releasing it does not trigger it again. | USE_SET with value 1 |
+| FCAP_CONTINUOUS_USE | Every frame that the use button is pressed, the entity is triggered. | USE_SET with value 1 |
+| FCAP_ONOFF_USE | Similar to impulse use, but if the player releases the use button and this entity is the target, it is triggered with USE_SET and a value of 0. | USE_SET with value 1, USE_SET with value 0 when use is released |
+| FCAP_DIRECTIONAL_USE | Used by trains. Does not affect player use. Instead, the entity will receive a trigger when the player presses the forward or back button while in control of this entity. Sent only in the frame that the button press is received, not continuous. | USE_SET with value 1 when forward is pressed, USE_SET with value -1 when back is pressed. |
 
 ### [](#use_type)USE_TYPE
 
 The USE_TYPE enum contains constants used to indicate what kind of use action is being performed on an entity.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Constant</th>
-
-<th>Value</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>USE_OFF</td>
-
-<td>0</td>
-
-<td>Explicit off (only close/deactivate/lock/disable etc).</td>
-
-</tr>
-
-<tr>
-
-<td>USE_ON</td>
-
-<td>1</td>
-
-<td>Explicit on (only open/activate/unlock/enable etc).</td>
-
-</tr>
-
-<tr>
-
-<td>USE_SET</td>
-
-<td>2</td>
-
-<td>Entity was +use'd by a player, or some other form of player input.</td>
-
-</tr>
-
-<tr>
-
-<td>USE_TOGGLE</td>
-
-<td>3</td>
-
-<td>Toggle on/off (if entity on do off, if entity off do on).</td>
-
-</tr>
-
-<tr>
-
-<td>USE_KILL</td>
-
-<td>4</td>
-
-<td>Explicitly destroy entity. Items remove themselves when they receive this. Most other entity types don't handle it.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Constant | Value | Description |
+| --- | --- | --- |
+| USE_OFF | 0 | Explicit off (only close/deactivate/lock/disable etc). |
+| USE_ON | 1 | Explicit on (only open/activate/unlock/enable etc). |
+| USE_SET | 2 | Entity was +use'd by a player, or some other form of player input. |
+| USE_TOGGLE | 3 | Toggle on/off (if entity on do off, if entity off do on). |
+| USE_KILL | 4 | Explicitly destroy entity. Items remove themselves when they receive this. Most other entity types don't handle it. |
 
 #### [](#function-signature-1)Function signature
 

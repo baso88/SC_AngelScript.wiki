@@ -4,77 +4,13 @@ A beam trail that follows a moving entity. The trail will kill itself if the ent
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBaseEntity@</td>
-
-<td>target</td>
-
-<td>Entity target for the beam to follow</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite used to display the beam</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>life</td>
-
-<td>Time before the trail fades out (seconds * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>width</td>
-
-<td>Width of the beam (units * 0.1)</td>
-
-</tr>
-
-<tr>
-
-<td>Color</td>
-
-<td>c</td>
-
-<td>Color and brightness of the beam</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBaseEntity@ | target | Entity target for the beam to follow |
+| string | sprite | Sprite used to display the beam |
+| uint8 | life | Time before the trail fades out (seconds * 0.1) |
+| uint8 | width | Width of the beam (units * 0.1) |
+| Color | c | Color and brightness of the beam |
 
 ### [](#api-function)API Function
 

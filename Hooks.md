@@ -45,49 +45,11 @@ It is also possible to remove all of the hook functions registered for a particu
 
 Hooks can have one of a few stop modes. This mode defines when hook execution should stop.
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Name</th>
-
-<th>Action</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>ON_HANDLED</td>
-
-<td>As soon as a hook has returned HOOK_HANDLED, stop execution.</td>
-
-</tr>
-
-<tr>
-
-<td>MODULE_HANDLED</td>
-
-<td>As soon as a single script has return HOOK_HANDLED from any of its hooks, stop execution.</td>
-
-</tr>
-
-<tr>
-
-<td>CALL_ALL</td>
-
-<td>Regardless of the return code, execute all hooks.</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Name | Action |
+| --- | --- | --- |
+| ON_HANDLED | As soon as a hook has returned HOOK_HANDLED, stop execution. |
+| MODULE_HANDLED | As soon as a single script has return HOOK_HANDLED from any of its hooks, stop execution. |
+| CALL_ALL | Regardless of the return code, execute all hooks. |
 
 ## [](#available-hooks)Available hooks
 

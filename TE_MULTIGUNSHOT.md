@@ -6,87 +6,14 @@ Unlike the other decal methods, the position of a decal is determined by the int
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Vector</td>
-
-<td>pos</td>
-
-<td>Location to shoot from</td>
-
-</tr>
-
-<tr>
-
-<td>Vector</td>
-
-<td>dir</td>
-
-<td>Shoot direction</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>spreadX</td>
-
-<td>Amount to randomize direction for each trace/decal (horizontal)</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>spreadY</td>
-
-<td>Amount to randomize direction for each trace/decal (vertical)</td>
-
-</tr>
-
-<tr>
-
-<td>uint8</td>
-
-<td>count</td>
-
-<td>Number of bullets to shoot / decals to apply</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>decal</td>
-
-<td>Texture name from decals.wad</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector | pos | Location to shoot from |
+| Vector | dir | Shoot direction |
+| float | spreadX | Amount to randomize direction for each trace/decal (horizontal) |
+| float | spreadY | Amount to randomize direction for each trace/decal (vertical) |
+| uint8 | count | Number of bullets to shoot / decals to apply |
+| string | decal | Texture name from decals.wad |
 
 ### [](#api-function)API Function
 

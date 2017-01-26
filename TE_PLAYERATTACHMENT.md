@@ -4,67 +4,12 @@ Attaches a sprite or model to the target player.
 
 ### [](#parameters)Parameters
 
-<table>
-
-<thead>
-
-<tr>
-
-<th>Type</th>
-
-<th>Name</th>
-
-<th>Description</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>CBasePlayer@</td>
-
-<td>target</td>
-
-<td>Player to attach the sprite/model to</td>
-
-</tr>
-
-<tr>
-
-<td>float</td>
-
-<td>vOffset</td>
-
-<td>Vertical sprite offset relative to the player's origin</td>
-
-</tr>
-
-<tr>
-
-<td>string</td>
-
-<td>sprite</td>
-
-<td>Sprite to display (alpha transparency)</td>
-
-</tr>
-
-<tr>
-
-<td>uint16</td>
-
-<td>life</td>
-
-<td>Time to display the attachement (seconds * 0.1)</td>
-
-</tr>
-
-</tbody>
-
-</table>
+| Type | Name | Description |
+| --- | --- | --- |
+| CBasePlayer@ | target | Player to attach the sprite/model to |
+| float | vOffset | Vertical sprite offset relative to the player's origin |
+| string | sprite | Sprite to display (alpha transparency) |
+| uint16 | life | Time to display the attachement (seconds * 0.1) |
 
 ### [](#api-function)API Function
 
