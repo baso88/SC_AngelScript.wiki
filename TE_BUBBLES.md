@@ -19,13 +19,13 @@ Spawns sprites inside of box. Sprites float upwards and disappear once they reac
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_bubble(Vector mins, Vector maxs, 
+    void te_bubbles(Vector mins, Vector maxs, 
         string sprite="sprites/bubble.spr", float height=128.0f, 
         uint8 count=16, float speed=16.0f, 
         NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
     {
         NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BUBBLE);
+        m.WriteByte(TE_BUBBLES);
         m.WriteCoord(mins.x);
         m.WriteCoord(mins.y);
         m.WriteCoord(mins.z);
