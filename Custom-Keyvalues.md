@@ -11,7 +11,7 @@ You can use one of 4 different types for a keyvalue:
 *   float
 *   Vector
 
-For more information, see [the entity guide](http://zyl.pestermom.com/external/entguide/generic/custom_keyvalues.html).
+For more information, see [Sven Co-op Entity Guide](http://zyl.pestermom.com/external/entguide/generic/custom_keyvalues.html) or [Sven Co-op Manor](https://sites.google.com/site/svenmanor/entguide/custom-keyvalues).
 
 ## [](#custom-keyvalues-in-angelscript)Custom keyvalues in Angelscript
 
