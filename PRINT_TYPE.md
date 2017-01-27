@@ -7,6 +7,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | print_console | Print to the console. |
 | print_center | Print to the center of the screen. |
 | print_chat | Print to chat. Note: does not work. Use [CPlayerFuncs::ClientPrint](/baso88/SC_AngelScript/wiki/PlayerFuncs%23ClientPrint#ClientPrint) with [HUD_PRINTTALK](/baso88/SC_AngelScript/wiki/HUD) instead. |
-</tbody>
-
-</table>

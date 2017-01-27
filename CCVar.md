@@ -32,6 +32,3 @@ The CCVar class represents a custom server console variable.
 | Funcdef | Description |
 | --- | --- | --- |
 | void CVarCallback(CCVar@ cvar, const string& in szOldValue, float flOldValue) | Called when the command is executed. |
-</tbody>
-
-</table>

@@ -17,6 +17,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | --- | --- | --- |
 | const int flags | The flags of this cvar. |
 | const float value | The value of this cvar as a float. |
-</tbody>
-
-</table>

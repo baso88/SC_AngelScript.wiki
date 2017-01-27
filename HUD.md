@@ -8,6 +8,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | HUD_PRINTCONSOLE | Print to the client's console. |
 | HUD_PRINTTALK | Print to game chat. |
 | HUD_PRINTCENTER | Print to center of screen. |
-</tbody>
-
-</table>

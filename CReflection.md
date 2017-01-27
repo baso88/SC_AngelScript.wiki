@@ -17,6 +17,3 @@ A single global instance exists:
 | --- | --- | --- |
 | IReflectionGroup Engine | Engine group. |
 | IReflectionGroup Module | Module group. |
-</tbody>
-
-</table>

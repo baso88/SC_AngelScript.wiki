@@ -10,6 +10,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | at_warning | Prints 'Warning: '. |
 | at_error | Prints 'Error: '. |
 | at_logged | Server print to console (only in multiplayer games). |
-</tbody>
-
-</table>

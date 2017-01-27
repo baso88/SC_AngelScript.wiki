@@ -11,6 +11,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | CONTENTS_LAVA | Similar to water. Slows movement more than water and slime. |
 | CONTENTS_SKY | Sky brush. |
 | CONTENTS_LADDER | A ladder brush. |
-</tbody>
-
-</table>

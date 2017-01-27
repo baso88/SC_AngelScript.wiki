@@ -15,6 +15,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | matRocks | Rocks. |
 | matNone | None. |
 | matLastMaterial | Used to check if an integer is a valid material. If the integer is 0 <= integer < matLastMaterial, it is a material. |
-</tbody>
-
-</table>

@@ -57,6 +57,3 @@ API documentation is available here.
 | [KeyValueBuffer](/baso88/SC_AngelScript/wiki/KeyValueBuffer) | Buffer that stores key value pairs. |
 | [TE_BOUNCE](/baso88/SC_AngelScript/wiki/TE_BOUNCE) | Sounds to play when using [CEntityFuncs::EjectBrass](/baso88/SC_AngelScript/wiki/EntityFuncs#ejectbrass). |
 | [Materials](/baso88/SC_AngelScript/wiki/Materials) | Material types used by breakables. |
-</tbody>
-
-</table>

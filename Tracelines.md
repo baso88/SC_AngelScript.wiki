@@ -56,6 +56,3 @@ There are a number of traces that can be performed:
 | human_hull | 1 | -16, -16, -36 | 16, 16, 36 | 32x32x72 |
 | large_hull | 2 | -32, -32, -32 | 32, 32, 32 | 64x64x64 |
 | head_hull | 3 | -16, -16, -18 | 16, 16, 18 | 32x32x36 |
-</tbody>
-
-</table>

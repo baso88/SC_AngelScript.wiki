@@ -21,6 +21,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | bool HasArguments() const | Returns whether this instance holds any arguments. |
 | void Clear() | Clears this instance's data. |
 | bool SetArguments(...) | Sets the arguments this instance contains. Supports a [variable number of arguments](/baso88/SC_AngelScript/wiki/Varargs). |
-</tbody>
-
-</table>

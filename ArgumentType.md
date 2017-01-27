@@ -11,6 +11,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | AT_PRIMITIVE | Argument is a primitive type. |
 | AT_OBJECT | Argument is an object type. |
 | AT_ENUM | Argument is an enum type. |
-</tbody>
-
-</table>

@@ -7,6 +7,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | WALKMOVE_NORMAL | Normal walkmove. |
 | WALKMOVE_WORLDONLY | Doesn't hit ANY entities, no matter what the solid type. |
 | WALKMOVE_CHECKONLY | Move, but don't touch triggers. |
-</tbody>
-
-</table>

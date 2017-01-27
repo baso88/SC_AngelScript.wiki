@@ -14,6 +14,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | bool IsCompatible(const Callable@ pCallable) const | Returns whether the given object type is compatible with this one. |
 | Function@ opCast() | Explicitly casts to sub type. |
 | Method@ opCast() | Explicitly casts to sub type. |
-</tbody>
-
-</table>

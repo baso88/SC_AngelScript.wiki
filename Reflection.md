@@ -18,6 +18,3 @@ The Reflection API provided by Sven Co-op allows for some runtime evaluation of 
 | Enum | Description |
 | --- | --- | --- |
 | [ArgumentType](/baso88/SC_AngelScript/wiki/ArgumentType) | What the type of an argument is. |
-</tbody>
-
-</table>

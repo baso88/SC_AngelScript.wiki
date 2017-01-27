@@ -10,6 +10,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | --- | --- | --- |
 | bool HasReturnValue() const | Returns whether there is a return value or not. |
 | any@ ToAny() const | Returns the return value as an any instance, if there was a return value. |
-</tbody>
-
-</table>

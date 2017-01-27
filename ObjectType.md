@@ -16,6 +16,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | bool IsCompatible(const ObjectType@ pObjectType) const | Returns whether the given object type is compatible with this one. |
 | bool DerivesFrom(const string& in szName) const | Returns whether this object derives from the given type. |
 | bool DerivesFrom(const ObjectType@ pObjectType) const | Returns whether this object derives from the given type. |
-</tbody>
-
-</table>

@@ -16,6 +16,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | string GetValue(const string& in szKey) const | Gets a key value. |
 | void SetValue(const string& in szKey, const string& in szValue) const | Sets a key value. |
 | void RemoveValue(const string& in szKey) | Removes a key value. If this is a physics key buffer, this will set the key to an empty string instead. |
-</tbody>
-
-</table>

@@ -6,6 +6,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | --- | --- | --- |
 | SATCHEL_DETONATE | Detonates all satchel charges owned by a player. |
 | SATCHEL_RELEASE | Release all satches charges owned by a player from their owner. |
-</tbody>
-
-</table>

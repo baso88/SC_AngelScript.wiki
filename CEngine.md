@@ -44,6 +44,3 @@ The global trace variables can be retrieved as a [TraceResult](/baso88/SC_AngelS
 | cdAudioTrack | If set, plays the set CD audio track. (May not work) |
 | maxClients | Maximum number of connected clients. Corresponds to the maxplayers cvar value on server start. |
 | maxEntities | Maximum number of entities that can exist at the same time. Includes the world and clients. |
-</tbody>
-
-</table>

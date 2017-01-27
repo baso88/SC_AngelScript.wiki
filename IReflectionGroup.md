@@ -14,6 +14,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | ObjectType@ FindObjectType(const string& in szName, bool fSearchByDecl = false) | Finds an object type. Searches by name by default, searches by declaration if fSearchByDecl is set to true. |
 | uint GetObjectTypeCount() const | Gets the number of object types. |
 | ObjectType@ GetObjectTypeByIndex(uint uiIndex) const | Gets the object type at the given index. |
-</tbody>
-
-</table>

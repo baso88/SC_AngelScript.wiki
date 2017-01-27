@@ -7,6 +7,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | TE_BOUNCE_NULL | Don't play any sounds. |
 | TE_BOUNCE_SHELL | Plays "player/pl_shell%i.wav", where %i is a randomly selected value in the range [1, 3]. |
 | TE_BOUNCE_SHOTSHELL | Plays "weapons/sshell%i.wav", where %i is a randomly selected value in the range [1, 3]. |
-</tbody>
-
-</table>

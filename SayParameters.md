@@ -16,6 +16,3 @@ Type: Reference type.
 | ClientSayType GetSayType() const | Gets the say type of this text. |
 | const string& GetCommand() const | Gets the entire command string. |
 | const [CCommand](/baso88/SC_AngelScript/wiki/CCommand)@ GetArguments() const | Gets the arguments in this command. |
-</tbody>
-
-</table>

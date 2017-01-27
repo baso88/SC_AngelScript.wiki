@@ -304,6 +304,3 @@ Plays a hit sound based on the trace result's hit target. Returns the volume at 
 | vecSrc | Starting point for texture trace. Typically the location where a bullet is being fired from, or where a melee weapon starts its trace from. |
 | vecEnd | End point for texture trace. Typically the location that defines the end position that a bullet traceline goes to, or where a melee weapon ends its trace at. |
 | iBulletType | See the [Bullet](/baso88/SC_AngelScript/wiki/Bullet) enum. |
-</tbody>
-
-</table>

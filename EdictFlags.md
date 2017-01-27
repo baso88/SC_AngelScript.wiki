@@ -35,6 +35,3 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 | FL_CUSTOMENTITY | This is a custom entity (beam). |
 | FL_KILLME | This entity is marked for death -- This allows the engine to kill ents at the appropriate time. |
 | FL_DORMANT | Entity is dormant, no updates to client. |
-</tbody>
-
-</table>
