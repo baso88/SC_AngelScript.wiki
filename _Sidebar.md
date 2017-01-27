@@ -1,0 +1,6 @@
+*   [Home](/baso88/SC_Angelscript/wiki/Home)
+*   [API Documentation](/baso88/SC_Angelscript/wiki/API-Documentation)
+*   [Plugin Documentation](/baso88/SC_Angelscript/wiki/Plugin-Documentation)
+*   [Map Script Documentation](/baso88/SC_Angelscript/wiki/Map-Script-Documentation)
+*   [Tutorials](/baso88/SC_Angelscript/wiki/Tutorials)
+*   [Samples](/baso88/SC_Angelscript/wiki/Samples)
