@@ -1,6 +1,6 @@
 Throws sprites in some direction. Sprites have gravity, fade out, and pass through the world.
 
-![](https://camo.githubusercontent.com/71f72c343ce6dc61c2ca26a20e76fb601d41f3ff/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f5350524954455f53505241592e474946)
+![](images/TE_SPRITE_SPRAY.gif)
 
 ### [](#parameters)Parameters
 

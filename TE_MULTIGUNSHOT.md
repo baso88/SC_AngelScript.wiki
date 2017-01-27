@@ -2,7 +2,7 @@ Applies multiple decals on the targgeted surface (brush entity or world). A rico
 
 Unlike the other decal methods, the position of a decal is determined by the intersection of a shoot vector and a wall.
 
-![](https://camo.githubusercontent.com/564d796e56fc97cd4b6c5229a4859ba4ba8f8d22/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4d554c544947554e53484f542e474946)
+![](images/TE_MULTIGUNSHOT.gif)
 
 ### [](#parameters)Parameters
 

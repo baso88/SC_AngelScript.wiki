@@ -1,6 +1,6 @@
 Applies a decal to a world or entity surface. Also spawns some black particles and a spark or two.
 
-![](https://camo.githubusercontent.com/435dd8bf09a9a4025c7f5e6d26bb27e4d9efb80c/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f47554e53484f54444543414c2e474946)
+![](images/TE_DECAL.gif)
 
 ### [](#parameters)Parameters
 

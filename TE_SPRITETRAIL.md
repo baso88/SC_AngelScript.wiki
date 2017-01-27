@@ -1,6 +1,6 @@
 Spawns sprites along a line or from a single point. Sprites collide with the world, fall to the ground, and eventually fadeout.
 
-![](https://camo.githubusercontent.com/3c7e2f3aec54031916e11a30d4b631da57b6a756/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f535052495445545241494c2e474946)
+![](images/TE_SPRITETRAIL.gif)
 
 ### [](#parameters)Parameters
 

@@ -1,6 +1,6 @@
 An animated sprite. Plays once.
 
-![](https://camo.githubusercontent.com/a000ca5ad7d0d56985d2b04ecac8871c55fecfcc/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f5350524954452e474946)
+![](images/TE_SPRITE.gif)
 
 ### [](#parameters)Parameters
 

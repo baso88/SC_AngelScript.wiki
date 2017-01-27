@@ -1,6 +1,6 @@
 A swirl of gray particles.
 
-![](https://camo.githubusercontent.com/022c9e46df10d2203f2162c6aa69689095693248/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f54454c45504f52542e474946)
+![](images/TE_TELEPORT.gif)
 
 ### [](#parameters)Parameters
 

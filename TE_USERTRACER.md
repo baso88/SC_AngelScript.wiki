@@ -2,7 +2,7 @@ Shoots a customizable bullet tracer.
 
 Due to the low precision of the **life** parameter, the tracer distance is much less accurate than [TE_TRACER](/baso88/SC_AngelScript/wiki/TE_TRACER).
 
-![](https://camo.githubusercontent.com/8872feae3920f7881cc88398dc5120024a860f4a/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f555345525452414345522e474946)
+![](images/TE_USERTRACER.gif)
 
 ### [](#parameters)Parameters
 

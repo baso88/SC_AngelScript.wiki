@@ -1,6 +1,6 @@
 Expanding cube of colored particles.
 
-![](https://camo.githubusercontent.com/9d7233926f45464dea474e93d645c5c26f2497c5/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f5041525449434c4542555253542e474946)
+![](images/TE_PARTICLEBURST.gif)
 
 ### [](#parameters)Parameters
 

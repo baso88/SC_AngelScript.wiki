@@ -1,6 +1,6 @@
 An animated sprite that moves upward at 30 units per second. Plays once.
 
-![](https://camo.githubusercontent.com/1a0532d4e1b5264ad69c1a7e46c5a98b7960afa9/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f534d4f4b452e474946)
+![](images/TE_SMOKE.gif)
 
 ### [](#parameters)Parameters
 

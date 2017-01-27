@@ -1,6 +1,6 @@
 Attaches a sprite or model to the target player.
 
-![](https://camo.githubusercontent.com/efe1501f0a472e0748379bbaa634a799d127322b/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f504c415945524154544143484d454e542e474946)
+![](images/TE_PLAYERATTACHMENT.gif)
 
 ### [](#parameters)Parameters
 

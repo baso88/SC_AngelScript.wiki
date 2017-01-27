@@ -2,7 +2,7 @@ A spherical dynamic light that fades over time and only affects point entities. 
 
 I can't figure out how to set up the light properly. It just looks like crap no matter what I try.
 
-![](https://camo.githubusercontent.com/b3c6728db50b9ca3d121ea1b7979544c1f3ad59d/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f454c494748542e474946)
+![](images/TE_ELIGHT.gif)
 
 ### [](#parameters)Parameters
 

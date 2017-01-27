@@ -1,6 +1,6 @@
 Draws a dotted line between two points. Colors with green in them don't seem to work very well.
 
-![](https://camo.githubusercontent.com/851b41313925211d6996fc2301a5a78033a90242/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4c494e452e474946)
+![](images/TE_LINE.gif)
 
 ### [](#parameters)Parameters
 

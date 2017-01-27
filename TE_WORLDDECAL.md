@@ -1,6 +1,6 @@
 Applies a decal to a world surface. Uses texture indexes 0 to 255.
 
-![](https://camo.githubusercontent.com/2947258886c536d3375880e7aa192af7fb2349ad/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f444543414c2e474946)
+![](images/TE_DECAL.gif)
 
 ### [](#parameters)Parameters
 

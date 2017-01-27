@@ -1,6 +1,6 @@
 The standard Half-Life explosion. The sprite moves upward at 8 units per second.
 
-![](https://camo.githubusercontent.com/cd0261adc52b6ca1495b37a1b19a8f404fffef5f/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4558504c4f53494f4e2e474946)
+![](images/TE_EXPLOSION.gif)
 
 ### [](#parameters)Parameters
 

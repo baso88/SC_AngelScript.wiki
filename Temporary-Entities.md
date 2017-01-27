@@ -55,7 +55,7 @@ See the [Code Comments](#code-comments) section or the [example script](http://w
 |       |       |
 | :---: | :---: |
 | [TE_GUNSHOT](/baso88/SC_AngelScript/wiki/TE_GUNSHOT) ![](images/TE_GUNSHOT.gif) | [TE_TAREXPLOSION](/baso88/SC_AngelScript/wiki/TE_TAREXPLOSION) ![](images/TE_TAREXPLOSION.gif) |
-| [TE_EXPLOSION2](/baso88/SC_AngelScript/wiki/TE_EXPLOSION2) ![](https://camo.githubusercontent.com/0e3728c49b28141c7b7df4c6f807ee4df59775a1/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4558504c4f53494f4e322e474946) | [TE_PARTICLEBURST](/baso88/SC_AngelScript/wiki/TE_PARTICLEBURST) ![](images/TE_PARTICLEBURST.gif) |
+| [TE_EXPLOSION2](/baso88/SC_AngelScript/wiki/TE_EXPLOSION2) ![](images/TE_EXPLOSION2.gif) | [TE_PARTICLEBURST](/baso88/SC_AngelScript/wiki/TE_PARTICLEBURST) ![](images/TE_PARTICLEBURST.gif) |
 | [TE_LAVASPLASH](/baso88/SC_AngelScript/wiki/TE_LAVASPLASH) ![](images/TE_LAVASPLASH.gif) | [TE_TELEPORT](/baso88/SC_AngelScript/wiki/TE_TELEPORT) ![](images/TE_TELEPORT.gif) |
 | [TE_LINE](/baso88/SC_AngelScript/wiki/TE_LINE) ![](images/TE_LINE.gif) | [TE_SHOWLINE](/baso88/SC_AngelScript/wiki/TE_SHOWLINE) ![](images/TE_SHOWLINE.gif) |
 | [TE_BOX](/baso88/SC_AngelScript/wiki/TE_BOX) ![](images/TE_BOX.gif) | [TE_BLOODSTREAM](/baso88/SC_AngelScript/wiki/TE_BLOODSTREAM) ![](images/TE_BLOODSTREAM.gif) |

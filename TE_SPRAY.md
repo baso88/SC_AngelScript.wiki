@@ -1,6 +1,6 @@
 Throws sprites or models in some direction.
 
-![](https://camo.githubusercontent.com/d36a66ac293185a78081081ee58d9ee376321de4/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f53505241592e474946)
+![](images/TE_SPRAY.gif)
 
 ### [](#parameters)Parameters
 

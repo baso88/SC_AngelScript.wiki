@@ -1,6 +1,6 @@
 A spherical dynamic light that fades over time.
 
-![](https://camo.githubusercontent.com/1ca09d18a46a45d510988380c3b55f4b266b2237/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f444c494748542e474946)
+![](images/TE_DLIGHT.gif)
 
 ### [](#parameters)Parameters
 

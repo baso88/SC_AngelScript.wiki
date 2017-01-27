@@ -1,6 +1,6 @@
 Fills the player's collision box with sprites. A single sprite floats up and away from the player, disappearing shortly after.
 
-![](https://camo.githubusercontent.com/cf876397ab4ecd7973d9633de07243710ce21115/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f504c41594552535052495445532e474946)
+![](images/TE_PLAYERSPRITES.gif)
 
 ### [](#parameters)Parameters
 

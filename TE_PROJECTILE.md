@@ -1,6 +1,6 @@
 Shoots a model in some direction. The model has no gravity and kills itself after colliding with an entity or the world.
 
-![](https://camo.githubusercontent.com/5a3e9ea309fbccfb74af69492c6f0532a30efa8b/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f50524f4a454354494c452e474946)
+![](images/TE_PROJECTILE.gif)
 
 ### [](#parameters)Parameters
 

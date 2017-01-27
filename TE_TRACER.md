@@ -1,6 +1,6 @@
 Standard bullet tracer effect.
 
-![](https://camo.githubusercontent.com/9100fb84258df7683e642a5f9e086644e31107fb/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f5452414345522e474946)
+![](images/TE_TRACER.gif)
 
 ### [](#parameters)Parameters
 

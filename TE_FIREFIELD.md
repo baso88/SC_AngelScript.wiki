@@ -1,6 +1,6 @@
 Spawns randomly positioned sprites in a cube or on a square plane.
 
-![](https://camo.githubusercontent.com/27a982dbafd235fc3518efbc084653f6e8b013a4/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f464952454649454c442e474946)
+![](images/TE_FIREFIELD.gif)
 
 ### [](#parameters)Parameters
 

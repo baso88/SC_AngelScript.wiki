@@ -1,6 +1,6 @@
 Applies a player's custom spray to a world or entity surface.
 
-![](https://camo.githubusercontent.com/7694fad18edd7aadca870b078295d0a2f48f735c/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f504c41594552444543414c2e474946)
+![](images/TE_DECAL.gif)
 
 ### [](#parameters)Parameters
 

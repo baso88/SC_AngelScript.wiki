@@ -1,6 +1,6 @@
 Shoots multiple tracers in some direction, affected by gravity.
 
-![](https://camo.githubusercontent.com/5bb749c2e53ebb5709ac14c99bac710150e7385e/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f53545245414b5f53504c4153482e474946)
+![](images/TE_STREAK_SPLASH.gif)
 
 ### [](#parameters)Parameters
 

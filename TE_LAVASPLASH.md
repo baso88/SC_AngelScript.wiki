@@ -1,6 +1,6 @@
 A large field of red particles expanding slowly.
 
-![](https://camo.githubusercontent.com/8f8361925049f870a032be0ecb7ef3d9f52120e3/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4c41564153504c4153482e474946)
+![](images/TE_LAVASPLASH.gif)
 
 ### [](#parameters)Parameters
 

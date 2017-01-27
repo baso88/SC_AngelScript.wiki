@@ -1,6 +1,6 @@
 A sprite that slowly fades out after its life expires. Not animated.
 
-![](https://camo.githubusercontent.com/0a68cc423e973ece68d3e0f18065960724fc966c/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f474c4f575350524954452e474946)
+![](images/TE_GLOWSPRITE.gif)
 
 ### [](#parameters)Parameters
 

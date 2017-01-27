@@ -1,6 +1,6 @@
 Group of tracers moving towards a point.
 
-![](https://camo.githubusercontent.com/51b02b4d5d6ea7090f3d25c3481f1068f0766ada/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f494d504c4f53494f4e2e474946)
+![](images/TE_IMPLOSION.gif)
 
 ### [](#parameters)Parameters
 

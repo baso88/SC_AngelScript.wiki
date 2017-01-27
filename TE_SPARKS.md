@@ -1,6 +1,6 @@
 A flashing sprite combined with a small splash of tracers. Sound effect not included.
 
-![](https://camo.githubusercontent.com/948d3d9094d147ee826bdfaf87ff72ddc8b2fbde/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f535041524b532e474946)
+![](images/TE_SPARKS.gif)
 
 ### [](#parameters)Parameters
 

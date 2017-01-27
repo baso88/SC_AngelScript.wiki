@@ -1,6 +1,6 @@
 Spawns multiple rotating models with gravity, collisions, particle trails, and flashing orange lights.
 
-![](https://camo.githubusercontent.com/7dac5c7985f238e5f3a757e39ee1476185514edb/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4558504c4f44454d4f44454c2e474946)
+![](images/TE_EXPLODEMODEL.gif)
 
 ### [](#parameters)Parameters
 

@@ -1,6 +1,6 @@
 Small group of gray dots with a ricochet sound.
 
-![](https://camo.githubusercontent.com/1b625e061b3fc25daf41aa98a704580b3210f5e4/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f47554e53484f542e474946)
+![](images/TE_GUNSHOT.gif)
 
 ### [](#parameters)Parameters
 

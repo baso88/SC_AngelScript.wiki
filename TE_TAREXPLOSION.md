@@ -1,6 +1,6 @@
 Burst of yellow-ish particles and an explosion sound.
 
-![](https://camo.githubusercontent.com/813d22e991d41576beb4a9ce7698031950c6378a/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f5441524558504c4f53494f4e2e474946)
+![](images/TE_TAREXPLOSION.gif)
 
 ### [](#parameters)Parameters
 

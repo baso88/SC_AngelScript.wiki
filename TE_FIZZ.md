@@ -1,6 +1,6 @@
 Spawns randomly positioned sprites inside of a brush entity. The sprites float from bottom to top inside of the brush.
 
-![](https://camo.githubusercontent.com/5c8c598c1bea994baf84f58497076ac2f3cd4f82/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f46495a5a2e474946)
+![](images/TE_FIZZ.gif)
 
 ### [](#parameters)Parameters
 

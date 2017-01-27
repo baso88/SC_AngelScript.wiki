@@ -1,6 +1,6 @@
 Quake-style explosion. Burst of colormaped (base palette) particles and an explosion sound.
 
-![](https://camo.githubusercontent.com/0e3728c49b28141c7b7df4c6f807ee4df59775a1/687474703a2f2f773030746775792e6e6f2d69702e6f72672f66696c65732f74655f676966732f54455f4558504c4f53494f4e322e474946)
+![](images/TE_EXPLOSION2.gif)
 
 ### [](#parameters)Parameters
 
