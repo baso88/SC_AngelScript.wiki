@@ -8,7 +8,7 @@ Ejects two streams of colored particles that fall to the ground. One stream is m
 | --- | --- | --- |
 | Vector | pos | Sarting position for the effect |
 | Vector | dir | Direction of the stream |
-| uint8 | color | Sprite color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | color | Sprite color (index in [Engine Palette #1](Temporary-Entities#engine-palette-1)) |
 | uint8 | speed | Particle ejection speed |
 
 ### [](#api-function)API Function

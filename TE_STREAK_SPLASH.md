@@ -8,7 +8,7 @@ Shoots multiple tracers in some direction, affected by gravity.
 | --- | --- | --- |
 | Vector | pos | Center point for the effect |
 | Vector | dir | Direction of the tracers |
-| uint8 | color | Tracer color (index in [Engine Pallete #2](Temporary-Entities#engine-pallete-2)) |
+| uint8 | color | Tracer color (index in [Engine Palette #2](Temporary-Entities#engine-palette-2)) |
 | uint16 | count | Number of tracers to spawn |
 | uint16 | speed | Initial tracer speed |
 | uint16 | speedNoise | Amount to randomize speed and direction |

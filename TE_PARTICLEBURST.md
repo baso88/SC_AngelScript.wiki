@@ -8,7 +8,7 @@ Expanding cube of colored particles.
 | --- | --- | --- |
 | Vector | pos | Center point for the effect |
 | uint16 | radius | Radius of the particle cube when fully expanded |
-| uint8 | color | Particle color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | color | Particle color (index in [Engine Palette #1](Temporary-Entities#engine-palette-1)) |
 | uint8 | life | Duration of the effect (seconds * 0.1) |
 
 ### [](#api-function)API Function

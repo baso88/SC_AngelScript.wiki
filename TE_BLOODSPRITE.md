@@ -9,7 +9,7 @@ A downward spray of sprites with an animated sprite in the center.
 | Vector | pos | Center point of the effect |
 | string | sprite1 | Animated sprite in the center (alpha transparency) |
 | string | sprite2 | Animated sprites sprayed down from the center point (alpha transparency) |
-| uint8 | color | Sprite color (index in [Engine Pallete #1](Temporary-Entities#engine-pallete-1)) |
+| uint8 | color | Sprite color (index in [Engine Palette #1](Temporary-Entities#engine-palette-1)) |
 | uint8 | scale | Sprite scale * 0.1 |
 
 ### [](#api-function)API Function
