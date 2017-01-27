@@ -10,10 +10,7 @@ Throws a rotating model with gravity, collisions, and sound effects. Models don'
 | Vector | velocity | Speed and direction of the model |
 | float | yaw | Initial yaw rotation of the model |
 | string | model | Model to display |
-| uint8 | bounceSound | Possible values:  
-0 : No Sound  
-1 : Bullet casing  
-2 : Shotgun shell |
+| uint8 | bounceSound | Possible values:  <br />0 : No Sound  <br />1 : Bullet casing  <br />2 : Shotgun shell |
 | uint8 | life | Time to display model (seconds * 0.1) |
 
 ### [](#api-function)API Function

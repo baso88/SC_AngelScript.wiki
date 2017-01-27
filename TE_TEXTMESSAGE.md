@@ -8,10 +8,7 @@ Basically just a game_text. Don't bother using the NetworkMessage version as the
 | uint8 | channel | Text Channel (only 0-3 are valid?) |
 | uint16 | x | X position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16) |
 | uint16 | y | Y position on screen. -1 should center but doesn't for some reason (yes, I've tried 65535 and int16) |
-| uint8 | effect | Possible effects:  
-0 : fade in/out  
-1 : flickery credits  
-2 : Scan in (write char by char) |
+| uint8 | effect | Possible effects:  <br />0 : fade in/out  <br />1 : flickery credits  <br />2 : Scan in (write char by char) |
 | Color | textColor | Color of the text |
 | Color | effectColor | Text color during effect animation |
 | uint16 | fadeInTime | Time to fade in |

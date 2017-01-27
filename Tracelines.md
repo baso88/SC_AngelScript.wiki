@@ -51,7 +51,7 @@ There are a number of traces that can be performed:
 ### [](#hull_number-enum)HULL_NUMBER enum
 
 | Constant | Hull # | Default Mins | Default Maxs | Default Size |
-| --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | point_hull | 0 | 0, 0, 0 | 0, 0, 0 | 0x0x0 |
 | human_hull | 1 | -16, -16, -36 | 16, 16, 36 | 32x32x72 |
 | large_hull | 2 | -32, -32, -32 | 32, 32, 32 | 64x64x64 |

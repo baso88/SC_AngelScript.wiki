@@ -15,16 +15,7 @@ This is the effect used when you destroy a func_breakable.
 | string | model | Model to display |
 | uint8 | count | Number of models to spawn |
 | uint8 | life | Time to display all models (seconds * 0.1) |
-| uint8 | flags | Choose only one of the following flags:  
-1 : Glass sounds and models draw at 50% opacity  
-2 : Metal sounds  
-4 : Flesh sounds  
-8 : Wood sounds  
-64 : Rock sounds  
-
-The following flags can be enabled in addition to the flag selected above:  
-16 : Particle trails  
-32 : 50% opacity |
+| uint8 | flags | Choose only one of the following flags:  <br />1 : Glass sounds and models draw at 50% opacity  <br />2 : Metal sounds  <br />4 : Flesh sounds  <br />8 : Wood sounds  <br />64 : Rock sounds  <br /><br />The following flags can be enabled in addition to the flag selected above:  <br />16 : Particle trails  <br />32 : 50% opacity |
 
 ### [](#api-function)API Function
 
