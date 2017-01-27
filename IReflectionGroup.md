@@ -2,7 +2,7 @@ Represents a group of classes and functions.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/IReflectionGroup.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/IReflectionGroup.htm).
 
 ### [](#methods)Methods
 

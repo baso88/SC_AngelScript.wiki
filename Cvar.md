@@ -2,7 +2,7 @@ Cvar is a read-only object type that can be used to access cvar data.
 
 Use [CEngineFuncs::CVarSetFloat](/baso88/SC_AngelScript/wiki/EngineFuncs#cvarsetfloat) and [CEngineFuncs::CVarSetString](/baso88/SC_AngelScript/wiki/EngineFuncs#cvarsetstring) to change the value.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Cvar.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Cvar.htm).
 
 ### [](#methods)Methods
 

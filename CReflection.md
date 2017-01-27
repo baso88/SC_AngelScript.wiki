@@ -2,7 +2,7 @@ Provides access to Sven Co-op's Reflection API.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/CReflection.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CReflection.htm).
 
 A single global instance exists:
 

@@ -4,7 +4,7 @@ It is primarily used by CBaseEntity's FireBullets method to determine which skil
 
 Note that FireBullets will draw decals for monster bullets, but not player bullets. This is because player bullets are normally handled by the game's client side prediction code, which will locally handle effects. Regardless of what value you pass for the draw argument, if the entity FireBullets is called on is a player, it will never draw decals.
 
-HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Bullet.htm).
+HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Bullet.htm).
 
 ### [](#constants)Constants
 

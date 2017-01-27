@@ -1,6 +1,6 @@
 This enumeration is used for [CGame::AlertMessage](/baso88/SC_AngelScript/wiki/CGame#alertmessage) to control when a message is sent to the server console.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/ALERT_TYPE.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ALERT_TYPE.htm).
 
 | Constant | Description |
 | --- | --- | --- |

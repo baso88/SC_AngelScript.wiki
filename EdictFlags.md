@@ -1,6 +1,6 @@
 This enumeration contains flags that can be set on [entvars_t::flags](/baso88/SC_AngelScript/wiki/entvars_t%23flags#flags).
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/EdictFlags.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/EdictFlags.htm).
 
 | Constant | Description |
 | --- | --- | --- |

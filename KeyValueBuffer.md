@@ -6,7 +6,7 @@ The physics string buffer contains settings that the physics code accesses. It c
 
 You should not maintain a handle to KeyValueBuffer instances. When you are done using it, make sure no references exist remain.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/KeyValueBuffer.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/KeyValueBuffer.htm).
 
 ### [](#methods)Methods
 

@@ -1,6 +1,6 @@
 The sound system allows you to play sounds, sentences and sentence groups, complete with sound replacement.
 
-HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/CSoundEngine.htm).
+HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CSoundEngine.htm).
 
 Implemented in the CSoundEngine class.
 

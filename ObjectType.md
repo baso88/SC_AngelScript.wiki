@@ -2,7 +2,7 @@ Represents an object type.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/ObjectType.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ObjectType.htm).
 
 ### [](#methods)Methods
 

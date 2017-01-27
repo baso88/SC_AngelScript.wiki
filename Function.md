@@ -2,7 +2,7 @@ Represents a callable function.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Function.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Function.htm).
 
 Inherits from [Callable](/baso88/SC_AngelScript/wiki/Callable).
 

@@ -2,7 +2,7 @@ This class can hold arguments for a function or method call.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Arguments.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Arguments.htm).
 
 ### [](#constructors)Constructors
 

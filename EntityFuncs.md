@@ -1,6 +1,6 @@
 The class CEntityFuncs provides an interface that can be used to access methods that operate on entities.
 
-HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/CEntityFuncs.htm).
+HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CEntityFuncs.htm).
 
 A single global instance exists:
 

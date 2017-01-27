@@ -1,6 +1,6 @@
 This class contains methods integral to the operation of the game. You will often use these.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/CGame.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CGame.htm).
 
 A single global instance exists:
 

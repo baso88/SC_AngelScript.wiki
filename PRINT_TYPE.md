@@ -1,6 +1,6 @@
 The PRINT_TYPE enumeration contains the kinds of locations that a [ClientPrintf](/baso88/SC_AngelScript/wiki/EngineFuncs#ClientPrintf) operation can output text to.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/PRINT_TYPE.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/PRINT_TYPE.htm).
 
 | Constant | Description |
 | --- | --- | --- |

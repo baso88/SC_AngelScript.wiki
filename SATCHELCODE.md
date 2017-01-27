@@ -1,6 +1,6 @@
 This enumeration contains possible actions to take when using [CEntityFuncs::UseSatchelCharges](/baso88/SC_AngelScript/wiki/EntityFuncs#UseSatchelCharges).
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/SATCHELCODE.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/SATCHELCODE.htm).
 
 | Constant | Description |
 | --- | --- | --- |

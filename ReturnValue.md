@@ -2,7 +2,7 @@ Represents a return value of a reflection function call.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/ReturnValue.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ReturnValue.htm).
 
 ### [](#methods)Methods
 

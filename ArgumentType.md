@@ -2,7 +2,7 @@ This enumeration contains the kinds that a function argument can be.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/ArgumentType.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ArgumentType.htm).
 
 | Constant | Description |
 | --- | --- | --- |

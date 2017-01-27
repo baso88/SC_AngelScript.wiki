@@ -1,6 +1,6 @@
 Material types used by func_breakable, func_door and func_pushable.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Materials.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Materials.htm).
 
 | Constant | Description |
 | --- | --- | --- |

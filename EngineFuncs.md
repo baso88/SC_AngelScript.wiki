@@ -1,6 +1,6 @@
 The class CEngineFuncs provides an interface that can be used to access some of the engine's features.
 
-HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/CEngineFuncs.htm).
+HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CEngineFuncs.htm).
 
 A single global instance exists:
 

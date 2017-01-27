@@ -1,6 +1,6 @@
 This enumeration contains the kinds of sounds that brass created using [CEntityFuncs::EjectBrass](/baso88/SC_AngelScript/wiki/EntityFuncs#ejectbrass) can make.
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/TE_BOUNCE.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/TE_BOUNCE.htm).
 
 | Constant | Description |
 | --- | --- | --- |

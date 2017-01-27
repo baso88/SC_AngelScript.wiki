@@ -2,7 +2,7 @@ Represents an object that can be called.
 
 Namespace: `Reflection`
 
-The HTML documentation can be found [here](http://samvanheer.github.io/SC_Angelscript/docs/Callable.htm).
+The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Callable.htm).
 
 ### [](#methods)Methods
 
