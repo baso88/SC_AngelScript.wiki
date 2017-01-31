@@ -1,4 +1,4 @@
-The HUD enumeration is used by the [CPlayerFuncs::ClientPrint](/baso88/SC_AngelScript/wiki/PlayerFuncs%23ClientPrint#ClientPrint) and [CPlayerFuncs::ClientPrintAll](/baso88/SC_AngelScript/wiki/PlayerFuncs%23ClientPrintAll#ClientPrintAll) methods to tell clients where to print text.
+The HUD enumeration is used by the [CPlayerFuncs::ClientPrint](PlayerFuncs%23ClientPrint#ClientPrint) and [CPlayerFuncs::ClientPrintAll](PlayerFuncs%23ClientPrintAll#ClientPrintAll) methods to tell clients where to print text.
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/HUD.htm).
 

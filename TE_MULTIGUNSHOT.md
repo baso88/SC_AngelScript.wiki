@@ -17,25 +17,29 @@ Unlike the other decal methods, the position of a decal is determined by the int
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_multigunshot(Vector pos, Vector dir, float spreadX=512.0f, 
-        float spreadY=512.0f, uint8 count=8, string decal="{shot4",
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {   
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_MULTIGUNSHOT);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(dir.x);
-        m.WriteCoord(dir.y);
-        m.WriteCoord(dir.z);
-        m.WriteCoord(spreadX);
-        m.WriteCoord(spreadY);
-        m.WriteByte(count);
-        m.WriteByte(g_EngineFuncs.DecalIndex(decal));
-        m.End();
-    }
+```
+void te_multigunshot(Vector pos, Vector dir, float spreadX=512.0f, 
+	float spreadY=512.0f, uint8 count=8, string decal="{shot4",
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{   
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_MULTIGUNSHOT);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(dir.x);
+	m.WriteCoord(dir.y);
+	m.WriteCoord(dir.z);
+	m.WriteCoord(spreadX);
+	m.WriteCoord(spreadY);
+	m.WriteByte(count);
+	m.WriteByte(g_EngineFuncs.DecalIndex(decal));
+	m.End();
+}
+```

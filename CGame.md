@@ -4,21 +4,27 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 
 A single global instance exists:
 
-    CGame g_Game;
+```
+CGame g_Game;
+```
 
 ### [](#methods)Methods
 
 #### [](#alertmessage)AlertMessage
 
-    bool AlertMessage(ALERT_TYPE aType, const string& in szFormat, ...)
+```
+bool AlertMessage(ALERT_TYPE aType, const string& in szFormat, ...)
+```
 
-Outputs a message to the console. Uses [SC printf formatting style](/baso88/SC_AngelScript/wiki/SCPrintf). Supports a [variable number of arguments](/baso88/SC_AngelScript/wiki/Varargs).
+Outputs a message to the console. Uses [SC printf formatting style](SCPrintf). Supports a [variable number of arguments](Varargs).
 
-See the [ALERT_TYPE](/baso88/SC_AngelScript/wiki/ALERT_TYPE) enum.
+See the [ALERT_TYPE](ALERT_TYPE) enum.
 
 #### [](#precachemodel)PrecacheModel
 
-    int PrecacheModel(const string& in szFileName)
+```
+int PrecacheModel(const string& in szFileName)
+```
 
 Precaches a model.
 
@@ -28,7 +34,9 @@ Returns the model's index.
 
 #### [](#precachemodel-1)PrecacheModel
 
-    int PrecacheModel(CBaseEntity@ pEntity, const string& in szFileName)
+```
+int PrecacheModel(CBaseEntity@ pEntity, const string& in szFileName)
+```
 
 Precaches a model.
 
@@ -38,7 +46,9 @@ Returns the model's index.
 
 #### [](#precacheother)PrecacheOther
 
-    void PrecacheOther(const string& in szClassName)
+```
+void PrecacheOther(const string& in szClassName)
+```
 
 Precaches an entity.
 
@@ -46,7 +56,9 @@ This effectively instances an entity with the given class name, calls precache o
 
 #### [](#precachemonster)PrecacheMonster
 
-    void PrecacheMonster(const string& in szClassName, bool fAlly)
+```
+void PrecacheMonster(const string& in szClassName, bool fAlly)
+```
 
 Precaches a monster entity.
 
@@ -59,24 +71,32 @@ This effectively instances a monster entity with the given class name, calls pre
 
 #### [](#precachegeneric)PrecacheGeneric
 
-    void PrecacheGeneric(const string& in szFileName)
+```
+void PrecacheGeneric(const string& in szFileName)
+```
 
 Precaches a file for download to clients.
 
 #### [](#getgamename)GetGameName
 
-    string GetGameName() const
+```
+string GetGameName() const
+```
 
 Returns the game name.
 
 #### [](#getgameversionstring)GetGameVersionString
 
-    string GetGameVersionString() const
+```
+string GetGameVersionString() const
+```
 
 Returns the game version as a string, e.g. "5.0".
 
 #### [](#getgameversion)GetGameVersion
 
-    uint32 GetGameVersion() const
+```
+uint32 GetGameVersion() const
+```
 
 Returns the game version as a number, e.g. 500: major version, minor version (3.0 becomes 300, 4.0b1 becomes 401, 4.06 becomes 406, 4.5 becomes 450, etc...)

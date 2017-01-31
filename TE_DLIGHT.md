@@ -14,24 +14,28 @@ A spherical dynamic light that fades over time.
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_dlight(Vector pos, uint8 radius=32, Color c=PURPLE, 
-        uint8 life=255, uint8 decayRate=50,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_DLIGHT);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteByte(radius);
-        m.WriteByte(c.r);
-        m.WriteByte(c.g);
-        m.WriteByte(c.b);
-        m.WriteByte(life);
-        m.WriteByte(decayRate);
-        m.End();
-    }
+```
+void te_dlight(Vector pos, uint8 radius=32, Color c=PURPLE, 
+	uint8 life=255, uint8 decayRate=50,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_DLIGHT);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteByte(radius);
+	m.WriteByte(c.r);
+	m.WriteByte(c.g);
+	m.WriteByte(c.b);
+	m.WriteByte(life);
+	m.WriteByte(decayRate);
+	m.End();
+}
+```

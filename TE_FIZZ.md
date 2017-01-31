@@ -12,18 +12,22 @@ Spawns randomly positioned sprites inside of a brush entity. The sprites float f
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_fizz(CBaseEntity@ brushEnt, 
-        string sprite="sprites/bubble.spr", uint8 density=100,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_FIZZ);
-        m.WriteShort(brushEnt.entindex());
-        m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
-        m.WriteByte(density);
-        m.End();
-    }
+```
+void te_fizz(CBaseEntity@ brushEnt, 
+	string sprite="sprites/bubble.spr", uint8 density=100,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_FIZZ);
+	m.WriteShort(brushEnt.entindex());
+	m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
+	m.WriteByte(density);
+	m.End();
+}
+```

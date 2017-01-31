@@ -10,7 +10,9 @@ As with all console commands in plugins, a dot is prefixed to the given name, an
 
 The following commands are available:
 
-*   visible_level: The admin level at which these messages become visible. Default 0, must be between ADMIN_NO and ADMIN_OWNER (0-2 inclusive).
+| Command | Description |
+| --- | --- |
+| visible_level | The admin level at which these messages become visible. Default 0, must be between ADMIN_NO and ADMIN_OWNER (0-2 inclusive). |
 
 ## [](#plugin-configuration)Plugin Configuration
 

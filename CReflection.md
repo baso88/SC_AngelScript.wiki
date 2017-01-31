@@ -6,10 +6,12 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 
 A single global instance exists:
 
-    namespace Reflection
-    {
-    CReflection g_Reflection;
-    }
+```
+namespace Reflection
+{
+CReflection g_Reflection;
+}
+```
 
 ### [](#properties)Properties
 

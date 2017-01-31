@@ -11,18 +11,22 @@ Armor ricochet sprite and sound effect.
 
 ### [](#api-function)API Function
 
-    void CUtility::Ricochet(const Vector& in vecPosition, float flScale)
+```
+void CUtility::Ricochet(const Vector& in vecPosition, float flScale)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_ricochet(Vector pos, uint8 scale=10, 
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_ARMOR_RICOCHET);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteByte(scale);
-        m.End();
-    }
+```
+void te_ricochet(Vector pos, uint8 scale=10, 
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_ARMOR_RICOCHET);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteByte(scale);
+	m.End();
+}
+```

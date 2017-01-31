@@ -17,26 +17,30 @@ The max height is set as the lowest point on the line plus the height value.
 
 ### [](#api-function)API Function
 
-    void CUtility::BubbleTrail(const Vector& in vecFrom, const Vector& in vecTo, int iCount)
+```
+void CUtility::BubbleTrail(const Vector& in vecFrom, const Vector& in vecTo, int iCount)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_bubbletrail(Vector start, Vector end, 
-        string sprite="sprites/bubble.spr", float height=128.0f,
-        uint8 count=16, float speed=16.0f, 
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BUBBLETRAIL);
-        m.WriteCoord(start.x);
-        m.WriteCoord(start.y);
-        m.WriteCoord(start.z);
-        m.WriteCoord(end.x);
-        m.WriteCoord(end.y);
-        m.WriteCoord(end.z);
-        m.WriteCoord(height);
-        m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
-        m.WriteByte(count);
-        m.WriteCoord(speed);
-        m.End();
-    }
+```
+void te_bubbletrail(Vector start, Vector end, 
+	string sprite="sprites/bubble.spr", float height=128.0f,
+	uint8 count=16, float speed=16.0f, 
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_BUBBLETRAIL);
+	m.WriteCoord(start.x);
+	m.WriteCoord(start.y);
+	m.WriteCoord(start.z);
+	m.WriteCoord(end.x);
+	m.WriteCoord(end.y);
+	m.WriteCoord(end.z);
+	m.WriteCoord(height);
+	m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
+	m.WriteByte(count);
+	m.WriteCoord(speed);
+	m.End();
+}
+```

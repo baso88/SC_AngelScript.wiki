@@ -4,13 +4,17 @@ HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/do
 
 A single global instance exists:
 
-    CEntityFuncs g_EntityFuncs;
+```
+CEntityFuncs g_EntityFuncs;
+```
 
 ### [](#methods)Methods
 
 #### [](#createentity)CreateEntity
 
-    CBaseEntity@ CreateEntity(const string& in szClassName, dictionary@ pDictionary = null, bool fSpawn = true)
+```
+CBaseEntity@ CreateEntity(const string& in szClassName, dictionary@ pDictionary = null, bool fSpawn = true)
+```
 
 Create an entity by class name. Pass keyvalues in using the dictionary, if any. Keyvalues must be strings. The class name can be either one of the entities included with the game or a custom entity.
 
@@ -24,7 +28,9 @@ Returns the entity on success, false otherwise.
 
 #### [](#create)Create
 
-    CBaseEntity@ Create(const string& in szClassname, const Vector& in vecOrigin, const Vector& in vecAngles, bool fCreateAndDontSpawn, edict_t@ entOwner = null)
+```
+CBaseEntity@ Create(const string& in szClassname, const Vector& in vecOrigin, const Vector& in vecAngles, bool fCreateAndDontSpawn, edict_t@ entOwner = null)
+```
 
 Creates an entity by class name.
 
@@ -40,7 +46,9 @@ Returns the entity on success, false otherwise.
 
 #### [](#createdecal)CreateDecal
 
-    void CreateDecal(const string& in szDecalName, const Vector& in vecOrigin, const string& in szTargetName = "")
+```
+void CreateDecal(const string& in szDecalName, const Vector& in vecOrigin, const string& in szTargetName = "")
+```
 
 Creates a decal with the specified name. Creating a decal with no name will only work correctly if done at map spawn time.
 
@@ -52,7 +60,9 @@ Creates a decal with the specified name. Creating a decal with no name will only
 
 #### [](#createsprite)CreateSprite
 
-    CSprite@ CreateSprite(const string& in szSpriteName, const Vector& in vecOrigin, bool fAnimated, float flFrameRate = 10.0f)
+```
+CSprite@ CreateSprite(const string& in szSpriteName, const Vector& in vecOrigin, bool fAnimated, float flFrameRate = 10.0f)
+```
 
 Creates a sprite. flFrameRate must be set to a valid value to animate the sprite.
 
@@ -67,7 +77,9 @@ Returns the sprite on success, null otherwise.
 
 #### [](#createbeam)CreateBeam
 
-    CBeam@ CreateBeam(const string& in szSpriteName, int width)
+```
+CBeam@ CreateBeam(const string& in szSpriteName, int width)
+```
 
 Creates a beam entity with the given sprite and width set.
 
@@ -80,7 +92,9 @@ Returns the beam on success, null otherwise.
 
 #### [](#createexplosion)CreateExplosion
 
-    void CreateExplosion(const Vector& in vecCenter, const Vector& in vecAngles, edict_t@ pOwner, int iMagnitude, bool fDoDamage)
+```
+void CreateExplosion(const Vector& in vecCenter, const Vector& in vecAngles, edict_t@ pOwner, int iMagnitude, bool fDoDamage)
+```
 
 Creates an explosion.
 
@@ -94,7 +108,9 @@ Creates an explosion.
 
 #### [](#createdisplacerportal)CreateDisplacerPortal
 
-    CBaseEntity@ CreateDisplacerPortal(const Vector& in vecOrigin, const Vector& in vecVelocity, edict_t@ pOwner, float flDamage, float flRadius)
+```
+CBaseEntity@ CreateDisplacerPortal(const Vector& in vecOrigin, const Vector& in vecVelocity, edict_t@ pOwner, float flDamage, float flRadius)
+```
 
 Creates a displacer portal.
 
@@ -110,7 +126,9 @@ Returns the portal entity on success, null otherwise.
 
 #### [](#createrpgrocket)CreateRPGRocket
 
-    CBaseEntity@ CreateRPGRocket(const Vector& in vecOrigin, const Vector& in vecAngles, edict_t@ pOwner)
+```
+CBaseEntity@ CreateRPGRocket(const Vector& in vecOrigin, const Vector& in vecAngles, edict_t@ pOwner)
+```
 
 Creates an rpg rocket.
 
@@ -124,7 +142,9 @@ Returns the rocket entity on success, null otherwise.
 
 #### [](#createrpgrocket-1)CreateRPGRocket
 
-    CBaseEntity@ CreateRPGRocket(const Vector& in vecOrigin, const Vector& in vecAngles, const Vector& in vecVelocity, edict_t@ pOwner)
+```
+CBaseEntity@ CreateRPGRocket(const Vector& in vecOrigin, const Vector& in vecAngles, const Vector& in vecVelocity, edict_t@ pOwner)
+```
 
 Creates an rpg rocket with custom velocity.
 
@@ -141,13 +161,17 @@ Returns the rocket entity on success, null otherwise.
 
 #### [](#creategib)CreateGib
 
-    CGib@ CreateGib( const Vector& in vecOrigin, const Vector& in vecAngles)
+```
+CGib@ CreateGib( const Vector& in vecOrigin, const Vector& in vecAngles)
+```
 
 Creates a server side gib.
 
 #### [](#shoottimed)ShootTimed
 
-    CGrenade@ ShootTimed(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity, float flTime)
+```
+CGrenade@ ShootTimed(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity, float flTime)
+```
 
 Spawns a timed (hand) grenade.
 
@@ -162,7 +186,9 @@ Returns the grenade entity on success, null otherwise.
 
 #### [](#shootcontact)ShootContact
 
-    CGrenade@ ShootContact(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
+CGrenade@ ShootContact(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
 
 Spawns a contact (AR) grenade.
 
@@ -176,7 +202,9 @@ Returns the grenade entity on success, null otherwise.
 
 #### [](#shootmortar)ShootMortar
 
-    CGrenade@ ShootMortar(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
+CGrenade@ ShootMortar(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
 
 Spawns a mortar grenade.
 
@@ -190,7 +218,9 @@ Returns the mortar entity on success, null otherwise.
 
 #### [](#shootbananacluster)ShootBananaCluster
 
-    CGrenade@ ShootBananaCluster(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
+CGrenade@ ShootBananaCluster(entvars_t@ pevOwner, const Vector& in vecStart, const Vector& in vecVelocity)
+```
 
 Spawn a banana bomb.
 
@@ -204,21 +234,27 @@ Returns the bomb entity on success, null otherwise.
 
 #### [](#usesatchelcharges)UseSatchelCharges
 
-    void UseSatchelCharges(entvars_t@ pevOwner, SATCHELCODE code)
+```
+void UseSatchelCharges(entvars_t@ pevOwner, SATCHELCODE code)
+```
 
 Triggers all satchel charges owned by pevOwner to either be released from ownership, or detonated.
 
-See the [SATCHELCODE](/baso88/SC_AngelScript/wiki/SATCHELCODE) enum.
+See the [SATCHELCODE](SATCHELCODE) enum.
 
 #### [](#spawnheadgib)SpawnHeadGib
 
-    void SpawnHeadGib(entvars_t@ pevVictim)
+```
+void SpawnHeadGib(entvars_t@ pevVictim)
+```
 
 Spawns a head gib for the target victim.
 
 #### [](#spawnrandomgibs)SpawnRandomGibs
 
-    void SpawnRandomGibs(entvars_t@ pevVictim, int cGibs, int iHuman)
+```
+void SpawnRandomGibs(entvars_t@ pevVictim, int cGibs, int iHuman)
+```
 
 Spawns random gibs for the target victim.
 
@@ -230,7 +266,9 @@ Spawns random gibs for the target victim.
 
 #### [](#spawnstickygibs)SpawnStickyGibs
 
-    void SpawnStickyGibs(entvars_t@ pevVictim, const Vector& in vecOrigin, int cGibs)
+```
+void SpawnStickyGibs(entvars_t@ pevVictim, const Vector& in vecOrigin, int cGibs)
+```
 
 Spawns sticky gibs for the target victim.
 
@@ -242,19 +280,25 @@ Spawns sticky gibs for the target victim.
 
 #### [](#setorigin)SetOrigin
 
-    void SetOrigin(CBaseEntity@ entity, const Vector& in vecOrigin)
+```
+void SetOrigin(CBaseEntity@ entity, const Vector& in vecOrigin)
+```
 
 Sets the origin of an entity.
 
 #### [](#setmodel)SetModel
 
-    void SetModel(CBaseEntity@ entity, const string& in szFileName)
+```
+void SetModel(CBaseEntity@ entity, const string& in szFileName)
+```
 
 Sets the model of an entity. Also sets the entity's bounds (entvars_t::mins and entvars_t::maxs). Call SetSize after this if you need to change the entity's bounds.
 
 #### [](#setsize)SetSize
 
-    void SetSize(entvars_t@ pev, const Vector& in vecMin, const Vector& in vecMax)
+```
+void SetSize(entvars_t@ pev, const Vector& in vecMin, const Vector& in vecMax)
+```
 
 Sets the size of an entity.
 
@@ -266,7 +310,9 @@ Sets the size of an entity.
 
 #### [](#findentityinsphere)FindEntityInSphere
 
-    CBaseEntity@ FindEntityInSphere(CBaseEntity@ pStartEntity, const Vector& in vecCenter, float flRadius, const string& in szValue = "", const string& in szKeyword = "targetname")
+```
+CBaseEntity@ FindEntityInSphere(CBaseEntity@ pStartEntity, const Vector& in vecCenter, float flRadius, const string& in szValue = "", const string& in szKeyword = "targetname")
+```
 
 Finds an entity in a sphere. You can optionally filter by keyvalue.
 
@@ -282,7 +328,9 @@ Returns the next entity, or null.
 
 #### [](#findentitybystring)FindEntityByString
 
-    CBaseEntity@ FindEntityByString(CBaseEntity@ pStartEntity, const string& in szKeyword, const string& in szValue)
+```
+CBaseEntity@ FindEntityByString(CBaseEntity@ pStartEntity, const string& in szKeyword, const string& in szValue)
+```
 
 Finds an entity based on a key value pair.
 
@@ -296,7 +344,9 @@ Returns the next entity, or null.
 
 #### [](#findentitybyclassname)FindEntityByClassname
 
-    CBaseEntity@ FindEntityByClassname(CBaseEntity@ startEntity, const string& in name)
+```
+CBaseEntity@ FindEntityByClassname(CBaseEntity@ startEntity, const string& in name)
+```
 
 Finds an entity by class name.
 
@@ -309,7 +359,9 @@ Returns the next entity, or null.
 
 #### [](#findentitytargetname)FindEntityTargetname
 
-    CBaseEntity@ FindEntityByTargetname(CBaseEntity@ startEntity, const string& in name)
+```
+CBaseEntity@ FindEntityByTargetname(CBaseEntity@ startEntity, const string& in name)
+```
 
 Finds an entity by target name.
 
@@ -322,7 +374,9 @@ Returns the next entity, or null.
 
 #### [](#findentitygeneric)FindEntityGeneric
 
-    CBaseEntity@ FindEntityGeneric(const string& in szName, const Vector& in vecSrc, float flRadius)
+```
+CBaseEntity@ FindEntityGeneric(const string& in szName, const Vector& in vecSrc, float flRadius)
+```
 
 Finds an entity by target name in a sphere.
 
@@ -336,7 +390,9 @@ Returns the first entity it finds, or null.
 
 #### [](#monstersinsphere)MonstersInSphere
 
-    int MonstersInSphere(array<CBaseEntity@>@ pArray, const Vector& in vecCenter, float flRadius)
+```
+int MonstersInSphere(array<CBaseEntity@>@ pArray, const Vector& in vecCenter, float flRadius)
+```
 
 Finds monsters in a sphere.
 
@@ -350,7 +406,9 @@ Returns the number of entities it found.
 
 #### [](#entitiesinbox)EntitiesInBox
 
-    int EntitiesInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs, int flagMask)
+```
+int EntitiesInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs, int flagMask)
+```
 
 Finds entities in a box.
 
@@ -359,13 +417,15 @@ Finds entities in a box.
 | pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
 | mins | Minimum bounds. |
 | maxs | Maximum bounds. |
-| flagMask | Bit vector containing [EdictFlags](/baso88/SC_AngelScript/wiki/EdictFlags) constants. Ignored if 0, if an entity does not have any of the flags contained in this mask, it is not added to the list. |
+| flagMask | Bit vector containing [EdictFlags](EdictFlags) constants. Ignored if 0, if an entity does not have any of the flags contained in this mask, it is not added to the list. |
 
 Returns the number of entities it found.
 
 #### [](#targetsinbox)TargetsInBox
 
-    int TargetsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs)
+```
+int TargetsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs)
+```
 
 Finds targets in a box. Anything that could be a target for a monster, like clients, monsters, or brush entities are considered.
 
@@ -379,7 +439,9 @@ Returns the number of entities it found.
 
 #### [](#brushentsinbox)BrushEntsInBox
 
-    int BrushEntsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs)
+```
+int BrushEntsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vector& in maxs)
+```
 
 Finds brush entities in a box.
 
@@ -393,7 +455,9 @@ Returns the number of entities it found.
 
 #### [](#dispatchspawn)DispatchSpawn
 
-    int DispatchSpawn(edict_t@ entity)
+```
+int DispatchSpawn(edict_t@ entity)
+```
 
 Dispatches the spawning of an entity.
 
@@ -401,13 +465,17 @@ Returns 0 if the entity was successfully spawned, -1 if it has been/should be de
 
 #### [](#dispatchkeyvalue)DispatchKeyValue
 
-    bool DispatchKeyValue(edict_t@ entity, const string& in szKeyName, const string& in szValue)
+```
+bool DispatchKeyValue(edict_t@ entity, const string& in szKeyName, const string& in szValue)
+```
 
 Dispatches the passing of a key value pair to an entity.
 
 #### [](#entvarskeyvalue)EntvarsKeyvalue
 
-    bool EntvarsKeyvalue(edict_t@ entity, const string& in szKeyName, const string& in szValue)
+```
+bool EntvarsKeyvalue(edict_t@ entity, const string& in szKeyName, const string& in szValue)
+```
 
 Handles the initialization of keyvalues located in the entity's entvars_t object.
 
@@ -421,27 +489,37 @@ Returns true if the key existed and was initialized.
 
 #### [](#dispatchobjectcollisionbox)DispatchObjectCollisionBox
 
-    void DispatchObjectCollisionBox(edict_t@ entity)
+```
+void DispatchObjectCollisionBox(edict_t@ entity)
+```
 
 Dispatches the initialization of the collision box of an entity.
 
 #### [](#instance)Instance
 
-    CBaseEntity@ Instance(edict_t@ edict)
+```
+CBaseEntity@ Instance(edict_t@ edict)
+```
 
 Gets the entity instance of an edict instance.
 
-    CBaseEntity@ Instance(entvars_t@ vars)
+```
+CBaseEntity@ Instance(entvars_t@ vars)
+```
 
 Gets the entity instance of an entvars instance.
 
-    CBaseEntity@ Instance(int iEdictNum)
+```
+CBaseEntity@ Instance(int iEdictNum)
+```
 
 Gets the entity instance based on an edict number.
 
 #### [](#firetargets)FireTargets
 
-    void FireTargets(const string& in szTargetName, CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue = 0.0f, float flDelay = 0.0f)
+```
+void FireTargets(const string& in szTargetName, CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue = 0.0f, float flDelay = 0.0f)
+```
 
 Triggers targets. If flDelay is nonzero, causes a temporary entity to be spawned to trigger the target at the given time. The temporary entity becomes the caller, not the entity passed in.
 
@@ -456,37 +534,49 @@ Triggers targets. If flDelay is nonzero, causes a temporary entity to be spawned
 
 #### [](#ismastertriggered)IsMasterTriggered
 
-    bool IsMasterTriggered(const string& in szMaster, CBaseEntity@ pActivator)
+```
+bool IsMasterTriggered(const string& in szMaster, CBaseEntity@ pActivator)
+```
 
 Returns whether the master with the given name would be triggered if activated by the given entity.
 
 #### [](#remove)Remove
 
-    void Remove(CBaseEntity@ pEntity)
+```
+void Remove(CBaseEntity@ pEntity)
+```
 
 Removes the given entity before the next frame starts.
 
 #### [](#isvalidentity)IsValidEntity
 
-    bool IsValidEntity(edict_t@ pEntity)
+```
+bool IsValidEntity(edict_t@ pEntity)
+```
 
 Returns whether this is a valid entity.
 
 #### [](#entindex)EntIndex
 
-    int EntIndex(edict_t@ pEdict)
+```
+int EntIndex(edict_t@ pEdict)
+```
 
 Gets the index for the given edict.
 
 #### [](#indexent)IndexEnt
 
-    edict_t@ IndexEnt(int iEdictNum)
+```
+edict_t@ IndexEnt(int iEdictNum)
+```
 
 Gets the edict for the given index.
 
 #### [](#ejectbrass)EjectBrass
 
-    void EjectBrass(const Vector& in vecOrigin, const Vector& in vecVelocity, float flRotation, int iModel, TE_BOUNCE soundtype)
+```
+void EjectBrass(const Vector& in vecOrigin, const Vector& in vecVelocity, float flRotation, int iModel, TE_BOUNCE soundtype)
+```
 
 Tosses a brass shell from passed origin at passed velocity.
 
@@ -496,22 +586,28 @@ Tosses a brass shell from passed origin at passed velocity.
 | vecVelocity | Direction and speed of the shell. |
 | flRotation | Initial yaw rotation. |
 | iModel | Index of the model to use. |
-| soundtype | Sound type to use. See the [TE_BOUNCE](/baso88/SC_AngelScript/wiki/TE_BOUNCE) enum. |
+| soundtype | Sound type to use. See the [TE_BOUNCE](TE_BOUNCE) enum. |
 
 #### [](#casttoscriptclass)CastToScriptClass
 
-    ScriptClassInterface@ CastToScriptClass(CBaseEntity@ pEntity)
+```
+ScriptClassInterface@ CastToScriptClass(CBaseEntity@ pEntity)
+```
 
 Casts an CBaseEntity@ representing a custom entity to the ScriptClassBaseClass type.
 
 #### [](#randomtargetname)RandomTargetname
 
-    CBaseEntity@ RandomTargetname(const string& in szTargetname)
+```
+CBaseEntity@ RandomTargetname(const string& in szTargetname)
+```
 
 Returns a randomly selected entity that has the given target name.
 
 #### [](#precachematerialsounds)PrecacheMaterialSounds
 
-    void PrecacheMaterialSounds(const Materials material)
+```
+void PrecacheMaterialSounds(const Materials material)
+```
 
-Precaches the sounds used by a particular material. See the [Materials](/baso88/SC_AngelScript/wiki/Materials) enum.
+Precaches the sounds used by a particular material. See the [Materials](Materials) enum.

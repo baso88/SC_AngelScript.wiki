@@ -2,12 +2,14 @@ Sven Co-op allows maps to use scripts. A map script is active as long as the map
 
 ## [](#a-simple-map-script)A Simple Map Script
 
-The simplest map script is an empty script, since there are no required parts to it. As covered by the [Script fundamentals](/baso88/SC_AngelScript/wiki/Script-Fundamentals) documentation, there are a few functions that are automatically called. Here's a script that will output "Hello World!" without quotes to the console when the script is initialized:
+The simplest map script is an empty script, since there are no required parts to it. As covered by the [Script fundamentals](Script-Fundamentals) documentation, there are a few functions that are automatically called. Here's a script that will output "Hello World!" without quotes to the console when the script is initialized:
 
-    void MapInit()
-    {
-        g_Game.AlertMessage( at_console, "Hello World!\n" );
-    }
+```
+void MapInit()
+{
+	g_Game.AlertMessage( at_console, "Hello World!\n" );
+}
+```
 
 ## [](#where-to-place-map-scripts)Where to place map scripts
 
@@ -23,7 +25,9 @@ When using a map cfg to specify it, you must use the map_script command. You can
 
 For example:
 
-    map_script HLSP
+```
+map_script HLSP
+```
 
 When using a trigger_script, specifying a script name in "Script to load" (m_iszScriptFile) will load it as though it were specified in the map cfg.
 

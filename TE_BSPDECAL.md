@@ -11,18 +11,22 @@ I've haven't been able to get this working - you can't load just any texture sto
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_bspdecal(Vector pos, string decal="{handi",
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BSPDECAL);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteByte(g_EngineFuncs.DecalIndex(decal));
-        m.End();
-    }
+```
+void te_bspdecal(Vector pos, string decal="{handi",
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_BSPDECAL);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteByte(g_EngineFuncs.DecalIndex(decal));
+	m.End();
+}
+```

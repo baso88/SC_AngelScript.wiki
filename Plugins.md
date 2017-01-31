@@ -4,11 +4,13 @@ Sven Co-op supports the use of plugins for servers. This allows you to write scr
 
 The minimum requirements for a plugin are that it provides a PluginInit function, and properly sets up the author and contact info fields. This is to prevent plugins with no known source from existing.
 
-    void PluginInit()
-    {
-        g_Module.ScriptInfo.SetAuthor( "Sven Co-op Development Team" );
-        g_Module.ScriptInfo.SetContactInfo( "www.svencoop.com" );
-    }
+```
+void PluginInit()
+{
+	g_Module.ScriptInfo.SetAuthor( "Sven Co-op Development Team" );
+	g_Module.ScriptInfo.SetContactInfo( "www.svencoop.com" );
+}
+```
 
 In order to prevent malicious scripts from altering this information, you can only set this information from PluginInit itself. It should be the first thing you do in PluginInit, to avoid any confusion.
 
@@ -24,16 +26,18 @@ The plugin list file is a text file, using the **Keyvalues format**, that contai
 
 The list uses the following format:
 
-    "plugins"
-    {
-        "plugin"
-        {
-            "name" "PluginName"
-            "script" "PluginScriptName"
-            "adminlevel" "<admin level>"
-            "concommandns" "pluginns"
-        }
-    }
+```
+"plugins"
+{
+	"plugin"
+	{
+		"name" "PluginName"
+		"script" "PluginScriptName"
+		"adminlevel" "<admin level>"
+		"concommandns" "pluginns"
+	}
+}
+```
 
 Each plugin has its own plugin block, which contains **2 required keyvalues**: **name** and **script**. These define the name of the plugin (**case insensitive, no duplicates allowed**) and the main script file to include.
 
@@ -45,7 +49,7 @@ The **adminlevel** keyvalue is optional, and defines the **minimum admin level**
 | ADMIN_YES | Only admins and the server owner |
 | ADMIN_OWNER | Only the server owner |
 
-The **concommandns** keyvalue is also optional, and defines the console command namespace used for plugin console commands (see [console command system documentation](/baso88/SC_AngelScript/wiki/ConCommandSystem)).
+The **concommandns** keyvalue is also optional, and defines the console command namespace used for plugin console commands (see [console command system documentation](ConCommandSystem)).
 
 The list file also allows the use of single line commands that start with "//".
 

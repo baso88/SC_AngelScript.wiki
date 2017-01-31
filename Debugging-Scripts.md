@@ -7,7 +7,7 @@ Before you do anything, you should always check the console output produced by t
 To do so, you should do the following:
 
 *   Use developer 1 or higher to debug scripts. Most output doesn't show up if developer is disabled.
-*   Set [as_log_level](/baso88/SC_AngelScript/wiki/Debugging-Scripts#Log-Level) to a higher value to get more output.
+*   Set [as_log_level](Debugging-Scripts#Log-Level) to a higher value to get more output.
 
 ### [](#log-level)Log Level
 

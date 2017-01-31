@@ -1,4 +1,4 @@
-Removes attachments created with [TE_PLAYERATTACHMENT](/baso88/SC_AngelScript/wiki/TE_PLAYERATTACHMENT) from the target player.
+Removes attachments created with [TE_PLAYERATTACHMENT](TE_PLAYERATTACHMENT) from the target player.
 
 ### [](#parameters)Parameters
 
@@ -8,15 +8,19 @@ Removes attachments created with [TE_PLAYERATTACHMENT](/baso88/SC_AngelScript/wi
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_killplayerattachments(CBasePlayer@ plr, 
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_KILLPLAYERATTACHMENTS);
-        m.WriteByte(plr.entindex());
-        m.End();
-    }
+```
+void te_killplayerattachments(CBasePlayer@ plr, 
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_KILLPLAYERATTACHMENTS);
+	m.WriteByte(plr.entindex());
+	m.End();
+}
+```

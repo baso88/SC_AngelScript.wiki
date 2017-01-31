@@ -6,7 +6,9 @@ Reserved slots allow you to make a number of slots in the server's list of playe
 
 This hook has the following syntax:
 
-    HookReturnCode CanPlayerUseReservedSlot( edict_t@ pEntity, const string& in szPlayerName, const string& in szIPAddress, bool& out bCanJoin )
+```
+HookReturnCode CanPlayerUseReservedSlot( edict_t@ pEntity, const string& in szPlayerName, const string& in szIPAddress, bool& out bCanJoin )
+```
 
 Plugins implementing this hook can reject players by setting bCanJoin to false, and allow them to continue joining by setting it to true. This argument defaults to false, so you must set it to true explicitly if you want to allow them to join.
 

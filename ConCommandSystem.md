@@ -26,11 +26,11 @@ The following classes are part of the command system API:
 
 | Class | Description |
 | --- | --- | --- |
-| [CCommand](/baso88/SC_AngelScript/wiki/CCommand) | Contains the arguments that were given for this command, including the command name itself. |
-| [CConCommand](/baso88/SC_AngelScript/wiki/CConCommand) | Represents a server command. |
-| [CCVar](/baso88/SC_AngelScript/wiki/CCVar) | Represents a server variable. |
-| [CClientCommand](/baso88/SC_AngelScript/wiki/CClientCommand) | Represents a client command. |
-| [CConCommandSystem](/baso88/SC_AngelScript/wiki/CConCommandSystem) | Represents the console command system as a whole. |
+| [CCommand](CCommand) | Contains the arguments that were given for this command, including the command name itself. |
+| [CConCommand](CConCommand) | Represents a server command. |
+| [CCVar](CCVar) | Represents a server variable. |
+| [CClientCommand](CClientCommand) | Represents a client command. |
+| [CConCommandSystem](CConCommandSystem) | Represents the console command system as a whole. |
 
 ## [](#creating-custom-commands)Creating custom commands
 
@@ -38,29 +38,35 @@ Creating a custom command is relatively simple. All you have to do is create a g
 
 For example, to create a new server command named "mycommand":
 
-    void MyCommandFunc( const CCommand@ pArgs )
-    {
-        g_Game.AlertMessage( at_console, "Hello world!\n" );
-    }
+```
+void MyCommandFunc( const CCommand@ pArgs )
+{
+	g_Game.AlertMessage( at_console, "Hello world!\n" );
+}
 
-    CConCommand mycommand( "mycommand", "this is my command", @MyCommandFunc );
-
+CConCommand mycommand( "mycommand", "this is my command", @MyCommandFunc );
+```
+	
 ## [](#using-custom-commands)Using custom commands
 
 All custom commands created in plugins have a dot '.' prepended to their name to prevent name conflicts, and to prevent built-in commands added in the future from conflicting. Map scripts do not have this limitation.
 
 Plugins also have a concept of namespaces: a server operator can specify a console command namespace to put all commands into their own namespace, which helps prevent conflicts between plugins. The namespace is prepended to the name, in front of the dot.  
-See the [Plugin list file](/baso88/SC_AngelScript/wiki/Plugins#plugin-list-file) documentation for more information.
+See the [Plugin list file](Plugins#plugin-list-file) documentation for more information.
 
 To use a custom server command, you will have to use the as_command console command to forward it to Angelscript. This is an engine limitation.
 
 For example:
 
-    as_command .mycommand
+```
+as_command .mycommand
+```
 
 If you are using rcon, you will have to specify as_command as well:
 
-    rcon as_command .mycommand
+```
+rcon as_command .mycommand
+```
 
 Client commands do not have this limitation, and can be executed by using their name on their own, but still including the namespace and dot.
 

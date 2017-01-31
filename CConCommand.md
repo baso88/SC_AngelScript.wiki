@@ -23,4 +23,4 @@ Type: Reference type.
 
 | Funcdef | Description |
 | --- | --- | --- |
-| void ConCommandCallback(const [CCommand](/baso88/SC_AngelScript/wiki/CCommand)@ args) | Called when the command is executed. |
+| void ConCommandCallback(const [CCommand](CCommand)@ args) | Called when the command is executed. |

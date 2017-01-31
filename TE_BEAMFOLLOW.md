@@ -14,23 +14,27 @@ A beam trail that follows a moving entity. The trail will kill itself if the ent
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_trail(CBaseEntity@ target, string sprite="sprites/laserbeam.spr", 
-        uint8 life=100, uint8 width=2, Color c=PURPLE,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BEAMFOLLOW);
-        m.WriteShort(target.entindex());
-        m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
-        m.WriteByte(life);
-        m.WriteByte(width);
-        m.WriteByte(c.r);
-        m.WriteByte(c.g);
-        m.WriteByte(c.b);
-        m.WriteByte(c.a);
-        m.End();
-    }
+```
+void te_trail(CBaseEntity@ target, string sprite="sprites/laserbeam.spr", 
+	uint8 life=100, uint8 width=2, Color c=PURPLE,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_BEAMFOLLOW);
+	m.WriteShort(target.entindex());
+	m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
+	m.WriteByte(life);
+	m.WriteByte(width);
+	m.WriteByte(c.r);
+	m.WriteByte(c.g);
+	m.WriteByte(c.b);
+	m.WriteByte(c.a);
+	m.End();
+}
+```

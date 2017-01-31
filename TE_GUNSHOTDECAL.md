@@ -12,19 +12,23 @@ Applies a decal to a world or entity surface. Also spawns some black particles a
 
 ### [](#api-function)API Function
 
-    void CUtility::GunshotDecalTrace(TraceResult& in trace, int iDecalNumber)
+```
+void CUtility::GunshotDecalTrace(TraceResult& in trace, int iDecalNumber)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_gunshotdecal(Vector pos, CBaseEntity@ brushEnt=null, string decal="{handi",
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_DECAL);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteShort(brushEnt is null ? 0 : brushEnt.entindex());
-        m.WriteByte(g_EngineFuncs.DecalIndex(decal));
-        m.End();
-    }
+```
+void te_gunshotdecal(Vector pos, CBaseEntity@ brushEnt=null, string decal="{handi",
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_DECAL);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteShort(brushEnt is null ? 0 : brushEnt.entindex());
+	m.WriteByte(g_EngineFuncs.DecalIndex(decal));
+	m.End();
+}
+```

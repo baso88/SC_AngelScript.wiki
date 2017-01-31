@@ -14,22 +14,26 @@ Spawns multiple rotating models with gravity, collisions, particle trails, and f
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_explodemodel(Vector pos, float velocity, 
-        string model="models/hgibs.mdl", uint16 count=8, uint8 life=32,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_EXPLODEMODEL);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(velocity);
-        m.WriteShort(g_EngineFuncs.ModelIndex(model));
-        m.WriteShort(count);
-        m.WriteByte(life);
-        m.End();
-    }
+```
+void te_explodemodel(Vector pos, float velocity, 
+	string model="models/hgibs.mdl", uint16 count=8, uint8 life=32,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_EXPLODEMODEL);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(velocity);
+	m.WriteShort(g_EngineFuncs.ModelIndex(model));
+	m.WriteShort(count);
+	m.WriteByte(life);
+	m.End();
+}
+```

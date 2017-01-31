@@ -1,4 +1,4 @@
-Types of movement that can be performed by [CEngineFuncs::WalkMove](/baso88/SC_AngelScript/wiki/EngineFuncs#walkmove).
+Types of movement that can be performed by [CEngineFuncs::WalkMove](EngineFuncs#walkmove).
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/WALKMOVE.htm).
 

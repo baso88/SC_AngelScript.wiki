@@ -1,4 +1,4 @@
-This enumeration contains the kinds of sounds that brass created using [CEntityFuncs::EjectBrass](/baso88/SC_AngelScript/wiki/EntityFuncs#ejectbrass) can make.
+This enumeration contains the kinds of sounds that brass created using [CEntityFuncs::EjectBrass](EntityFuncs#ejectbrass) can make.
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/TE_BOUNCE.htm).
 

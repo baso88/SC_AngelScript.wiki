@@ -1,6 +1,10 @@
-The CConCommandSystem class the console command system as a whole.
+This class represents the console command system as a whole.
 
-Type: Reference type.
+A single global instance exists with the following declaration:
+
+```
+CConCommandSystem g_ConCommandSystem;
+```
 
 ## [](#member-functions)Member functions
 

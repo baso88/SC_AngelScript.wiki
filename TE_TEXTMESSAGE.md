@@ -19,35 +19,39 @@ Basically just a game_text. Don't bother using the NetworkMessage version as the
 
 ### [](#api-function)API Function
 
-    void CPlayerFuncs::HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage)
-    void CPlayerFuncs::HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage)
+```
+void CPlayerFuncs::HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage)
+void CPlayerFuncs::HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_textmessage(string text, uint8 channel=1, uint16 x=4000, uint16 y=4000, uint8 effect=2,
-        Color textColor=WHITE, Color effectColor=PURPLE, uint16 fadeInTime=16, 
-        uint16 fadeOutTime=16, uint16 holdTime=300, uint16 scanTime=20,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_TEXTMESSAGE);
-        m.WriteByte(channel);
-        m.WriteShort(x);
-        m.WriteShort(y);
-        m.WriteByte(effect);
-        m.WriteByte(textColor.r);
-        m.WriteByte(textColor.g);
-        m.WriteByte(textColor.b);
-        m.WriteByte(textColor.a);
-        m.WriteByte(effectColor.r);
-        m.WriteByte(effectColor.g);
-        m.WriteByte(effectColor.b);
-        m.WriteByte(effectColor.a);
-        m.WriteShort(fadeInTime);
-        m.WriteShort(fadeOutTime);
-        m.WriteShort(holdTime);
-        if (effect == 2 and scanTime > 0) 
-            m.WriteShort(scanTime);
-        m.WriteString(text);
-        m.End();
-    }
+```
+void te_textmessage(string text, uint8 channel=1, uint16 x=4000, uint16 y=4000, uint8 effect=2,
+	Color textColor=WHITE, Color effectColor=PURPLE, uint16 fadeInTime=16, 
+	uint16 fadeOutTime=16, uint16 holdTime=300, uint16 scanTime=20,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_TEXTMESSAGE);
+	m.WriteByte(channel);
+	m.WriteShort(x);
+	m.WriteShort(y);
+	m.WriteByte(effect);
+	m.WriteByte(textColor.r);
+	m.WriteByte(textColor.g);
+	m.WriteByte(textColor.b);
+	m.WriteByte(textColor.a);
+	m.WriteByte(effectColor.r);
+	m.WriteByte(effectColor.g);
+	m.WriteByte(effectColor.b);
+	m.WriteByte(effectColor.a);
+	m.WriteShort(fadeInTime);
+	m.WriteShort(fadeOutTime);
+	m.WriteShort(holdTime);
+	if (effect == 2 and scanTime > 0) 
+		m.WriteShort(scanTime);
+	m.WriteString(text);
+	m.End();
+}
+```

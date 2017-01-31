@@ -18,33 +18,37 @@ Values < 10 have no effect. |
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_beamdisk(Vector pos, float radius, 
-        string sprite="sprites/laserbeam.spr", uint8 startFrame=0, 
-        uint8 frameRate=16, uint8 life=8, Color c=PURPLE, uint8 scrollSpeed=0, 
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BEAMDISK);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z + radius);
-        m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
-        m.WriteByte(startFrame);
-        m.WriteByte(frameRate);
-        m.WriteByte(life);
-        m.WriteByte(1); // "width" - has no effect
-        m.WriteByte(0); // "noise" - has no effect
-        m.WriteByte(c.r);
-        m.WriteByte(c.g);
-        m.WriteByte(c.b);
-        m.WriteByte(c.a);
-        m.WriteByte(scrollSpeed);
-        m.End();
-    }
+```
+void te_beamdisk(Vector pos, float radius, 
+	string sprite="sprites/laserbeam.spr", uint8 startFrame=0, 
+	uint8 frameRate=16, uint8 life=8, Color c=PURPLE, uint8 scrollSpeed=0, 
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_BEAMDISK);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z + radius);
+	m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
+	m.WriteByte(startFrame);
+	m.WriteByte(frameRate);
+	m.WriteByte(life);
+	m.WriteByte(1); // "width" - has no effect
+	m.WriteByte(0); // "noise" - has no effect
+	m.WriteByte(c.r);
+	m.WriteByte(c.g);
+	m.WriteByte(c.b);
+	m.WriteByte(c.a);
+	m.WriteByte(scrollSpeed);
+	m.End();
+}
+```

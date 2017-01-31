@@ -10,10 +10,12 @@ When a new map is started, all scripts are initialized by calling their MapInit 
 
 It has the following signature:
 
-    void MapInit()
-    {
-        //Code here
-    }
+```
+void MapInit()
+{
+	// Code here
+}
+```
 
 MapInit is called after all entities in the map have been created and spawned, but before they are activated. The sound list isn't written until after activation, which allows MapInit to precache sounds.
 

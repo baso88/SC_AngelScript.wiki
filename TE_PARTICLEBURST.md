@@ -13,21 +13,25 @@ Expanding cube of colored particles.
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_particlebust(Vector pos, uint16 radius=128, 
-        uint8 color=250, uint8 life=5,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_PARTICLEBURST);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteShort(radius);
-        m.WriteByte(color);
-        m.WriteByte(life);
-        m.End();
-    }
+```
+void te_particlebust(Vector pos, uint16 radius=128, 
+	uint8 color=250, uint8 life=5,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_PARTICLEBURST);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteShort(radius);
+	m.WriteByte(color);
+	m.WriteByte(life);
+	m.End();
+}
+```

@@ -11,18 +11,22 @@ Applies a decal to a world surface. Uses texture indexes 256 to 511.
 
 ### [](#api-function)API Function
 
-    void CUtility::DecalTrace(TraceResult& in trace, int iDecalNumber)
+```
+void CUtility::DecalTrace(TraceResult& in trace, int iDecalNumber)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_worlddecalhigh(Vector pos, string decal="{handi",
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_WORLDDECALHIGH);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteByte(g_EngineFuncs.DecalIndex(decal));
-        m.End();
-    }
+```
+void te_worlddecalhigh(Vector pos, string decal="{handi",
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_WORLDDECALHIGH);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteByte(g_EngineFuncs.DecalIndex(decal));
+	m.End();
+}
+```

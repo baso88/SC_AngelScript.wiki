@@ -2,6 +2,8 @@ The Entity Manager plugin contains a number of debug commands that can be used t
 
 ## [](#chat-commands)Chat Commands
 
+The following chat commands are available:
+
 | Command | Description | Usage |
 | --- | --- | --- |
 | !hurtclass | Hurts all entities that have the given classname. If no damage amount is specified, deals 5000 damage. DMG_BLAST is used as the damage type. | `!hurtclass <classname> <damage(optional)>` |
@@ -11,7 +13,7 @@ The Entity Manager plugin contains a number of debug commands that can be used t
 | !killinsphere | Similar to !killclass, but will kill all entities with the given classname in a given radius. | `!killinsphere <classname> <radius>` |
 | !setscale | Sets the scale of the currently targeted entity. Note: passing very small scale values can result in entities becoming too small to target. Passing very large scale values can result in entities blocking movement due to covering the entire map. | `!setscale <scale>` |
 | !speed | Sets the speed variable of the entity that you are currently standing on. Entities like trains and platforms use speed to indicate their current movement speed, in units per seconds. Note: setting high speed values can result in physics defying behavior, such as trains skipping parts of their track and flying through world geometry. Handle with care. | `!speed <speed in units/sec>` |
-| !triggerinsphere | Triggers all entities in a given radius. Can optionally specify a [use type](/baso88/SC_AngelScript/wiki/Entity-Intermediate#use_type). Use type is the numeric constant that the use type has. Note: triggering all entities can result in various entities breaking. Handle with care. | `!triggerinsphere <radius> <use type (optional)>` |
+| !triggerinsphere | Triggers all entities in a given radius. Can optionally specify a [use type](Entity-Intermediate#use_type). Use type is the numeric constant that the use type has. Note: triggering all entities can result in various entities breaking. Handle with care. | `!triggerinsphere <radius> <use type (optional)>` |
 | !listentities | Generates a list of all entities currently in the map, and the number of instances. The list is output to your console. | `!listentities` |
 | !listweapons | Generates a list of all weapons you currently have in your inventory. The list is output to your console. | `!listentities` |
 | !setview | Sets your view to another entity's view. If no arguments are specified, resets your view to your own. | `!setview player <player name>: Sets your view to the view of another player. Usually doesn't work properly, but still has an effect on your view.`  <br/> `!setview targetname <entity targetname>: Sets your view to the given entity's origin and angles. You will look out from the origin in most cases.`  <br/> `!setview classname <entity classname>: Sets your view to the first found entity that has the given classname. You will look out from the origin in most cases.` |

@@ -8,9 +8,11 @@ You may optionally specify a script to load (relative to the main script) using 
 
 In trigger mode, triggering the entity will execute a given script function. This function has the following format:
 
-    void FunctionName(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue)
+```
+void FunctionName(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue)
+```
 
-This is the exact same format as an entity's Use function. Refer to the [entity documentation](/baso88/SC_AngelScript/wiki/Entity-Intermediate) for more information on the purpose of each argument.
+This is the exact same format as an entity's Use function. Refer to the [entity documentation](Entity-Intermediate) for more information on the purpose of each argument.
 
 This allows you to execute a script function by triggering this entity.
 
@@ -30,7 +32,9 @@ In think mode, a given script function is executed every so often.
 
 This function has the following format:
 
-    void FunctionName(CBaseEntity@ pTriggerScript)
+```
+void FunctionName(CBaseEntity@ pTriggerScript)
+```
 
 The entity that is passed in is the trigger_script entity itself.
 

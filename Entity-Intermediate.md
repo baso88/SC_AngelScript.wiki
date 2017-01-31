@@ -1,6 +1,6 @@
 This article covers some intermediate aspects of the entity system.
 
-[Entity Basics](/baso88/SC_AngelScript/wiki/Entity-basics)
+[Entity Basics](Entity-basics)
 
 ## [](#fundamental-functions)Fundamental functions
 
@@ -25,7 +25,9 @@ Entities can think every frame or once every so often. This allows you to set ti
 
 To set an entity as always thinking, you have to enable the FL_ALWAYSTHINK flag:
 
-    pev.flags |= FL_ALWAYSTHINK;
+```
+pev.flags |= FL_ALWAYSTHINK;
+```
 
 Note that this can be expensive, especially if costly calculations are performed in the think function. This is typically reserved for entities that move themselves between move than 2 positions. Trains and vehicles are prime candidates for it.
 
@@ -33,11 +35,15 @@ Note that this can be expensive, especially if costly calculations are performed
 
 To set the next think time, you will have to set entvars_t::nextthink:
 
-    pev.nextthink = g_Engine.time + 5; //5 seconds from now
+```
+pev.nextthink = g_Engine.time + 5; //5 seconds from now
+```
 
 For brush entities, instead of g_Engine.time, you will have to use pev.ltime:
 
-    pev.nextthink = pev.ltime + 5;
+```
+pev.nextthink = pev.ltime + 5;
+```
 
 This is because the engine treats brush entities differently, and does not work properly when using g_Engine.time.
 
@@ -45,25 +51,31 @@ This is because the engine treats brush entities differently, and does not work 
 
 Think functions are defined as follows:
 
-    void MyThink()
-    {
-        //... Stuff
-    }
+```
+void MyThink()
+{
+	//... Stuff
+}
+```
 
 #### [](#setting-think-functions)Setting Think functions
 
 It is currently impossible to set think functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetThink function:
 
-    pCustomEnt.SetThink( ThinkFunction( pCustomEnt.MyThink ) );
+```
+pCustomEnt.SetThink( ThinkFunction( pCustomEnt.MyThink ) );
+```
 
 Where MyThink is a think function defined in the custom entity's class. ThinkFunction is a funcdef. Its use is required here to convert the function to a type that the SetThink function can use.
 
 It is also possible to define a Think function by overriding the default function. If this is done, you will not be able to set Think functions using SetThink. Overriding the default is done like this:
 
-    void Think()
-    {
-        //... Stuff
-    }
+```
+void Think()
+{
+	//... Stuff
+}
+```
 
 ## [](#use)Use
 
@@ -96,25 +108,31 @@ The USE_TYPE enum contains constants used to indicate what kind of use action is
 
 Use functions are defined as follows:
 
-    void MyUse(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue)
-    {
-        //... Stuff
-    }
+```
+void MyUse(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue)
+{
+	//... Stuff
+}
+```
 
 #### [](#setting-use-functions)Setting Use functions
 
 It is currently impossible to set use functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetUse function:
 
-    pCustomEnt.SetUse( UseFunction( pCustomEnt.MyUse ) );
+```
+pCustomEnt.SetUse( UseFunction( pCustomEnt.MyUse ) );
+```
 
 Where MyUse is a use function defined in the custom entity's class. UseFunction is a funcdef. Its use is required here to convert the function to a type that the SetUse function can use.
 
 It is also possible to define a Use function by overriding the default function. If this is done, you will not be able to set Use functions using SetUse. Overriding the default is done like this:
 
-    void Use( CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue )
-    {
-        //... Stuff
-    }
+```
+void Use( CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue )
+{
+	//... Stuff
+}
+```
 
 ### [](#touch-functions)Touch functions
 
@@ -128,25 +146,31 @@ When entities touch, the Touch functions for both entities are called, first the
 
 Touch functions are defined as follows:
 
-    void MyTouch(CBaseEntity@ pOther)
-    {
-        //... Stuff
-    }
+```
+void MyTouch(CBaseEntity@ pOther)
+{
+	//... Stuff
+}
+```
 
 #### [](#setting-touch-functions)Setting Touch functions
 
 It is currently impossible to set touch functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetTouch function:
 
-    pCustomEnt.SetTouch( TouchFunction( pCustomEnt.MyTouch ) );
+```
+pCustomEnt.SetTouch( TouchFunction( pCustomEnt.MyTouch ) );
+```
 
 Where MyTouch is a touch function defined in the custom entity's class. TouchFunction is a funcdef. Its use is required here to convert the function to a type that the SetTouch function can use.
 
 It is also possible to define a Touch function by overriding the default function. If this is done, you will not be able to set Touch functions using SetTouch. Overriding the default is done like this:
 
-    void Touch( CBaseEntity@ pOther )
-    {
-        //... Stuff
-    }
+```
+void Touch( CBaseEntity@ pOther )
+{
+	//... Stuff
+}
+```
 
 ### [](#blocked-functions)Blocked functions
 
@@ -160,22 +184,28 @@ When an entity is blocked, its Blocked function is called. The blocking entity's
 
 Blocked functions are defined as follows:
 
-    void MyBlocked(CBaseEntity@ pOther)
-    {
-        //... Stuff
-    }
+```
+void MyBlocked(CBaseEntity@ pOther)
+{
+	//... Stuff
+}
+```
 
 #### [](#setting-blocked-functions)Setting Blocked functions
 
 It is currently impossible to set blocked functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetBlocked function:
 
-    pCustomEnt.SetBlocked( BlockedFunction( pCustomEnt.MyBlocked ) );
+```
+pCustomEnt.SetBlocked( BlockedFunction( pCustomEnt.MyBlocked ) );
+```
 
 Where MyBlocked is a blocked function defined in the custom entity's class. BlockedFunction is a funcdef. Its use is required here to convert the function to a type that the SetBlocked function can use.
 
 It is also possible to define a Blocked function by overriding the default function. If this is done, you will not be able to set Blocked functions using SetBlocked. Overriding the default is done like this:
 
-    void Blocked( CBaseEntity@ pOther )
-    {
-        //... Stuff
-    }
+```
+void Blocked( CBaseEntity@ pOther )
+{
+	//... Stuff
+}
+```

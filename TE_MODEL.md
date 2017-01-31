@@ -15,26 +15,30 @@ Throws a rotating model with gravity, collisions, and sound effects. Models don'
 
 ### [](#api-function)API Function
 
-    void CEntityFuncs::EjectBrass(const Vector& in vecOrigin, const Vector& in vecVelocity, float flRotation, int iModel, TE_BOUNCE soundtype)
+```
+void CEntityFuncs::EjectBrass(const Vector& in vecOrigin, const Vector& in vecVelocity, float flRotation, int iModel, TE_BOUNCE soundtype)
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_model(Vector pos, Vector velocity, float yaw=0, 
-        string model="models/agibs.mdl", uint8 bounceSound=2, uint8 life=32,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
+```
+void te_model(Vector pos, Vector velocity, float yaw=0, 
+	string model="models/agibs.mdl", uint8 bounceSound=2, uint8 life=32,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
 
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_MODEL);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(velocity.x);
-        m.WriteCoord(velocity.y);
-        m.WriteCoord(velocity.z);
-        m.WriteAngle(yaw);
-        m.WriteShort(g_EngineFuncs.ModelIndex(model));
-        m.WriteByte(bounceSound);
-        m.WriteByte(life);
-        m.End();
-    }
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_MODEL);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(velocity.x);
+	m.WriteCoord(velocity.y);
+	m.WriteCoord(velocity.z);
+	m.WriteAngle(yaw);
+	m.WriteShort(g_EngineFuncs.ModelIndex(model));
+	m.WriteByte(bounceSound);
+	m.WriteByte(life);
+	m.End();
+}
+```

@@ -15,26 +15,30 @@ Throws sprites in some direction. Sprites have gravity, fade out, and pass throu
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_spritespray(Vector pos, Vector dir, 
-        string sprite="sprites/bubble.spr", uint8 count=8, 
-        uint8 speed=16, uint8 noise=255,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_SPRITE_SPRAY);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(dir.x);
-        m.WriteCoord(dir.y);
-        m.WriteCoord(dir.z);
-        m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
-        m.WriteByte(count);
-        m.WriteByte(speed);
-        m.WriteByte(noise);
-        m.End();
-    }
+```
+void te_spritespray(Vector pos, Vector dir, 
+	string sprite="sprites/bubble.spr", uint8 count=8, 
+	uint8 speed=16, uint8 noise=255,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_SPRITE_SPRAY);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(dir.x);
+	m.WriteCoord(dir.y);
+	m.WriteCoord(dir.z);
+	m.WriteShort(g_EngineFuncs.ModelIndex(sprite));
+	m.WriteByte(count);
+	m.WriteByte(speed);
+	m.WriteByte(noise);
+	m.End();
+}
+```

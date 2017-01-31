@@ -6,7 +6,9 @@ Implemented in the CSoundEngine class.
 
 A single global instance exists:
 
-    CSoundEngine g_SoundSystem;
+```
+CSoundEngine g_SoundSystem;
+```
 
 ### [](#constants)Constants
 
@@ -42,7 +44,7 @@ Sound channels represent a number of audio channels that can simultaneously play
 | SND_REFRESH | If set, the sound is refreshed so clients that previously did not receive the sound due to not being in the Potentially Audible Set (for all channels except CHAN_STATIC) or not on the server when the sound started (all channels) will still hear it. |
 | SND_FORCE_SINGLE | If set, the sound will not loop even if it normally would, e.g. if it has a cue point. |
 | SND_FORCE_LOOP | If set, the sound will loop even if it normally wouldn't, e.g. if it does not have a cue point. |
-| SND_LINEAR | If set, the given attenuation has linear falloff. See [Attenuation](/baso88/SC_AngelScript/wiki/SoundSystem#Attenuation). |
+| SND_LINEAR | If set, the given attenuation has linear falloff. See [Attenuation](SoundSystem#Attenuation). |
 | SND_SKIP_ORIGIN_USE_ENT | Don't send the sound's origin, instead, rely on entity index to re-create origin on client dll. |
 
 #### [](#attenuation)Attenuation
@@ -80,7 +82,9 @@ Values are possible in the range [0, 255], where 255 is very high.
 
 #### [](#precachesound)PrecacheSound
 
-    void PrecacheSound(const string& in szFilename)
+```
+void PrecacheSound(const string& in szFilename)
+```
 
 This method allows you to precache a sound for use. Sounds must be precached in MapInit or an entity's Precache method.
 
@@ -92,7 +96,9 @@ The file path starts in sound/.
 
 #### [](#findsoundreplacementsample)FindSoundReplacementSample
 
-    string FindSoundReplacementSample(CBaseEntity@ pEntity, const string& in szSample) const
+```
+string FindSoundReplacementSample(CBaseEntity@ pEntity, const string& in szSample) const
+```
 
 Finds the sound replacement sample for the given entity and sample. If the sample is replaced, it will return the sample that is used instead. Otherwise, szSample is returned.
 
@@ -105,26 +111,30 @@ Both the entity's sound replacement file as well as the global file will be chec
 
 #### [](#playsound)PlaySound
 
-    void PlaySound(edict_t@ entity, SOUND_CHANNEL channel, const string& in sample, float volume, float attenuation, int flags = 0, int pitch = PITCH_NORM, int target_ent_unreliable = 0, bool setOrigin = false, const Vector& in vecOrigin = g_vecZero)
+```
+void PlaySound(edict_t@ entity, SOUND_CHANNEL channel, const string& in sample, float volume, float attenuation, int flags = 0, int pitch = PITCH_NORM, int target_ent_unreliable = 0, bool setOrigin = false, const Vector& in vecOrigin = g_vecZero)
+```
 
 Plays a sound. The sound is not considered for sound replacement.
 
 | Argument | Purpose |
 | --- | --- | --- |
 | pEntity | Entity that the sound will be attached to. Sounds are played at the entity's origin. |
-| channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](/baso88/SC_AngelScript/wiki/SoundSystem#SOUND_CHANNEL). |
+| channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](SoundSystem#SOUND_CHANNEL). |
 | sample | Name of the sound to play. |
 | volume | Volume to play the sound at. This value has a range of [0, 1], where 0 is muted, and 1 is maximum volume. |
-| attenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](/baso88/SC_AngelScript/wiki/SoundSystem#Attenuation). |
-| flags | Bit vector containing a number of flags. See [Sound flags](/baso88/SC_AngelScript/wiki/SoundSystem#sound-flags). |
-| pitch | Pitch to use. See [Pitch](/baso88/SC_AngelScript/wiki/SoundSystem#Pitch). |
+| attenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](SoundSystem#Attenuation). |
+| flags | Bit vector containing a number of flags. See [Sound flags](SoundSystem#sound-flags). |
+| pitch | Pitch to use. See [Pitch](SoundSystem#Pitch). |
 | target_ent_unreliable | If not zero, this is the entity index of a player to send this sound to unreliably. Useful for non-critical sounds. |
 | setOrigin | If true, use the given origin to play the sound, instead of the entity origin. |
 | vecOrigin | If setOrigin is true, this is the origin in the world to play the sound at. |
 
 #### [](#stopsound)StopSound
 
-    void StopSound(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, const bool fUseSoundReplacement = true)
+```
+void StopSound(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, const bool fUseSoundReplacement = true)
+```
 
 Stops a sound that is playing on the given entity's channel.
 
@@ -137,30 +147,36 @@ Stops a sound that is playing on the given entity's channel.
 
 #### [](#emitsounddyn)EmitSoundDyn
 
-    void EmitSoundDyn(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, float flVolume, float flAttenuation, int iFlags = 0, int iPitch = PITCH_NORM, int target_ent_unreliable = 0)
+```
+void EmitSoundDyn(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, float flVolume, float flAttenuation, int iFlags = 0, int iPitch = PITCH_NORM, int target_ent_unreliable = 0)
+```
 
 Plays a sound on the given entity's channel. The sound may be sound replaced if there is a replacement sample provided by a replacement file.
 
 | Argument | Purpose |
 | --- | --- | --- |
 | pEntity | Entity that the sound will be attached to. Sounds are played at the entity's origin. |
-| channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](/baso88/SC_AngelScript/wiki/SoundSystem#SOUND_CHANNEL). |
+| channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](SoundSystem#SOUND_CHANNEL). |
 | szSample | Name of the sound to play. |
 | flVolume | Volume to play the sound at. This value has a range of [0, 1], where 0 is muted, and 1 is maximum volume. |
-| flAttenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](/baso88/SC_AngelScript/wiki/SoundSystem#Attenuation). |
-| iFlags | Bit vector containing a number of flags. See [Sound flags](/baso88/SC_AngelScript/wiki/SoundSystem#Sound-flags). |
-| iPitch | Pitch to use. See [Pitch](/baso88/SC_AngelScript/wiki/SoundSystem#Pitch). |
+| flAttenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](SoundSystem#Attenuation). |
+| iFlags | Bit vector containing a number of flags. See [Sound flags](SoundSystem#Sound-flags). |
+| iPitch | Pitch to use. See [Pitch](SoundSystem#Pitch). |
 | target_ent_unreliable | If not zero, this is the entity index of a player to send this sound to unreliably. Useful for non-critical sounds. |
 
 #### [](#emitsound)EmitSound
 
-    void EmitSound(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, float flVolume, float flAttenuation)
+```
+void EmitSound(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample, float flVolume, float flAttenuation)
+```
 
 Identical to EmitSoundDyn, but provides default values for omitted arguments.
 
 #### [](#emitsoundsuit)EmitSoundSuit
 
-    void EmitSoundSuit(edict_t@ entity, const string& in szSample)
+```
+void EmitSoundSuit(edict_t@ entity, const string& in szSample)
+```
 
 Play a specific sentence over the HEV suit speaker - just pass player entity, and !sentencename. Pitch is randomly calculated to fall around PITCH_NORM, volume is determined by the suitvolume cvar. Attenuation is ATTN_NORM.
 
@@ -171,7 +187,9 @@ Play a specific sentence over the HEV suit speaker - just pass player entity, an
 
 #### [](#emitgroupidsuit)EmitGroupIdSuit
 
-    void EmitGroupIdSuit(edict_t@ entity, int isentencereg)
+```
+void EmitGroupIdSuit(edict_t@ entity, int isentencereg)
+```
 
 Play a sentence, randomly selected from the passed in group id, over the HEV suit speaker.
 
@@ -182,7 +200,9 @@ Play a sentence, randomly selected from the passed in group id, over the HEV sui
 
 #### [](#emitgroupnamesuit)EmitGroupNameSuit
 
-    void EmitGroupNameSuit(edict_t@ entity, const string& in szSample)
+```
+void EmitGroupNameSuit(edict_t@ entity, const string& in szSample)
+```
 
 Play a sentence, randomly selected from the passed in groupname.
 
@@ -193,7 +213,9 @@ Play a sentence, randomly selected from the passed in groupname.
 
 #### [](#lookupsentenceindex)LookupSentenceIndex
 
-    int LookupSentenceIndex(const string& in sentenceName)
+```
+int LookupSentenceIndex(const string& in sentenceName)
+```
 
 Looks up the sentence index of the given sentence.
 
@@ -207,7 +229,9 @@ Sentence index if it was found, 0 otherwise.
 
 #### [](#lookupsentencegroupindex)LookupSentenceGroupIndex
 
-    int LookupSentenceGroupIndex(const string& in szGroup)
+```
+int LookupSentenceGroupIndex(const string& in szGroup)
+```
 
 Looks up the sentence group index of the given sentence.
 
@@ -221,7 +245,9 @@ Sentence group index if it was found, 0 otherwise.
 
 #### [](#playsentencegroup)PlaySentenceGroup
 
-    int PlaySentenceGroup(edict_t@ entity, const string& in szGroupName, float volume, float attenuation, int flags, int pitch)
+```
+int PlaySentenceGroup(edict_t@ entity, const string& in szGroupName, float volume, float attenuation, int flags, int pitch)
+```
 
 Plays a sentence from a sentence group. The sentence is randomly selected.
 
@@ -238,7 +264,9 @@ Return value: Index of the sentence that was played, or -1 if no such sentence g
 
 #### [](#playsentencegroup-1)PlaySentenceGroup
 
-    int PlaySentenceGroup(edict_t@ entity, int iGroupIndex, float volume, float attenuation, int flags, int pitch)
+```
+int PlaySentenceGroup(edict_t@ entity, int iGroupIndex, float volume, float attenuation, int flags, int pitch)
+```
 
 Plays a sentence from a sentence group. The sentence is randomly selected.
 
@@ -257,7 +285,9 @@ Index of the sentence that was played.
 
 #### [](#playsentencegroupsequential)PlaySentenceGroupSequential
 
-    int PlaySentenceGroupSequential(edict_t@ entity, const string& in szGroupName, float volume, float attenuation, int flags, int pitch, int ipick, const bool bReset)
+```
+int PlaySentenceGroupSequential(edict_t@ entity, const string& in szGroupName, float volume, float attenuation, int flags, int pitch, int ipick, const bool bReset)
+```
 
 Plays a sentence group sequentially.
 
@@ -278,7 +308,9 @@ Index of the sentence after the sentence that was played.
 
 #### [](#emitambientsound)EmitAmbientSound
 
-    void EmitAmbientSound(edict_t@ entity, const Vector& in vecOrigin, const string& in szSample, float flVolume, float flAttenuation, int fFlags, int iPitch)
+```
+void EmitAmbientSound(edict_t@ entity, const Vector& in vecOrigin, const string& in szSample, float flVolume, float flAttenuation, int fFlags, int iPitch)
+```
 
 Plays an ambient sound. Ambient sounds use CHAN_STATIC.
 
@@ -288,13 +320,15 @@ Plays an ambient sound. Ambient sounds use CHAN_STATIC.
 | vecOrigin | Origin to play the sound at. |
 | szSample | Name of the sound to play. |
 | flVolume | Volume to play the sound at. This value has a range of [0, 1], where 0 is muted, and 1 is maximum volume. |
-| flAttenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](/baso88/SC_AngelScript/wiki/SoundSystem#Attenuation). |
-| iFlags | Bit vector containing a number of flags. See [Sound flags](/baso88/SC_AngelScript/wiki/SoundSystem#Sound-flags). |
-| iPitch | Pitch to use. See [Pitch](/baso88/SC_AngelScript/wiki/SoundSystem#Pitch). |
+| flAttenuation | Attenuation. Values lie in the range [0, 4]. Higher values decrease the falloff range. See [Attenuation](SoundSystem#Attenuation). |
+| iFlags | Bit vector containing a number of flags. See [Sound flags](SoundSystem#Sound-flags). |
+| iPitch | Pitch to use. See [Pitch](SoundSystem#Pitch). |
 
 #### [](#playhitsound)PlayHitSound
 
-    float PlayHitSound( TraceResult& in tr, const Vector& in vecSrc, const Vector& in vecEnd, int iBulletType )
+```
+float PlayHitSound(TraceResult& in tr, const Vector& in vecSrc, const Vector& in vecEnd, int iBulletType)
+```
 
 Plays a hit sound based on the trace result's hit target. Returns the volume at which the hit is being played.
 
@@ -303,4 +337,4 @@ Plays a hit sound based on the trace result's hit target. Returns the volume at 
 | tr | Traceline to use. |
 | vecSrc | Starting point for texture trace. Typically the location where a bullet is being fired from, or where a melee weapon starts its trace from. |
 | vecEnd | End point for texture trace. Typically the location that defines the end position that a bullet traceline goes to, or where a melee weapon ends its trace at. |
-| iBulletType | See the [Bullet](/baso88/SC_AngelScript/wiki/Bullet) enum. |
+| iBulletType | See the [Bullet](Bullet) enum. |

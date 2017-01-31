@@ -19,30 +19,34 @@ This is the effect used when you destroy a func_breakable.
 
 ### [](#api-function)API Function
 
-    No API function exists as of SC 5.02
+```
+No API function exists as of SC 5.02
+```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
-    void te_breakmodel(Vector pos, Vector size, Vector velocity, 
-        uint8 speedNoise=16, string model="models/hgibs.mdl", 
-        uint8 count=8, uint8 life=0, uint8 flags=20,
-        NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
-    {
-        NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
-        m.WriteByte(TE_BREAKMODEL);
-        m.WriteCoord(pos.x);
-        m.WriteCoord(pos.y);
-        m.WriteCoord(pos.z);
-        m.WriteCoord(size.x);
-        m.WriteCoord(size.y);
-        m.WriteCoord(size.z);
-        m.WriteCoord(velocity.x);
-        m.WriteCoord(velocity.y);
-        m.WriteCoord(velocity.z);
-        m.WriteByte(speedNoise);
-        m.WriteShort(g_EngineFuncs.ModelIndex(model));
-        m.WriteByte(count);
-        m.WriteByte(life);
-        m.WriteByte(flags);
-        m.End();
-    }
+```
+void te_breakmodel(Vector pos, Vector size, Vector velocity, 
+	uint8 speedNoise=16, string model="models/hgibs.mdl", 
+	uint8 count=8, uint8 life=0, uint8 flags=20,
+	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+{
+	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
+	m.WriteByte(TE_BREAKMODEL);
+	m.WriteCoord(pos.x);
+	m.WriteCoord(pos.y);
+	m.WriteCoord(pos.z);
+	m.WriteCoord(size.x);
+	m.WriteCoord(size.y);
+	m.WriteCoord(size.z);
+	m.WriteCoord(velocity.x);
+	m.WriteCoord(velocity.y);
+	m.WriteCoord(velocity.z);
+	m.WriteByte(speedNoise);
+	m.WriteShort(g_EngineFuncs.ModelIndex(model));
+	m.WriteByte(count);
+	m.WriteByte(life);
+	m.WriteByte(flags);
+	m.End();
+}
+```

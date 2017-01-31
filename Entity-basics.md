@@ -34,22 +34,24 @@ entvars_t contains many important variables. It used by the engine to access var
 
 This type is used to store a handle to an entity across multiple frames. If the entity is removed, EHandle will return null instead. Using EHandle is very easy:
 
-    EHandle g_hHandle;
+```
+EHandle g_hHandle;
 
-    void StoreEntity( CBaseEntity@ pEntity )
-    {
-        g_hHandle = pEntity;
-    }
+void StoreEntity( CBaseEntity@ pEntity )
+{
+	g_hHandle = pEntity;
+}
 
-    void DoSomethingWithStoredEntity()
-    {
-        if( g_hHandle )
-        {
-            CBaseEntity@ pEntity = g_hHandle;
+void DoSomethingWithStoredEntity()
+{
+	if( g_hHandle )
+	{
+		CBaseEntity@ pEntity = g_hHandle;
 
-            //Do something here
-        }
-    }
+		//Do something here
+	}
+}
+```
 
 You should always check if the handle is valid before using it, otherwise, Angelscript will stop executing and raise an error.
 
