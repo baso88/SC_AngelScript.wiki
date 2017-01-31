@@ -7,8 +7,8 @@ In sphere mode, the radius defines the sphere. If a player is inside this sphere
 ## [](#keyvalues)Keyvalues
 
 | Key | Type | Default | Description |
-| --- | --- | --- |
-| Trigger On Made Observer | target_destination | Target to trigger when a player is made an observer. The player is the activator. |
+| --- | --- | --- | --- |
+| Trigger On Made Observer | target_destination | | Target to trigger when a player is made an observer. The player is the activator. |
 | Mode | choices | Square | Which mode to use. Available choices are "Square" and "Sphere". |
 | Square mode Minimum bounds | vector | -32 -32 -32 | Minimum bounds to use in Square mode. |
 | Square mode Maximum bounds | vector | 32 32 32 | Maximum bounds to use in Square mode. |
@@ -17,7 +17,7 @@ In sphere mode, the radius defines the sphere. If a player is inside this sphere
 ## [](#spawnflags)Spawnflags
 
 | Flag # | Flag | Default | Description |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | 1 | Start On | 1 | Whether to start on or not. |
 
 ## [](#notes)Notes
