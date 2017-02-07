@@ -8,7 +8,7 @@ Shoots multiple tracers in some direction, affected by gravity.
 | --- | --- | --- |
 | Vector | pos | Center point for the effect |
 | Vector | dir | Direction of the tracers |
-| uint8 | color | Tracer color (index in [Engine Palette #2](Temporary-Entities#engine-palette-2)) |
+| uint8 | color | Tracer color (index in [Engine Palette #2](Temporary-Entities#engine-palette-2)).<br />Only values <0 - 11> are valid. The default color index is 4. |
 | uint16 | count | Number of tracers to spawn |
 | uint16 | speed | Initial tracer speed |
 | uint16 | speedNoise | Amount to randomize speed and direction |
@@ -22,7 +22,7 @@ No API function exists as of SC 5.02
 ### [](#networkmessage-function)NetworkMessage Function
 
 ```
-void te_streaksplash(Vector start, Vector dir, uint8 color=250, 
+void te_streaksplash(Vector start, Vector dir, uint8 color=4, 
 	uint16 count=256, uint16 speed=2048, uint16 speedNoise=128, 
 	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
 {

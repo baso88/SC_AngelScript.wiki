@@ -1,32 +1,45 @@
-Applies a decal to a world surface. Decals are referenced from the .bsp instead of decals.wad.
-
-I've haven't been able to get this working - you can't load just any texture stored in the BSP. I guess it's possible g_EngineFuncs.DecalIndex() is not looking there.
+Applies a decal to a world surface. This effect is used by the game when infodecals with targetnames are used/fired.
+(The implementation bellow emulates this behaviour.)
 
 ### [](#parameters)Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Vector | pos | Center location of the decal. It needs to be witnin a few units of a surface. |
-| string | decal | Decal name from the map .bsp |
+| CBaseEntity@ | ent | Target entity |
 
 ### [](#api-function)API Function
 
 ```
-No API function exists as of SC 5.02
+No API function exists as of SC 5.10
 ```
 
 ### [](#networkmessage-function)NetworkMessage Function
 
 ```
-void te_bspdecal(Vector pos, string decal="{handi",
-	NetworkMessageDest msgType=MSG_BROADCAST, edict_t@ dest=null)
+void te_bspdecal( CBaseEntity@ ent, NetworkMessageDest msgType=MSG_BROADCAST,
+	edict_t@ dest=null )
 {
+	// Center location of the decal. It needs to be witnin a few units of a surface.
+	Vector pos = ent.pev.origin;
+	
+	TraceResult tr;
+	g_Utility.TraceLine( pos - Vector(5,5,5), pos + Vector(5,5,5),
+		ignore_monsters, ent.edict(), tr );
+	
+	int entIdx = g_EntityFuncs.EntIndex( tr.pHit );
+
+	// create the message
 	NetworkMessage m(msgType, NetworkMessages::SVC_TEMPENTITY, dest);
 	m.WriteByte(TE_BSPDECAL);
 	m.WriteCoord(pos.x);
 	m.WriteCoord(pos.y);
 	m.WriteCoord(pos.z);
-	m.WriteByte(g_EngineFuncs.DecalIndex(decal));
+	m.WriteShort(ent.pev.skin); // texture index of precached decal texture name
+	m.WriteShort(entIdx);       // entity index
+	// [optional - only included if previous short is non-zero (not the world)]
+	if ( entIdx != 0 )
+		m.WriteShort( g_EntityFuncs.Instance( tr.pHit ).pev.modelindex );
+		// index of model of above entity
 	m.End();
 }
 ```
