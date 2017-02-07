@@ -88,7 +88,7 @@ I don't recommend using these directly. Use the API functions defined in [CUtili
 
 |       |       |
 | :---: | :---: |
-| [TE_TEXTMESSAGE](TE_TEXTMESSAGE)<br/>![](images/no_preview.png) | <br/>[](images/transparent.png) |
+| [TE_TEXTMESSAGE](TE_TEXTMESSAGE)<br/>![](images/no_preview.png) | &nbsp;<br/> ![](images/transparent.png) |
 
 
 ## [](#engine-color-palette)Engine Color Palettes
