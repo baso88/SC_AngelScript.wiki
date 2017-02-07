@@ -86,9 +86,9 @@ I don't recommend using these directly. Use the API functions defined in [CUtili
 
 ### [](#miscellaneous)Miscellaneous
 
-|       |
-| :---: |
-| [TE_TEXTMESSAGE](TE_TEXTMESSAGE)<br/>![](images/no_preview.png) |
+|       |       |
+| :---: | :---: |
+| [TE_TEXTMESSAGE](TE_TEXTMESSAGE)<br/>![](images/no_preview.png) | <br/>[](images/transparent.png) |
 
 
 ## [](#engine-color-palette)Engine Color Palettes
@@ -136,4 +136,5 @@ Load the plugin and say `/te #` where `#` is index of the effect you want to tes
 
 `/te 3`
 
-See DoEffect() function for more information. Some of these functions have [API equivalents](https://baso88.github.io/SC_AngelScript/docs/CUtility.htm), so just use those unless you have special needs.
+See [DoEffect()](https://github.com/baso88/SC_AngelScript/blob/c401d89affd5ff386aeca3cf5f04f2ee7b62d5cd/samples/scripts/plugins/Effects.as#L1175) function for more information.
+Some of these functions have [API equivalents](https://baso88.github.io/SC_AngelScript/docs/CUtility.htm), so just use those unless you have special needs.
