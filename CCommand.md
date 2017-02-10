@@ -1,4 +1,4 @@
-CCommand is a container class that stores command arguments, typically those from console commands or game chat.
+`CCommand` is a container class that stores command arguments, typically those from console commands or game chat.
 
 Type: Reference type.
 
