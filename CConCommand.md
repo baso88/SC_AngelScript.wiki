@@ -1,4 +1,4 @@
-The CConCommand class represents a custom server command.
+The `CConCommand` class represents a custom server command.
 
 Type: Reference type.
 
