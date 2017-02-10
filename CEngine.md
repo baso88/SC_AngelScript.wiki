@@ -6,7 +6,7 @@ A single global instance exists with the following declaration:
 const CEngine g_Engine;
 ```
 
-The global trace variables can be retrieved as a [TraceResult](Tracelines#traceresult) using `g_Utility.GetGlobalTrace()`. This trace is what the engine is using during physics operations. If you are writing `Touch` or `Blocked` functions and require this information, you can retrieve it using either `g_Engine` or `GetGlobalTrace`.
+The global trace variables can be retrieved as a [`TraceResult`](Tracelines#traceresult) using `g_Utility.GetGlobalTrace()`. This trace is what the engine is using during physics operations. If you are writing `Touch` or `Blocked` functions and require this information, you can retrieve it using either `g_Engine` or `GetGlobalTrace`.
 
 **Note**: you cannot modify the engine's instance of this data. All of the `CEngine` variables are copies of the actual data.
 
