@@ -4,7 +4,7 @@ Some functions and methods in Angelscript support the use of variable arguments.
 
 Using varargs is mostly the same as using regular arguments, but there are some things to be aware of.
 
-When you pass reference types to varargs functions, make sure to convert it into a handle using @obj. Otherwise Angelscript will attempt to copy construct it.
+When you pass reference types to varargs functions, make sure to convert it into a handle using `@obj`. Otherwise Angelscript will attempt to copy construct it.
 
 ### [](#maximum-number-of-arguments)Maximum number of arguments
 
