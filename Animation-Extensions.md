@@ -1,6 +1,8 @@
 This is a list of the animation extensions that can be used for custom weapons:
 
+```cpp
 bool DefaultDeploy(const string& in szViewModel, const string& in szWeaponModel, int iAnim, const string& in szAnimExt, int skiplocal = 0, int body = 0)
+```
 
 * crowbar
 * wrench
