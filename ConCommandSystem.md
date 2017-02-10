@@ -4,11 +4,11 @@ The Angelscript API provides a means to create custom console commands and varia
 
 There are 3 kinds of commands:
 
-*   Server command
-*   Server variable
-*   Client command
+* Server command
+* Server variable
+* Client command
 
-Server commands can only be used by the host and/or through rcon. Client commands can be executed by any connected client.
+Server commands can only be used by the host and/or through [rcon](https://developer.valvesoftware.com/wiki/RCON). Client commands can be executed by any connected client.
 
 ## [](#flags)Flags
 
@@ -54,7 +54,7 @@ All custom commands created in plugins have a dot '.' prepended to their name to
 Plugins also have a concept of namespaces: a server operator can specify a console command namespace to put all commands into their own namespace, which helps prevent conflicts between plugins. The namespace is prepended to the name, in front of the dot.  
 See the [Plugin list file](Plugins#plugin-list-file) documentation for more information.
 
-To use a custom server command, you will have to use the as_command console command to forward it to Angelscript. This is an engine limitation.
+To use a custom server command, you will have to use the `as_command` console command to forward it to Angelscript. This is an engine limitation.
 
 For example:
 
@@ -62,7 +62,7 @@ For example:
 as_command .mycommand
 ```
 
-If you are using rcon, you will have to specify as_command as well:
+If you are using rcon, you will have to specify `as_command` as well:
 
 ```
 rcon as_command .mycommand
@@ -72,7 +72,7 @@ Client commands do not have this limitation, and can be executed by using their 
 
 ## [](#console-commands)Console commands
 
-In addition to as_command, there are a few other console commands that pertain to Angelscript's console command system:
+In addition to `as_command`, there are a few other console commands that pertain to Angelscript's console command system:
 
 ### [](#as_commandstats)as_commandstats
 
@@ -86,4 +86,4 @@ Removes all commands from the system. This is used to purge commands if a plugin
 
 This command will find any commands that are registered by any scripts.
 
-Syntax: as_findcommands <substring>: Finds all commands that match the given substring.
+Syntax: `as_findcommands <substring>`: Finds all commands that match the given substring.
