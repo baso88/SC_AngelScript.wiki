@@ -77,7 +77,7 @@ void Think()
 }
 ```
 
-## [](#use)Use
+### [](#use)Use
 
 Use functions are used to trigger entities. When an entity is "used", it responds by performing an action. For example, a button will react by optionally moving, and when it finishes moving, triggers its target. A door will open or close, while a changelevel changes the map.
 
