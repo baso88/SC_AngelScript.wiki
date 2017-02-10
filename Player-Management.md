@@ -15,7 +15,8 @@ The following commands are available:
 | slap | Slap a player. Can optionally provide a damage amount (can be negative to add health). Can also specify how many times to slap (all slaps are executed at the same time). |
 | slay | Kill a player. May not succeed if a damage modifier lowers incoming damage. |
 | kick | Kicks a player from the server. Can optionally specify a custom ban time (in minutes). Otherwise, uses the cvar mp_kickbantime. |
-| ban | Bans a player from the server. Can optionally specify a custom ban time (in minutes). Otherwise, uses the cvar mp_bantime. *teleport: Teleport a player to a given set of coordinates. Coordinates are in the format "x y z", without quotes. If no coordinates are specified, uses the admin's coordinates. You can also specify partial coordinates: admin_teleport 50 uses the admin's coordinates, but sets x to 50\. Specifying 'c' instead will make it use the admin's current coordinates for that axis. admin_teleport c c 50 will teleport the player to the admin's coordinates, but at z coordinate 50. |
+| ban | Bans a player from the server. Can optionally specify a custom ban time (in minutes). Otherwise, uses the cvar mp_bantime.
+| teleport | Teleport a player to a given set of coordinates. Coordinates are in the format "x y z", without quotes. If no coordinates are specified, uses the admin's coordinates. You can also specify partial coordinates: admin_teleport 50 uses the admin's coordinates, but sets x to 50\. Specifying 'c' instead will make it use the admin's current coordinates for that axis. admin_teleport c c 50 will teleport the player to the admin's coordinates, but at z coordinate 50. |
 | teleportto | Teleport one player to another. |
 | sethealth | Sets a player's health. Clamped at minimum 1. |
 | setarmor | Sets a player's armor. Clamped at minimum 0. |
