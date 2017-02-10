@@ -92,4 +92,4 @@ There are many more classes available in the API, so be sure to check them out o
 * `CBaseButton`
 * `CBaseDoor`
 
-**Note**: Entity handles are **not reference counted**, which means that unlike most objects in Angelscript, they **will not exist** as long as you still have a handle to it. This also means that a handle can point to an entity that **no longer exists**. For this reason you should **avoid** using entity handles for storage and **use `EHandle` instead**. The game will scan for entity handles declared as global variables, and will **prevent compilation from succeeding** if it detects any of them.
+**Note**: Entity handles are **not reference counted**, which means that unlike most objects in Angelscript, they **will not exist** as long as you still have a handle to it. This also means that a handle can point to an entity that **no longer exists**. For this reason you should **avoid** using entity handles for storage and **use [`EHandle`](#ehandle) instead**. The game will scan for entity handles declared as global variables, and will **prevent compilation from succeeding** if it detects any of them.
