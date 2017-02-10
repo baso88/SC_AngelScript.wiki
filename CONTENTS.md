@@ -1,4 +1,4 @@
-The CONTENTS enum contains the kinds of contents that a point in the world can have.
+The `CONTENTS` enum contains the kinds of contents that a point in the world can have.
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/CONTENTS.htm).
 
