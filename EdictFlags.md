@@ -1,4 +1,4 @@
-This enumeration contains flags that can be set on [entvars_t::flags](entvars_t%23flags#flags).
+This enumeration contains flags that can be set on `entvars_t::flags`.
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/EdictFlags.htm).
 
