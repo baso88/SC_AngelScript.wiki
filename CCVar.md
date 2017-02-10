@@ -1,4 +1,4 @@
-The CCVar class represents a custom server console variable.
+The `CCVar` class represents a custom server console variable.
 
 ## [](#constructors)Constructors
 
