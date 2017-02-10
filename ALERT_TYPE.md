@@ -1,4 +1,4 @@
-This enumeration is used for [CGame::AlertMessage](CGame#alertmessage) to control when a message is sent to the server console.
+This enumeration is used for [`CGame::AlertMessage`](CGame#alertmessage) to control when a message is sent to the server console.
 
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ALERT_TYPE.htm).
 
