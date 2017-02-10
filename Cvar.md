@@ -1,4 +1,4 @@
-Cvar is a read-only object type that can be used to access cvar data.
+`Cvar` is a read-only object type that can be used to access cvar data.
 
 Use [`CEngineFuncs::CVarSetFloat`](EngineFuncs#cvarsetfloat) and [`CEngineFuncs::CVarSetString`](EngineFuncs#cvarsetstring) to change the value.
 
