@@ -8,7 +8,7 @@ HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/do
 
 ### [](#constants)Constants
 
-#### [](#BULLET_NONE)`BULLET_NONE`
+#### `BULLET_NONE`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -16,7 +16,7 @@ None        | DMG_CLUB
 
 No bullet. Always deals 50 melee damage, and creates impact decals on glass surfaces only.
 
-#### [](#BULLET_PLAYER_9MM)`BULLET_PLAYER_9MM`
+#### `BULLET_PLAYER_9MM`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -24,7 +24,7 @@ sk_plr_9mm_bullet | DMG_BULLET
 
 9mm bullet. The Glock/Beretta pistol uses this.
 
-#### [](#BULLET_PLAYER_MP5)`BULLET_PLAYER_MP5`
+#### `BULLET_PLAYER_MP5`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -32,7 +32,7 @@ sk_plr_9mmAR_bullet | DMG_BULLET
 
 MP5 bullet. The MP5 uses this.
 
-#### [](#BULLET_PLAYER_SAW)`BULLET_PLAYER_SAW`
+#### `BULLET_PLAYER_SAW`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -40,7 +40,7 @@ sk_556_bullet | DMG_BULLET
 
 5.56 NATO bullet. The M249 SAW and M16 use this.
 
-#### [](#BULLET_PLAYER_SNIPER)`BULLET_PLAYER_SNIPER`
+#### `BULLET_PLAYER_SNIPER`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -48,7 +48,7 @@ sk_plr_762_bullet | DMG_SNIPER
 
 7.62 NATO bullet. The sniper rifle uses this.
 
-#### [](#BULLET_PLAYER_357)`BULLET_PLAYER_357`
+#### `BULLET_PLAYER_357`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -56,7 +56,7 @@ sk_plr_357_bullet | DMG_BULLET
 
 .357 revolver bullet. The Python uses this.
 
-#### [](#BULLET_PLAYER_EAGLE)`BULLET_PLAYER_EAGLE`
+#### `BULLET_PLAYER_EAGLE`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -64,7 +64,7 @@ Skill Value | Damage types
 
 .357 revolver bullet. The Desert Eagle uses this. This is the same skill value, modified for the Eagle's speed over damage advantage.
 
-#### [](#BULLET_PLAYER_BUCKSHOT)`BULLET_PLAYER_BUCKSHOT`
+#### `BULLET_PLAYER_BUCKSHOT`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -72,7 +72,7 @@ sk_plr_buckshot | DMG_BULLET, DMG_LAUNCH
 
 12 gauge buckshot shell. The shotgun uses this. The shotgun passes in a value of 8 for the number of bullets to fire to simulate 8 pellets in the shell in single shot mode, and 14 for `weaponmode_shotgun`'s double barreled secondary attack.
 
-#### [](#BULLET_PLAYER_CROWBAR)`BULLET_PLAYER_CROWBAR`
+#### `BULLET_PLAYER_CROWBAR`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -80,7 +80,7 @@ sk_plr_9mm_bullet | DMG_BULLET
 
 Crowbar swipe. Since `FireBullets` is not meant to be used by the crowbar, this will use 9mm bullet settings instead.
 
-#### [](#BULLET_PLAYER_CROWBAR_ELECTRIC)`BULLET_PLAYER_CROWBAR_ELECTRIC`
+#### `BULLET_PLAYER_CROWBAR_ELECTRIC`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -88,7 +88,7 @@ sk_plr_9mm_bullet | DMG_BULLET
 
 Crowbar swipe. Since `FireBullets` is not meant to be used by the crowbar, this will use 9mm bullet settings instead.
 
-#### [](#BULLET_PLAYER_CUSTOMDAMAGE)`BULLET_PLAYER_CUSTOMDAMAGE`
+#### `BULLET_PLAYER_CUSTOMDAMAGE`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -96,7 +96,7 @@ None | DMG_BULLET
 
 Used in conjunction with custom bullet damage (the `iDamage` argument).
 
-#### [](#BULLET_MONSTER_9MM)`BULLET_MONSTER_9MM`
+#### `BULLET_MONSTER_9MM`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -104,7 +104,7 @@ sk_9mm_bullet | DMG_BULLET
 
 Monster 9mm bullet.
 
-#### [](#BULLET_MONSTER_MP5)`BULLET_MONSTER_MP5`
+#### `BULLET_MONSTER_MP5`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -112,7 +112,7 @@ sk_9mmAR_bullet | DMG_BULLET
 
 Monster MP5 bullet.
 
-#### [](#BULLET_MONSTER_SAW)`BULLET_MONSTER_SAW`
+#### `BULLET_MONSTER_SAW`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -120,7 +120,7 @@ sk_556_bullet | DMG_BULLET
 
 Monster 5.56 NATO bullet.
 
-#### [](#BULLET_MONSTER_SAW)`BULLET_MONSTER_SAW`
+#### `BULLET_MONSTER_SAW`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -128,7 +128,7 @@ sk_556_bullet | DMG_BULLET
 
 Monster 5.56 NATO bullet. Uses the same skill setting as player 5.56 bullets.
 
-#### [](#BULLET_MONSTER_12MM)`BULLET_MONSTER_12MM`
+#### `BULLET_MONSTER_12MM`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -136,7 +136,7 @@ sk_12mm_bullet | DMG_BULLET
 
 Monster 12mm bullet. Used for large guns like the Apache's machine gun and fixed gun emplacements.
 
-#### [](#BULLET_MONSTER_EAGLE)`BULLET_MONSTER_EAGLE`
+#### `BULLET_MONSTER_EAGLE`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -144,7 +144,7 @@ sk_otis_bullet | DMG_BULLET
 
 Monster .357 revolver bullet.
 
-#### [](#BULLET_MONSTER_SNIPER)`BULLET_MONSTER_SNIPER`
+#### `BULLET_MONSTER_SNIPER`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -152,7 +152,7 @@ sk_massassin_sniper | DMG_SNIPER
 
 Monster 7.62 NATO bullet.
 
-#### [](#BULLET_MONSTER_BUCKSHOT)`BULLET_MONSTER_BUCKSHOT`
+#### `BULLET_MONSTER_BUCKSHOT`
 
 Skill Value | Damage types
 ----------- | ------------
@@ -170,12 +170,12 @@ Decal scorch mark. This constant isn't used by FireBullets, and will fall back t
 
 ---
 
-The following types will also launch enemies (`DMG_LAUNCH`) if custom damage is specified, and the bullet type is not [`BULLET_PLAYER_CUSTOMDAMAGE`](#BULLET_PLAYER_CUSTOMDAMAGE):
+The following types will also launch enemies (`DMG_LAUNCH`) if custom damage is specified, and the bullet type is not [`BULLET_PLAYER_CUSTOMDAMAGE`](#bullet_player_customdamage):
 
-* [`BULLET_MONSTER_SAW`](#BULLET_MONSTER_SAW)
-* [`BULLET_PLAYER_SAW`](#BULLET_PLAYER_SAW)
-* [`BULLET_PLAYER_SNIPER`](#BULLET_PLAYER_SNIPER)
-* [`BULLET_MONSTER_BUCKSHOT`](#BULLET_MONSTER_BUCKSHOT)
-* [`BULLET_PLAYER_BUCKSHOT`](#BULLET_PLAYER_BUCKSHOT)
+* [`BULLET_MONSTER_SAW`](#bullet_monster_saw)
+* [`BULLET_PLAYER_SAW`](#bullet_player_saw)
+* [`BULLET_PLAYER_SNIPER`](#bullet_player_sniper)
+* [`BULLET_MONSTER_BUCKSHOT`](#bullet_monster_buckshot)
+* [`BULLET_PLAYER_BUCKSHOT`](#bullet_player_buckshot)
 
 If custom damage is specified, and the bullet type is not `BULLET_PLAYER_CUSTOMDAMAGE`, monsters will always gib if the damage value is greater than their max health. If not, they will never gib.
