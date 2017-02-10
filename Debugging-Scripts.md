@@ -6,12 +6,12 @@ Before you do anything, you should always check the console output produced by t
 
 To do so, you should do the following:
 
-*   Use developer 1 or higher to debug scripts. Most output doesn't show up if developer is disabled.
-*   Set [as_log_level](Debugging-Scripts#Log-Level) to a higher value to get more output.
+* Use `developer 1` or higher to debug scripts. Most output doesn't show up if developer is disabled.
+* Set [`as_log_level`](Debugging-Scripts#Log-Level) to a higher value to get more output.
 
 ### [](#log-level)Log Level
 
-Angelscript has a number of log levels to control console output. This can be set by changing the as_log_level console variable.
+Angelscript has a number of log levels to control console output. This can be set by changing the `as_log_level` console variable.
 
 | Log Level | Name | Description |
 | --- | --- | --- |
