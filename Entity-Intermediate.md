@@ -4,14 +4,14 @@ This article covers some intermediate aspects of the entity system.
 
 ## [](#fundamental-functions)Fundamental functions
 
-There are 4 fundamental functions used to drive the behavior of any entity:
+There are 4 fundamental functions used to drive the behaviour of any entity:
 
-*   Think
-*   Use
-*   Touch
-*   Blocked
+* `Think`
+* `Use`
+* `Touch`
+* `Blocked`
 
-Each of these is responsible for an important part of an entity's behavior.
+Each of these is responsible for an important part of an entity's behaviour.
 
 ### [](#think)Think
 
@@ -23,29 +23,29 @@ Entities can think every frame or once every so often. This allows you to set ti
 
 #### [](#always-think)Always think
 
-To set an entity as always thinking, you have to enable the FL_ALWAYSTHINK flag:
+To set an entity as always thinking, you have to enable the `FL_ALWAYSTHINK` flag:
 
 ```
 pev.flags |= FL_ALWAYSTHINK;
 ```
 
-Note that this can be expensive, especially if costly calculations are performed in the think function. This is typically reserved for entities that move themselves between move than 2 positions. Trains and vehicles are prime candidates for it.
+**Note:** This can be expensive, especially if costly calculations are performed in the think function. This is typically reserved for entities that move themselves between move than 2 positions. Trains and vehicles are prime candidates for it.
 
 #### [](#setting-the-next-think-time)Setting the next think time
 
-To set the next think time, you will have to set entvars_t::nextthink:
+To set the next think time, you will have to set `entvars_t::nextthink`:
 
 ```
 pev.nextthink = g_Engine.time + 5; //5 seconds from now
 ```
 
-For brush entities, instead of g_Engine.time, you will have to use pev.ltime:
+For brush entities, instead of `g_Engine.time`, you will have to use `pev.ltime`:
 
 ```
 pev.nextthink = pev.ltime + 5;
 ```
 
-This is because the engine treats brush entities differently, and does not work properly when using g_Engine.time.
+This is because the engine treats brush entities differently, and does not work properly when using `g_Engine.time`.
 
 #### [](#function-signature)Function signature
 
@@ -66,9 +66,9 @@ It is currently impossible to set think functions through Angelscript for built-
 pCustomEnt.SetThink( ThinkFunction( pCustomEnt.MyThink ) );
 ```
 
-Where MyThink is a think function defined in the custom entity's class. ThinkFunction is a funcdef. Its use is required here to convert the function to a type that the SetThink function can use.
+Where `MyThink` is a think function defined in the custom entity's class. `ThinkFunction` is a `funcdef`. Its use is required here to convert the function to a type that the `SetThink` function can use.
 
-It is also possible to define a Think function by overriding the default function. If this is done, you will not be able to set Think functions using SetThink. Overriding the default is done like this:
+It is also possible to define a `Think` function by overriding the default function. If this is done, you will not be able to set Think functions using `SetThink`. Overriding the default is done like this:
 
 ```
 void Think()
@@ -81,9 +81,9 @@ void Think()
 
 Use functions are used to trigger entities. When an entity is "used", it responds by performing an action. For example, a button will react by optionally moving, and when it finishes moving, triggers its target. A door will open or close, while a changelevel changes the map.
 
-#### [](#objectcaps)ObjectCaps
+#### [](#objectcaps)`ObjectCaps`
 
-There are a few ObjectCaps flags that affect how player use behaves with specific entities:
+There are a few `ObjectCaps` flags that affect how player use behaves with specific entities:
 
 | Flag | Behavior | Parameters |
 | --- | --- | --- |
@@ -92,9 +92,9 @@ There are a few ObjectCaps flags that affect how player use behaves with specifi
 | FCAP_ONOFF_USE | Similar to impulse use, but if the player releases the use button and this entity is the target, it is triggered with USE_SET and a value of 0. | USE_SET with value 1, USE_SET with value 0 when use is released |
 | FCAP_DIRECTIONAL_USE | Used by trains. Does not affect player use. Instead, the entity will receive a trigger when the player presses the forward or back button while in control of this entity. Sent only in the frame that the button press is received, not continuous. | USE_SET with value 1 when forward is pressed, USE_SET with value -1 when back is pressed. |
 
-### [](#use_type)USE_TYPE
+### [](#use_type)`USE_TYPE`
 
-The USE_TYPE enum contains constants used to indicate what kind of use action is being performed on an entity.
+The `USE_TYPE` enum contains constants used to indicate what kind of use action is being performed on an entity.
 
 | Constant | Value | Description |
 | --- | --- | --- |
@@ -115,17 +115,17 @@ void MyUse(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, floa
 }
 ```
 
-#### [](#setting-use-functions)Setting Use functions
+#### [](#setting-use-functions)Setting `Use` functions
 
-It is currently impossible to set use functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetUse function:
+It is currently impossible to set use functions through Angelscript for built-in entities, but for custom entities, it is possible by using the `SetUse` function:
 
 ```
 pCustomEnt.SetUse( UseFunction( pCustomEnt.MyUse ) );
 ```
 
-Where MyUse is a use function defined in the custom entity's class. UseFunction is a funcdef. Its use is required here to convert the function to a type that the SetUse function can use.
+Where `MyUse` is a use function defined in the custom entity's class. `UseFunction` is a `funcdef`. Its use is required here to convert the function to a type that the `SetUse` function can use.
 
-It is also possible to define a Use function by overriding the default function. If this is done, you will not be able to set Use functions using SetUse. Overriding the default is done like this:
+It is also possible to define a `Use` function by overriding the default function. If this is done, you will not be able to set Use functions using SetUse. Overriding the default is done like this:
 
 ```
 void Use( CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue )
@@ -155,15 +155,15 @@ void MyTouch(CBaseEntity@ pOther)
 
 #### [](#setting-touch-functions)Setting Touch functions
 
-It is currently impossible to set touch functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetTouch function:
+It is currently impossible to set touch functions through Angelscript for built-in entities, but for custom entities, it is possible by using the `SetTouch` function:
 
 ```
 pCustomEnt.SetTouch( TouchFunction( pCustomEnt.MyTouch ) );
 ```
 
-Where MyTouch is a touch function defined in the custom entity's class. TouchFunction is a funcdef. Its use is required here to convert the function to a type that the SetTouch function can use.
+Where `MyTouch` is a touch function defined in the custom entity's class. `TouchFunction` is a `funcdef`. Its use is required here to convert the function to a type that the `SetTouch` function can use.
 
-It is also possible to define a Touch function by overriding the default function. If this is done, you will not be able to set Touch functions using SetTouch. Overriding the default is done like this:
+It is also possible to define a `Touch` function by overriding the default function. If this is done, you will not be able to set Touch functions using `SetTouch`. Overriding the default is done like this:
 
 ```
 void Touch( CBaseEntity@ pOther )
@@ -178,7 +178,7 @@ Blocked functions are used to detect and respond to entities blocking each-other
 
 An entity blocks another entity when the entity moving towards the entity cannot move any further due to the blocking entity being in the way.
 
-When an entity is blocked, its Blocked function is called. The blocking entity's Blocked function is not called.
+When an entity is blocked, its `Blocked` function is called. The blocking entity's `Blocked` function is not called.
 
 #### [](#function-signature-3)Function signature
 
@@ -193,15 +193,15 @@ void MyBlocked(CBaseEntity@ pOther)
 
 #### [](#setting-blocked-functions)Setting Blocked functions
 
-It is currently impossible to set blocked functions through Angelscript for built-in entities, but for custom entities, it is possible by using the SetBlocked function:
+It is currently impossible to set blocked functions through Angelscript for built-in entities, but for custom entities, it is possible by using the `SetBlocked` function:
 
 ```
 pCustomEnt.SetBlocked( BlockedFunction( pCustomEnt.MyBlocked ) );
 ```
 
-Where MyBlocked is a blocked function defined in the custom entity's class. BlockedFunction is a funcdef. Its use is required here to convert the function to a type that the SetBlocked function can use.
+Where `MyBlocked` is a blocked function defined in the custom entity's class. `BlockedFunction` is a `funcdef`. Its use is required here to convert the function to a type that the `SetBlocked` function can use.
 
-It is also possible to define a Blocked function by overriding the default function. If this is done, you will not be able to set Blocked functions using SetBlocked. Overriding the default is done like this:
+It is also possible to define a `Blocked` function by overriding the default function. If this is done, you will not be able to set Blocked functions using `SetBlocked`. Overriding the default is done like this:
 
 ```
 void Blocked( CBaseEntity@ pOther )
