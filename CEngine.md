@@ -1,4 +1,4 @@
-The CEngine class contains game state that is shared between the engine and the game.
+The `CEngine` class contains game state that is shared between the engine and the game.
 
 A single global instance exists with the following declaration:
 
@@ -6,13 +6,13 @@ A single global instance exists with the following declaration:
 const CEngine g_Engine;
 ```
 
-The global trace variables can be retrieved as a [TraceResult](Tracelines#traceresult) using g_Utility.GetGlobalTrace(). This trace is what the engine is using during physics operations. If you are writing Touch or Blocked functions and require this information, you can retrieve it using either g_Engine or GetGlobalTrace.
+The global trace variables can be retrieved as a [TraceResult](Tracelines#traceresult) using `g_Utility.GetGlobalTrace()`. This trace is what the engine is using during physics operations. If you are writing `Touch` or `Blocked` functions and require this information, you can retrieve it using either `g_Engine` or `GetGlobalTrace`.
 
-**Note**: you cannot modify the engine's instance of this data. All of the CEngine variables are copies of the actual data.
+**Note**: you cannot modify the engine's instance of this data. All of the `CEngine` variables are copies of the actual data.
 
 **Note**: the global instance for this class is currently marked const, but has configuration variables in it. Until this is fixed, you cannot use them. [Bug report](https://github.com/baso88/SC_AngelScript/issues/20)
 
-**Note**: the force_retouch variable is currently missing from the API. [Bug report](https://github.com/baso88/SC_AngelScript/issues/19)
+**Note**: the `force_retouch` variable is currently missing from the API. [Bug report](https://github.com/baso88/SC_AngelScript/issues/19)
 
 ## [](#variables)Variables
 
