@@ -18,7 +18,7 @@ bool AlertMessage(ALERT_TYPE aType, const string& in szFormat, ...)
 
 Outputs a message to the console. Uses [SC printf formatting style](SCPrintf). Supports a [variable number of arguments](Varargs).
 
-See the [ALERT_TYPE](ALERT_TYPE) enum.
+See the [`ALERT_TYPE`](ALERT_TYPE) enum.
 
 #### [](#precachemodel)PrecacheModel
 
@@ -28,7 +28,7 @@ int PrecacheModel(const string& in szFileName)
 
 Precaches a model.
 
-Shuts down the game if not found. Can only be called from MapInit.
+Shuts down the game if not found. Can only be called from [`MapInit`](Script-Fundamentals#mapinit).
 
 Returns the model's index.
 
@@ -40,7 +40,7 @@ int PrecacheModel(CBaseEntity@ pEntity, const string& in szFileName)
 
 Precaches a model.
 
-Shuts down the game if not found. Can only be called from entity Precache methods.
+Shuts down the game if not found. Can only be called from entity `Precache` methods.
 
 Returns the model's index.
 
@@ -91,7 +91,7 @@ Returns the game name.
 string GetGameVersionString() const
 ```
 
-Returns the game version as a string, e.g. "5.0".
+Returns the game version as a string, e.g. `"5.0"`.
 
 #### [](#getgameversion)GetGameVersion
 
@@ -99,4 +99,4 @@ Returns the game version as a string, e.g. "5.0".
 uint32 GetGameVersion() const
 ```
 
-Returns the game version as a number, e.g. 500: major version, minor version (3.0 becomes 300, 4.0b1 becomes 401, 4.06 becomes 406, 4.5 becomes 450, etc...)
+Returns the game version as a number, e.g. `500`: major version, minor version (3.0 becomes 300, 4.0b1 becomes 401, 4.06 becomes 406, 4.5 becomes 450, etc...)
