@@ -1,8 +1,8 @@
-The Bullet enum contains bullet types used by the game.
+The `Bullet` enum contains bullet types used by the game.
 
-It is primarily used by CBaseEntity's FireBullets method to determine which skill setting to use for damage, and which damage type(s) to use. It also affects material type effects.
+It is primarily used by `CBaseEntity`'s `FireBullets` method to determine which skill setting to use for damage, and which damage type(s) to use. It also affects material type effects.
 
-Note that FireBullets will draw decals for monster bullets, but not player bullets. This is because player bullets are normally handled by the game's client side prediction code, which will locally handle effects. Regardless of what value you pass for the draw argument, if the entity FireBullets is called on is a player, it will never draw decals.
+Note that `FireBullets` will draw decals for monster bullets, but not player bullets. This is because player bullets are normally handled by the game's client side prediction code, which will locally handle effects. Regardless of what value you pass for the draw argument, if the entity `FireBullets` is called on is a player, it will never draw decals.
 
 HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/Bullet.htm).
 
@@ -30,12 +30,12 @@ HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/do
 | BULLET_MONSTER_BUCKSHOT | sk_grunt_buckshot | DMG_BULLET, DMG_LAUNCH | Monster 12 gauge buckshot shell. All monsters currently use the sk_hgrunt_pellets skill setting to determine how many pellets are fired. |
 | DECAL_SCORCH_MARK | sk_plr_9mm_bullet | DMG_BULLET | Decal scorch mark. This constant isn't used by FireBullets, and will fall back to the default of using the player's 9mm settings. |
 
-The following types will also launch enemies (DMG_LAUNCH) if custom damage is specified, and the bullet type is not BULLET_PLAYER_CUSTOMDAMAGE:
+The following types will also launch enemies (`DMG_LAUNCH`) if custom damage is specified, and the bullet type is not `BULLET_PLAYER_CUSTOMDAMAGE`:
 
-*   BULLET_MONSTER_SAW
-*   BULLET_PLAYER_SAW
-*   BULLET_PLAYER_SNIPER
-*   BULLET_MONSTER_BUCKSHOT
-*   BULLET_PLAYER_BUCKSHOT
+* `BULLET_MONSTER_SAW`
+* `BULLET_PLAYER_SAW`
+* `BULLET_PLAYER_SNIPER`
+* `BULLET_MONSTER_BUCKSHOT`
+* `BULLET_PLAYER_BUCKSHOT`
 
-If custom damage is specified, and the bullet type is not BULLET_PLAYER_CUSTOMDAMAGE, monsters will always gib if the damage value is greater than their max health. If not, they will never gib.
+If custom damage is specified, and the bullet type is not `BULLET_PLAYER_CUSTOMDAMAGE`, monsters will always gib if the damage value is greater than their max health. If not, they will never gib.
