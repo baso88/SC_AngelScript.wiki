@@ -9,6 +9,8 @@ Samples included in this repository:
 | weapon_deployentity | A deployable entity weapon. |
 | weapon_hlcrowbar | The original Half-Life version of the crowbar. |
 | weapon_hlcrowbar_electric | The original Half-Life version of the crowbar modified to include a variation of Sven Co-op's electric crowbar attack. |
+| weapon_hlmp5 | The original Half-Life version of the MP5. |
+| weapon_hlshotgun | The original Half-Life version of the shotgun. |
 
 **Plugins**
 
