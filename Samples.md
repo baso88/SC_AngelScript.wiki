@@ -17,4 +17,5 @@ Samples included in this repository:
 
 | Sample | Description |
 | --- | --- |
-| Scheduler | Sample script showing how to use the scheduler. |
+| [Scheduler](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/plugins/Scheduler.as) | Sample script showing how to use the scheduler. |
+| [Effects](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/plugins/Effects.as) | Sample script demonstrating various [Temporary Entities](Temporary-Entities). |
