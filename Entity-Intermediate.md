@@ -36,7 +36,7 @@ pev.flags |= FL_ALWAYSTHINK;
 To set the next think time, you will have to set `entvars_t::nextthink`:
 
 ```
-pev.nextthink = g_Engine.time + 5; //5 seconds from now
+pev.nextthink = g_Engine.time + 5; // 5 seconds from now
 ```
 
 For brush entities, instead of `g_Engine.time`, you will have to use `pev.ltime`:
@@ -54,7 +54,7 @@ Think functions are defined as follows:
 ```
 void MyThink()
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -73,7 +73,7 @@ It is also possible to define a `Think` function by overriding the default funct
 ```
 void Think()
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -109,9 +109,9 @@ The `USE_TYPE` enum contains constants used to indicate what kind of use action 
 Use functions are defined as follows:
 
 ```
-void MyUse(CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue)
+void MyUse( CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue )
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -130,7 +130,7 @@ It is also possible to define a `Use` function by overriding the default functio
 ```
 void Use( CBaseEntity@ pActivator, CBaseEntity@ pCaller, USE_TYPE useType, float flValue )
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -147,9 +147,9 @@ When entities touch, the Touch functions for both entities are called, first the
 Touch functions are defined as follows:
 
 ```
-void MyTouch(CBaseEntity@ pOther)
+void MyTouch( CBaseEntity@ pOther )
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -168,7 +168,7 @@ It is also possible to define a `Touch` function by overriding the default funct
 ```
 void Touch( CBaseEntity@ pOther )
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -185,9 +185,9 @@ When an entity is blocked, its `Blocked` function is called. The blocking entity
 Blocked functions are defined as follows:
 
 ```
-void MyBlocked(CBaseEntity@ pOther)
+void MyBlocked( CBaseEntity@ pOther )
 {
-	//... Stuff
+	// Code here
 }
 ```
 
@@ -206,6 +206,6 @@ It is also possible to define a `Blocked` function by overriding the default fun
 ```
 void Blocked( CBaseEntity@ pOther )
 {
-	//... Stuff
+	// Code here
 }
 ```

@@ -19,7 +19,7 @@ void MapInit()
 
 MapInit is called after all entities in the map have been created and spawned, but before they are activated. The sound list isn't written until after activation, which allows MapInit to precache sounds.
 
-You cannot trigger entities in MapInit: not all entities created by other entities have been spawned yet. After MapInit has executed, [the engine runs 2 frames of game logic and physics to start things up properly](https://github.com/Xash3DLinux/xash3dlinux/blob/2de5d676e58d15abc8e5c80a5c1311830f530a11/engine/server/sv_init.c#L316).
+You cannot trigger entities in MapInit: not all entities created by other entities have been spawned yet. After MapInit has executed, the engine runs [2 frames of game logic and physics](https://github.com/Xash3DLinux/xash3dlinux/blob/2de5d676e58d15abc8e5c80a5c1311830f530a11/engine/server/sv_init.c#L316) to start things up properly.
 
 For this reason, if you want to trigger entities, either use MapStart, or use the scheduler to schedule a function for execution after the required amount of time. In this function you can trigger any entities you want.
 
