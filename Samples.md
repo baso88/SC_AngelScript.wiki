@@ -12,6 +12,7 @@ Samples included in this repository:
 | [weapon_hlcrowbar_electric](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/maps/weapon_hlcrowbar_electric/weapon_hlcrowbar_electric.as) | The original Half-Life version of the crowbar modified to include a variation of Sven Co-op's electric crowbar attack. |
 | [weapon_hlmp5](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/maps/weapon_hlmp5/weapon_hlmp5.as) | The original Half-Life version of the MP5. |
 | [weapon_hlshotgun](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/maps/weapon_hlshotgun/weapon_hlshotgun.as) | The original Half-Life version of the shotgun. |
+| [weapon_m79](https://github.com/baso88/SC_AngelScript/blob/SC_AngelScript/samples/scripts/maps/weapon_m79/weapon_m79.as) | M79 grenade launcher with custom model, sprites and sounds. |
 
 **Plugins**
 
