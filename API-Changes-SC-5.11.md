@@ -3,7 +3,7 @@ entities are stored in the game. This might affect some scripts that access
 the pointers (handles) we've updated. Please see the list below for what exactly changed in the API.
 If your script accesses the old pointer types, it won't work anymore and needs to be updated.  
 
-We'll gladly help you, should you have trouble with the changes.  
+We'll gladly help you, should you have trouble with the changes. You can reach us on [Discord](https://discord.gg/73Edv) (#scripting channel) or the [forums](http://forums.svencoop.com/forumdisplay.php/227-AngelScript).
  
  
 ### [](#changed-class-members)Changed Class Members
@@ -25,7 +25,7 @@ Type and/or name of the following class members was changed:
 | `edict_t@ CSound.pOwner` | `EHandle CSound.hOwner` |
 | `CItemInventory@ inventory_t.pItem` | `EHandle inventory_t.hItem` |  
 
-You can use `EHandle.GetEntity()` method to get the Entity referenced by the given handle. More information about the `EHandle` class can be found [here](https://baso88.github.io/SC_AngelScript/docs/EHandle.htm).
+You can use `EHandle.GetEntity()` method to get the Entity referenced by the given handle. It will return null if the entity is invalid, that way you can safely do a null check to avoid crashes and other potential problems. More information about the `EHandle` class can be found [here](https://baso88.github.io/SC_AngelScript/docs/EHandle.htm).
 
 ### [](#changed-methods)Changed Methods and Functions
 
