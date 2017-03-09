@@ -42,5 +42,5 @@ Following methods and functions were changed or removed:
 Other notable changes:  
 
 * It's possible to register and create custom entities in [server plugins](Plugins) (this includes custom weapons/items). ([issue #46](https://github.com/baso88/SC_AngelScript/issues/46))
-* Survival Mode implementation was extended and moved to native code. Access to Survival Mode functionality is provided via AS API. The original Survival.as script was updated to serve as a simple compatiblity layer for 3rd party survival maps.
+* Survival Mode implementation was extended and moved to native code. Access to Survival Mode functionality is provided via AS API. The original Survival.as script was updated to serve as a simple compatibility layer for 3rd party survival maps.
 * Issues related to use of temporary strings were fixed. ([issue #27](https://github.com/baso88/SC_AngelScript/issues/27), [issue #31](https://github.com/baso88/SC_AngelScript/issues/31))
