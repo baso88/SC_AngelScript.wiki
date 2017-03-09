@@ -8,7 +8,7 @@ We'll gladly help you, should you have trouble with the changes.
  
 ### [](#changed-class-members)Changed Class Members
 
-Type and/or name of following class members was changed:  
+Type and/or name of the following class members was changed:  
 
 | API in SC 5.10 and earlier | SC 5.11 API |
 | --- | --- |
@@ -25,7 +25,7 @@ Type and/or name of following class members was changed:
 | `edict_t@ CSound.pOwner` | `EHandle CSound.hOwner` |
 | `CItemInventory@ inventory_t.pItem` | `EHandle inventory_t.hItem` |  
 
-You can use `EHandle.GetEntity()` method to get the Entity referenced by the given handle.  
+You can use `EHandle.GetEntity()` method to get the Entity referenced by the given handle. More information about the `EHandle` class can be found [here](https://baso88.github.io/SC_AngelScript/docs/EHandle.htm).
 
 ### [](#changed-methods)Changed Methods and Functions
 
