@@ -5,7 +5,7 @@ API documentation is available here.
 ### [](#sven-co-op-game-scripting)Sven Co-op Game Scripting
 
 | Page | Description |
-| --- | --- | --- |
+| --- | --- |
 | [Script Fundamentals](Script-Fundamentals) | Covers some fundamental aspects of writing scripts for Sven Co-op |
 | [Strings](Strings) | Covers the basics of strings in scripts |
 | [Debugging Scripts](Debugging-Scripts) | Debugging scripts. |
@@ -28,14 +28,14 @@ API documentation is available here.
 ### [](#plugins)Plugins
 
 | Page | Description |
-| --- | --- | --- |
+| --- | --- |
 | [Plugins](Plugins) | Covers the essentials for plugin creation and usage. |
 | [Admin Control](Admin-Control) | Covers the CAdminControl interface. |
 
 ### [](#map-scripts)Map Scripts
 
 | Page | Description |
-| --- | --- | --- |
+| --- | --- |
 | [Map Scripts](Map-Scripts) | Covers the essentials for map script creation and usage. |
 | [trigger_script](trigger_script) | Describes the usage for trigger_script. |
 | [Custom Entities](Custom-Entities) | How to create custom entities. |
@@ -44,7 +44,7 @@ API documentation is available here.
 ## [](#miscellaneous)Miscellaneous
 
 | Page | Description |
-| --- | --- | --- |
+| --- | --- |
 | [SayParameters](SayParameters) | Stores data used by the [ClientSay](Hooks#available-hooks) hook. |
 | [Bullet](Bullet) | The Bullet enum contains bullet types used by the game. |
 | [CONTENTS](CONTENTS) | World contents enum. |
