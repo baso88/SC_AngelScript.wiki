@@ -5,7 +5,7 @@ Type: Reference type.
 ## [](#member-functions)Member functions
 
 | Function | Description |
-| --- | --- | --- |
+| --- | --- |
 | int ArgC() const | Gets the number of arguments. |
 | string GetCommandString() const | Gets the entire command as a string. |
 | string GetArgumentsString() const | Gets all arguments as a single string. |

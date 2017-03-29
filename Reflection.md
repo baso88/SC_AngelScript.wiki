@@ -3,7 +3,7 @@ The Reflection API provided by Sven Co-op allows for some runtime evaluation of 
 ### [](#classes)Classes
 
 | Class | Description |
-| --- | --- | --- |
+| --- | --- |
 | [Arguments](Arguments) | Contains a set of arguments to be used with a reflected function or method call. |
 | [ReturnValue](ReturnValue) | Contains the return value of a function or method call. |
 | [Callable](Callable) | Represents a callable type, either a function or method. |
@@ -16,5 +16,5 @@ The Reflection API provided by Sven Co-op allows for some runtime evaluation of 
 ### [](#enumerations)Enumerations
 
 | Enum | Description |
-| --- | --- | --- |
+| --- | --- |
 | [ArgumentType](ArgumentType) | What the type of an argument is. |

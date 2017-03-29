@@ -19,7 +19,7 @@ CBaseEntity@ CreateEntity(const string& in szClassName, dictionary@ pDictionary 
 Create an entity by class name. Pass keyvalues in using the dictionary, if any. Keyvalues must be strings. The class name can be either one of the entities included with the game or a custom entity.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szClassName | Class name of the entity to create. |
 | pDictionary | Dictionary of keyvalues to initialize the entity with. |
 | fSpawn | Whether or not to call DispatchSpawn on the entity. |
@@ -35,7 +35,7 @@ CBaseEntity@ Create(const string& in szClassname, const Vector& in vecOrigin, co
 Creates an entity by class name.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szClassName | Class name of the entity to create. |
 | vecOrigin | Origin in the world to place the entity. |
 | vecAngles | Angles to set on the entity. |
@@ -53,7 +53,7 @@ void CreateDecal(const string& in szDecalName, const Vector& in vecOrigin, const
 Creates a decal with the specified name. Creating a decal with no name will only work correctly if done at map spawn time.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szDecalName | Name of the decal texture. |
 | vecOrigin | Origin in the world to place the decal. |
 | szTargetName | If not empty, the decal will not be applied immediately, but instead will be applied when triggered. |
@@ -67,7 +67,7 @@ CSprite@ CreateSprite(const string& in szSpriteName, const Vector& in vecOrigin,
 Creates a sprite. flFrameRate must be set to a valid value to animate the sprite.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szSpriteName | Name of the sprite file to use. Must be precached. |
 | vecOrigin | Location in the world to place the sprite at. |
 | fAnimated | If true, the sprite is animated. |
@@ -84,7 +84,7 @@ CBeam@ CreateBeam(const string& in szSpriteName, int width)
 Creates a beam entity with the given sprite and width set.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szSpriteName | Name of the sprite file to use. Must be precached. |
 | width | Width of the beam in units. |
 
@@ -99,7 +99,7 @@ void CreateExplosion(const Vector& in vecCenter, const Vector& in vecAngles, edi
 Creates an explosion.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecCenter | Center point of the explosion. |
 | vecAngles | Angles of the explosion entity. |
 | pOwner | Owner of the explosion. |
@@ -115,7 +115,7 @@ CBaseEntity@ CreateDisplacerPortal(const Vector& in vecOrigin, const Vector& in 
 Creates a displacer portal.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world of the displacer portal. |
 | vecVelocity | Velocity of the portal. Determines the direction and speed. |
 | pOwner | Owner of the portal. Can be null. |
@@ -133,7 +133,7 @@ CBaseEntity@ CreateRPGRocket(const Vector& in vecOrigin, const Vector& in vecAng
 Creates an rpg rocket.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world to place the rocket. |
 | vecAngles | Angles of the rocket. Converted to a velocity. |
 | pOwner | Owner of the rocket. |
@@ -151,7 +151,7 @@ Creates an rpg rocket with custom velocity.
 Creates an rpg rocket.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world to place the rocket. |
 | vecAngles | Angles of the rocket. |
 | vecVelocity | Velocity of the rocket. |
@@ -176,7 +176,7 @@ CGrenade@ ShootTimed(entvars_t@ pevOwner, const Vector& in vecStart, const Vecto
 Spawns a timed (hand) grenade.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevOwner | Owner of the grenade. |
 | vecStart | Origin in the world to place the grenade. |
 | vecVelocity | Velocity of the grenade. |
@@ -193,7 +193,7 @@ CGrenade@ ShootContact(entvars_t@ pevOwner, const Vector& in vecStart, const Vec
 Spawns a contact (AR) grenade.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevOwner | Owner of the grenade. |
 | vecStart | Origin in the world to place the grenade. |
 | vecVelocity | Velocity of the grenade. |
@@ -209,7 +209,7 @@ CGrenade@ ShootMortar(entvars_t@ pevOwner, const Vector& in vecStart, const Vect
 Spawns a mortar grenade.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevOwner | Owner of the mortar. |
 | vecStart | Origin in the world to place the mortar. |
 | vecVelocity | Velocity of the mortar. |
@@ -225,7 +225,7 @@ CGrenade@ ShootBananaCluster(entvars_t@ pevOwner, const Vector& in vecStart, con
 Spawn a banana bomb.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevOwner | Owner of the bomb. |
 | vecStart | Origin in the world to place the bomb. |
 | vecVelocity | Velocity of the bomb. |
@@ -259,7 +259,7 @@ void SpawnRandomGibs(entvars_t@ pevVictim, int cGibs, int iHuman)
 Spawns random gibs for the target victim.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevVictim | Entity to spawn gibs for. |
 | cGibs | Ignored. |
 | iHuman | Whether the gibs should be human (1) or alien (0). |
@@ -273,7 +273,7 @@ void SpawnStickyGibs(entvars_t@ pevVictim, const Vector& in vecOrigin, int cGibs
 Spawns sticky gibs for the target victim.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pevVictim | Entity to spawn gibs for. |
 | vecOrigin | Origin in the world to spawn the gibs at. |
 | cGibs | Number of gibs to spawn. |
@@ -303,7 +303,7 @@ void SetSize(entvars_t@ pev, const Vector& in vecMin, const Vector& in vecMax)
 Sets the size of an entity.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pev | Entity whose bounds will be set. |
 | vecMin | Minimum bounds to set. |
 | vecMax | Maximum bounds to set. |
@@ -317,7 +317,7 @@ CBaseEntity@ FindEntityInSphere(CBaseEntity@ pStartEntity, const Vector& in vecC
 Finds an entity in a sphere. You can optionally filter by keyvalue.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pStartEntity | if null, finds the first entity in the given sphere. Otherwise, finds the next entity after the given entity that is in the sphere. |
 | vecCenter | Sphere center. |
 | flRadius | Sphere radius. |
@@ -335,7 +335,7 @@ CBaseEntity@ FindEntityByString(CBaseEntity@ pStartEntity, const string& in szKe
 Finds an entity based on a key value pair.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pStartEntity | if null, finds the first entity that matches the keyvalue pair. Otherwise, finds the next entity after the given entity. |
 | szKeyword | Key to filter by. |
 | szValue | Value to filter by. |
@@ -351,7 +351,7 @@ CBaseEntity@ FindEntityByClassname(CBaseEntity@ startEntity, const string& in na
 Finds an entity by class name.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pStartEntity | if null, finds the first entity with the given classname. Otherwise, finds the next entity after the given entity. |
 | name | Classname to filter by. |
 
@@ -366,7 +366,7 @@ CBaseEntity@ FindEntityByTargetname(CBaseEntity@ startEntity, const string& in n
 Finds an entity by target name.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pStartEntity | if null, finds the first entity with the given targetname. Otherwise, finds the next entity after the given entity. |
 | name | Targetname to filter by. |
 
@@ -381,7 +381,7 @@ CBaseEntity@ FindEntityGeneric(const string& in szName, const Vector& in vecSrc,
 Finds an entity by target name in a sphere.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szName | Targetname to filter by. |
 | vecSrc | Sphere center. |
 | flRadius | Sphere radius. |
@@ -397,7 +397,7 @@ int MonstersInSphere(array<CBaseEntity@>@ pArray, const Vector& in vecCenter, fl
 Finds monsters in a sphere.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
 | vecCenter | Sphere center. |
 | flRadius | Sphere radius. |
@@ -413,7 +413,7 @@ int EntitiesInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vect
 Finds entities in a box.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
 | mins | Minimum bounds. |
 | maxs | Maximum bounds. |
@@ -430,7 +430,7 @@ int TargetsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vecto
 Finds targets in a box. Anything that could be a target for a monster, like clients, monsters, or brush entities are considered.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
 | mins | Minimum bounds. |
 | maxs | Maximum bounds. |
@@ -446,7 +446,7 @@ int BrushEntsInBox(array<CBaseEntity@>@ pArray, const Vector& in mins, const Vec
 Finds brush entities in a box.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pArray | Array of entity handles. This array must be resized to the maximum number of entities you wish to find. |
 | mins | Minimum bounds. |
 | maxs | Maximum bounds. |
@@ -480,7 +480,7 @@ bool EntvarsKeyvalue(edict_t@ entity, const string& in szKeyName, const string& 
 Handles the initialization of keyvalues located in the entity's entvars_t object.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity to initialize a keyvalue for. |
 | szKeyName | Key to initialize. |
 | szValue | Value to initialize with. |
@@ -524,7 +524,7 @@ void FireTargets(const string& in szTargetName, CBaseEntity@ pActivator, CBaseEn
 Triggers targets. If flDelay is nonzero, causes a temporary entity to be spawned to trigger the target at the given time. The temporary entity becomes the caller, not the entity passed in.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szTargetName | Name of the target(s) to trigger. |
 | pActivator | Activator to pass to the target(s). |
 | pCaller | Current caller. If flDelay is 0, this will become the caller for the target(s). |
@@ -581,7 +581,7 @@ void EjectBrass(const Vector& in vecOrigin, const Vector& in vecVelocity, float 
 Tosses a brass shell from passed origin at passed velocity.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world to place the shell at. |
 | vecVelocity | Direction and speed of the shell. |
 | flRotation | Initial yaw rotation. |

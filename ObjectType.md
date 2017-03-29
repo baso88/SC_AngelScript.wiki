@@ -7,7 +7,7 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 ### [](#methods)Methods
 
 | Method | Description |
-| --- | --- | --- |
+| --- | --- |
 | uint GetMethodCount() const | Gets the number of methods this object type has. |
 | Method@ GetMethodByIndex(uint uiIndex) const | Gets the method at the given index. |
 | Method@ GetMethod(const string& in szFunctionSignature) | Gets a method by declaration. |

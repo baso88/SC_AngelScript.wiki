@@ -7,7 +7,7 @@ The first is `edict_t`. `edict_t` is a data structure used to represent an entit
 `edict_t` has the following member variables:
 
 | Variable | Description |
-| --- | --- | --- |
+| --- | --- |
 | int16 get_leafnums(uint) | Get leafnums (implemented as an array property accessor, accessed as edict.leafnums[index]) |
 | const int free | Flag telling whether this edict is free |
 | const int serialnumber | Serial number |

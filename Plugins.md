@@ -44,7 +44,7 @@ Each plugin has its own plugin block, which contains **2 required keyvalues**: *
 The **adminlevel** keyvalue is optional, and defines the **minimum admin level** required for players to use console commands and hooks that have the admin flag set, such as the ClientSay hook. You must choose one of these possible values:
 
 | Name | Who can use commands |
-| --- | --- | --- |
+| --- | --- |
 | ADMIN_NO | All players |
 | ADMIN_YES | Only admins and the server owner |
 | ADMIN_OWNER | Only the server owner |

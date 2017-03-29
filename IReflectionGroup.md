@@ -7,7 +7,7 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 ### [](#methods)Methods
 
 | Method | Description |
-| --- | --- | --- |
+| --- | --- |
 | Function@ FindGlobalFunction(const string& in szName, bool fSearchByDecl = false) | Finds a global function. Searches by name by default, searches by declaration if fSearchByDecl is set to true. |
 | uint GetGlobalFunctionCount() const | ets the number of global functions. |
 | Function@ GetGlobalFunctionByIndex(uint uiIndex) | Gets the global function at the given index. |

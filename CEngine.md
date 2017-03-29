@@ -17,7 +17,7 @@ The global trace variables can be retrieved as a [`TraceResult`](Tracelines#trac
 ## [](#variables)Variables
 
 | Variable | Description |
-| --- | --- | --- |
+| --- | --- |
 | time | The current map time. Starts at `1.0f` on map spawn, increases in real time. If the game is paused, this is also paused. |
 | frametime | Time between 2 frames. This can be used to increase variables at a rate equal to the passage of time, e.g. `flTimeSpent += g_Engine.frametime.` |
 | force_retouch | If set to a `value > 0`, forces all non-moving entities to touch entities they are currently touching, resulting in [Touch being called](Entity-Intermediate#touch-functions) for all involved entities. This value is equal to the number of frames to perform forced retouching. It is decremented each frame by the engine until is becomes 0\. Avoid incrementing it with arbitrary values. Do not set this to a value smaller than 0\. Currently missing from the API. |

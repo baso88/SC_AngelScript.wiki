@@ -38,7 +38,7 @@ This plugin uses a configuration file, located in ./Config, named PlayerManageme
 The following cfg commands are available:
 
 | Name and arguments | Description |
-| --- | --- | --- |
+| --- | --- |
 | prefix <custom prefix> | Specifies a custom prefix for commands to use. Must not contain whitespace characters. |
 
 ## [](#notes)Notes

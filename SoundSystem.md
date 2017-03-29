@@ -17,7 +17,7 @@ CSoundEngine g_SoundSystem;
 Sound channels represent a number of audio channels that can simultaneously play sounds for any given entity. Note that despite what the name of some channels might imply, none of them are intended for any particular type of sound, with the exception of CHAN_STATIC due to its special behavior in networking code.
 
 | Channel | Description |
-| --- | --- | --- |
+| --- | --- |
 | CHAN_AUTO | Automatically selects a channel for use. You cannot stop sounds while using this channel with StopSound, or in conjunction with the SND_STOP flag. |
 | CHAN_WEAPON | Sound channel recommended for weapons. |
 | CHAN_VOICE | Sound channel recommended for voice (speaking). |
@@ -31,7 +31,7 @@ Sound channels represent a number of audio channels that can simultaneously play
 #### [](#sound-flags)Sound flags
 
 | Constant | Description |
-| --- | --- | --- |
+| --- | --- |
 | SND_VOLUME | If set, a volume other than 1 is used. Do not use directly, automatically set. |
 | SND_PITCH | If set, a pitch other than 100 is used. Do not use directly, automatically set. |
 | SND_ATTENUATION | If set, an attenuation other than ATTN_NORM is used. Do not use directly, automatically set. |
@@ -54,7 +54,7 @@ Attenuation affects sound falloff.
 Falloff normally occurs between 64 and ( 4 / attenuation ) * 256\. The flag SND_LINEAR can override this to provide a custom falloff range. When SND_LINEAR is used, the attenuation value is defined as follows: The lower 4 bits are minimum falloff, the higher 4 bits are maximum falloff. Minimum is multiplied by 256, maximum is multiplied by 256 and added to 32.
 
 | Constant | Description |
-| --- | --- | --- |
+| --- | --- |
 | const float ATTN_NONE | No attenuation is applied. Falloff is defined as minimum and maximum 10000\. Equivalent to ambient_generic "play everywhere" flag. |
 | const float ATTN_NORM | Normal attenuation. Equivalent to ambient_generic "large radius" flag. |
 | const float ATTN_IDLE | Idle attenuation. Equivalent to ambient_generic "small radius" flag. |
@@ -67,7 +67,7 @@ Pitch affects playback speed and can be used to simulate different voice depths.
 Values are possible in the range [0, 255], where 255 is very high.
 
 | Constant | Value | Description |
-| --- | --- | --- |
+| --- | --- |
 | PITCH_NORM | 100 | Non-pitch shifted. |
 | PITCH_LOW | 95 | Low pitch. Can be used for deep voices. |
 | PITCH_HIGH | 120 | High pitch. Can be used for high voices (helium, children, etc). |
@@ -75,7 +75,7 @@ Values are possible in the range [0, 255], where 255 is very high.
 #### [](#other)Other
 
 | Constant | Description |
-| --- | --- | --- |
+| --- | --- |
 | const float VOL_NORM | Normal volume level. |
 
 ### [](#methods)Methods
@@ -91,7 +91,7 @@ This method allows you to precache a sound for use. Sounds must be precached in 
 The file path starts in sound/.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szFilename | Name of the file to precache. |
 
 #### [](#findsoundreplacementsample)FindSoundReplacementSample
@@ -105,7 +105,7 @@ Finds the sound replacement sample for the given entity and sample. If the sampl
 Both the entity's sound replacement file as well as the global file will be checked.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity whose sound replacement file will be checked. Must be valid. |
 | szSample | Sample to look up. |
 
@@ -118,7 +118,7 @@ void PlaySound(edict_t@ entity, SOUND_CHANNEL channel, const string& in sample, 
 Plays a sound. The sound is not considered for sound replacement.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity that the sound will be attached to. Sounds are played at the entity's origin. |
 | channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](SoundSystem#SOUND_CHANNEL). |
 | sample | Name of the sound to play. |
@@ -139,7 +139,7 @@ void StopSound(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSample
 Stops a sound that is playing on the given entity's channel.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity whose sound will be stopped. |
 | channel | Sound channel to stop. |
 | sample | Name of the sound to stop. |
@@ -154,7 +154,7 @@ void EmitSoundDyn(edict_t@ entity, SOUND_CHANNEL channel, const string& in szSam
 Plays a sound on the given entity's channel. The sound may be sound replaced if there is a replacement sample provided by a replacement file.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity that the sound will be attached to. Sounds are played at the entity's origin. |
 | channel | Sound channel to use. An entity can have a sound playing on every channel it has at the same time. See [SOUND_CHANNEL](SoundSystem#SOUND_CHANNEL). |
 | szSample | Name of the sound to play. |
@@ -181,7 +181,7 @@ void EmitSoundSuit(edict_t@ entity, const string& in szSample)
 Play a specific sentence over the HEV suit speaker - just pass player entity, and !sentencename. Pitch is randomly calculated to fall around PITCH_NORM, volume is determined by the suitvolume cvar. Attenuation is ATTN_NORM.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the suit sound will be played. Can be any entity, not just a player. |
 | szSample | Sentence to play. |
 
@@ -194,7 +194,7 @@ void EmitGroupIdSuit(edict_t@ entity, int isentencereg)
 Play a sentence, randomly selected from the passed in group id, over the HEV suit speaker.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the suit sound will be played. Can be any entity, not just a player. |
 | isentencereg | Sentence group to play. Must be a sentence group id retrieved using the sound system's sentence methods. |
 
@@ -207,7 +207,7 @@ void EmitGroupNameSuit(edict_t@ entity, const string& in szSample)
 Play a sentence, randomly selected from the passed in groupname.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the suit sound will be played. Can be any entity, not just a player. |
 | szSample | Sentence group to select a sentence from. |
 
@@ -220,7 +220,7 @@ int LookupSentenceIndex(const string& in sentenceName)
 Looks up the sentence index of the given sentence.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | sentenceName | Name of the sentence to find. |
 
 Return value:
@@ -236,7 +236,7 @@ int LookupSentenceGroupIndex(const string& in szGroup)
 Looks up the sentence group index of the given sentence.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | szGroup | Name of the sentence group to find. |
 
 Return value:
@@ -252,7 +252,7 @@ int PlaySentenceGroup(edict_t@ entity, const string& in szGroupName, float volum
 Plays a sentence from a sentence group. The sentence is randomly selected.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the sentence will be played. |
 | szGroupName | Group to select a sentence from. |
 | volume | Volume. |
@@ -271,7 +271,7 @@ int PlaySentenceGroup(edict_t@ entity, int iGroupIndex, float volume, float atte
 Plays a sentence from a sentence group. The sentence is randomly selected.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the sentence will be played. |
 | iGroupIndex | Group index to select a sentence from. |
 | volume | Volume. |
@@ -292,7 +292,7 @@ int PlaySentenceGroupSequential(edict_t@ entity, const string& in szGroupName, f
 Plays a sentence group sequentially.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | entity | Entity where the sentence will be played. |
 | szGroupName | Name of the group to get the next sentence from. |
 | volume | Volume. |
@@ -315,7 +315,7 @@ void EmitAmbientSound(edict_t@ entity, const Vector& in vecOrigin, const string&
 Plays an ambient sound. Ambient sounds use CHAN_STATIC.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity that the sound will be attached to. Sounds are played at the entity's origin. |
 | vecOrigin | Origin to play the sound at. |
 | szSample | Name of the sound to play. |
@@ -333,7 +333,7 @@ float PlayHitSound(TraceResult& in tr, const Vector& in vecSrc, const Vector& in
 Plays a hit sound based on the trace result's hit target. Returns the volume at which the hit is being played.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | tr | Traceline to use. |
 | vecSrc | Starting point for texture trace. Typically the location where a bullet is being fired from, or where a melee weapon starts its trace from. |
 | vecEnd | End point for texture trace. Typically the location that defines the end position that a bullet traceline goes to, or where a melee weapon ends its trace at. |

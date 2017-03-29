@@ -3,7 +3,7 @@ This enumeration is used for [`CGame::AlertMessage`](CGame#alertmessage) to cont
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/ALERT_TYPE.htm).
 
 | Constant | Description |
-| --- | --- | --- |
+| --- | --- |
 | at_notice | Prints 'NOTICE: '. |
 | at_console | Outputs text to the console only if developer is larger than 0. |
 | at_aiconsole | Only shown if developer is 2 or larger. |

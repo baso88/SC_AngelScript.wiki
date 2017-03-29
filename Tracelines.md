@@ -7,7 +7,7 @@ The TraceResult class stores trace results. Not all trace operations require the
 ### [](#properties)Properties
 
 | Variable | Description |
-| --- | --- | --- |
+| --- | --- |
 | int fAllSolid | Flag telling whether the trace started and ended in a solid area. If true, the plane is not valid. |
 | int fStartSolid | Flag telling whether the trace started in a solid area. |
 | int fInOpen | Flag telling whether the trace ended in empty space. |
@@ -36,7 +36,7 @@ There are a number of traces that can be performed:
 ### [](#ignore_monsters-enum)IGNORE_MONSTERS enum
 
 | Constant | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | dont_ignore_monsters | Don't ignore monsters. |
 | ignore_monsters | Ignore monsters. |
 | missile | The traceline bounds are set to mins -15, -15, -15 and maxs 15, 15, 15\. Otherwise, the bounds are specified by the traceline operation. |
@@ -44,7 +44,7 @@ There are a number of traces that can be performed:
 ### [](#ignore_glass-enum)IGNORE_GLASS enum
 
 | Constant | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | dont_ignore_glass | Don't ignore glass. |
 | ignore_glass | Ignore glass. |
 

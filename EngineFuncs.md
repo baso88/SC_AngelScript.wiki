@@ -63,7 +63,7 @@ void MoveToOrigin(edict_t@ pEntity, const Vector& in vecGoal, float flDist, int 
 Moves an entity that can fly (`pev.flags & FL_FLY`), swim (`pev.flags & FL_SWIM`), or is on ground (`pev.flags & FL_ONGROUND`) to a location in the world.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity to move. |
 | vecGoal | Destination origin. |
 | flDist | Number of units to move. |
@@ -168,7 +168,7 @@ Make entity walk.
 The entity must be capable of flying (`FL_FLY`) or swimming (`FL_SWIM`), or be on the ground (`FL_ONGROUND`).
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity to move. |
 | flYaw | Yaw distance. This is the entity's current movement direction in the XY plane. |
 | flDist | Distance to move, in units. |
@@ -187,7 +187,7 @@ Get the aim vector for the given entity. Assumes [`MakeVectors`](#makevectors) w
 The aim vector is the autoaim vector used when `sv_aim` is enabled. It will snap to entities that are close to the entity's forward vector axis.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEntity | Entity to retrieve the aim vector for. |
 | flSpeed | Unused. |
 | vecReturn | Aim vector. |
@@ -221,7 +221,7 @@ void ParticleEffect(const Vector& in vecOrigin, const Vector& in vecDir, float f
 Emit a particle effect.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world to emit the effect at. |
 | vecDir | Direction that the effect will move in. |
 | flColor | Color of the effect. |
@@ -236,7 +236,7 @@ void LightStyle(int iStyle, const string& in szVal)
 Set a light style.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | iStyle | Light style index. Normally, values below 32 are used for built-in styles, so avoid using them. Half-Life supports up to 64 styles (determined by reverse engineering). |
 | szVal | Light pattern. See light entity documentation for custom appearance. |
 
@@ -341,7 +341,7 @@ void GetBonePosition(const edict_t@ pEdict, int iBone, Vector& out vecOrigin, Ve
 Get the bone position of the given entity's model.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEdict | Entity whose bone position should be retrieved. |
 | iBone | Bone index. |
 | vecOrigin | Bone position. |
@@ -398,7 +398,7 @@ void GetAttachment(const edict_t@ pEdict, int iAttachment, Vector& out vecOrigin
 Get attachment position and angles. The position is an absolute world position, the angles are absolute angles in the world.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEdict | Entity whose model will be queried for the attachment position. |
 | iAttachment | Attachment index. |
 | vecOrigin | Attachment origin. |
@@ -453,7 +453,7 @@ void RunPlayerMove(edict_t@ pEdict, const Vector& in vecViewAngles, float flForw
 Run player move. Used to move bots.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEdict | client to move. Must be a fake client. |
 | vecViewAngles | Client view angles. |
 | flForwardMove | Velocity X value. |
@@ -512,7 +512,7 @@ void StaticDecal(const Vector& in vecOrigin, int iDecalIndex, int iEntityIndex, 
 Project a static decal. Only allowed while the map is loading. Only works on brush models.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | vecOrigin | Origin in the world to project the decal at. |
 | iDecalIndex | Index of the decal. Must be retrieved using DecalIndex. |
 | iEntityIndex | Index of the entity to project the decal onto. |
@@ -553,7 +553,7 @@ void GetPlayerStats(const edict_t@ pEdict, int& out iPing, int& out iPacketLoss)
 Get player stats.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | pEdict | Client to get stats from. |
 | iPing | Current ping. |
 | iPacketLoss | Current packet loss, measured in percentage. |
@@ -567,7 +567,7 @@ void Voice_GetClientListening(int iReceiver, int iSender)
 Returns whether the given client receives voice data sent by the given sender (voice muting).
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | iReceiver | Entity index of the receiving client. |
 | iSender | Entity index of the sending client. |
 
@@ -584,7 +584,7 @@ Sets whether the given client receives voice data sent by the given sender (voic
 **Note:** The game will override these settings.
 
 | Argument | Purpose |
-| --- | --- | --- |
+| --- | --- |
 | iReceiver | Entity index of the receiving client. |
 | iSender | Entity index of the sending client. |
 | fListen | Whether or not the receiver should be able to hear the sender. |

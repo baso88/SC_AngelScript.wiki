@@ -21,7 +21,7 @@ This allows you to execute a script function by triggering this entity.
 In think mode, triggering the entity can change its state. This entity responds to USE_TYPE inputs as follows:
 
 | Use Type | Behavior |
-| --- | --- | --- |
+| --- | --- |
 | USE_OFF | Disables think mode |
 | USE_ON | Enables think mode |
 | USE_TOGGLE | Toggles think mode |

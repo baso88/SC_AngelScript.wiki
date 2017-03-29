@@ -7,13 +7,13 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 ### [](#methods)Methods
 
 | Method | Description |
-| --- | --- | --- |
+| --- | --- |
 | string GetName() | Gets the name of the cvar. |
 | string GetString() | Gets the value of the cvar as a string. |
 
 ### [](#properties)Properties
 
 | Property | Description |
-| --- | --- | --- |
+| --- | --- |
 | const int flags | The flags of this cvar. |
 | const float value | The value of this cvar as a float. |

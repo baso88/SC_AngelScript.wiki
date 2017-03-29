@@ -5,13 +5,13 @@ Type: Reference type.
 ## [](#properties)Properties
 
 | Variable | Description |
-| --- | --- | --- |
+| --- | --- |
 | bool ShouldHide | Controls whether this text will be hidden or not. This is implemented as a [property accessor and mutator](http://www.angelcode.com/angelscript/sdk/docs/manual/doc_script_class_prop.html). Default false. |
 
 ## [](#member-functions)Member Functions
 
 | Function | Description |
-| --- | --- | --- |
+| --- | --- |
 | CBasePlayer@ GetPlayer() const | Gets the player that is saying something. |
 | ClientSayType GetSayType() const | Gets the say type of this text. |
 | const string& GetCommand() const | Gets the entire command string. |

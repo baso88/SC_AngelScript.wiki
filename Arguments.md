@@ -7,7 +7,7 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 ### [](#constructors)Constructors
 
 | Constructor | Description |
-| --- | --- | --- |
+| --- | --- |
 | Arguments() | Default constructor |
 | Arguments(const Arguments& in other) | Copy constructor |
 | Arguments(...) | Constructs a Arguments instance with the given arguments. Supports a [variable number of arguments](Varargs). |
@@ -15,7 +15,7 @@ The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScrip
 ### [](#methods)Methods
 
 | Method | Description |
-| --- | --- | --- |
+| --- | --- |
 | Arguments& opAssign(const Arguments& in other) | Assignment operator |
 | size_t GetCount() const | Get number of arguments |
 | bool HasArguments() const | Returns whether this instance holds any arguments. |

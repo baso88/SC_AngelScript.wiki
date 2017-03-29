@@ -9,5 +9,5 @@ CConCommandSystem g_ConCommandSystem;
 ## [](#member-functions)Member functions
 
 | Function | Description |
-| --- | --- | --- |
+| --- | --- |
 | CBasePlayer@ GetCurrentPlayer() const | If the current command was executed by a player, this returns that player. |

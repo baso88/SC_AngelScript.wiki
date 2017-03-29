@@ -65,7 +65,7 @@ Precaches a monster entity.
 This effectively instances a monster entity with the given class name, calls precache on it, and removes the entity.
 
 | Argument | Description |
-| --- | --- | --- |
+| --- | --- |
 | szClassName | Entity class name. |
 | fAlly | Whether this is an ally or enemy monster. |
 

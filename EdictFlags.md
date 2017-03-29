@@ -3,7 +3,7 @@ This enumeration contains flags that can be set on `entvars_t::flags`.
 The HTML documentation can be found [here](http://baso88.github.io/SC_AngelScript/docs/EdictFlags.htm).
 
 | Constant | Description |
-| --- | --- | --- |
+| --- | --- |
 | FL_FLY | Changes the SV_Movestep() behavior to not need to be on ground. |
 | FL_SWIM | Changes the SV_Movestep() behavior to not need to be on ground (but stay in water). |
 | FL_CONVEYOR | If set, entities standing on this entity are moved as if this were a conveyor. |

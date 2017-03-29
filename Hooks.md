@@ -54,7 +54,7 @@ g_Hooks.RemoveHook( Hooks::Game::MapChange );
 Hooks can have one of a few stop modes. This mode defines when hook execution should stop.
 
 | Name | Action |
-| --- | --- | --- |
+| --- | --- |
 | ON_HANDLED | As soon as a hook has returned HOOK_HANDLED, stop execution. |
 | MODULE_HANDLED | As soon as a single script has return HOOK_HANDLED from any of its hooks, stop execution. |
 | CALL_ALL | Regardless of the return code, execute all hooks. |

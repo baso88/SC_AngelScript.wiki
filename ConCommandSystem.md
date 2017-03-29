@@ -15,7 +15,7 @@ Server commands can only be used by the host and/or through [rcon](https://devel
 Commands can have a number of flags set on them:
 
 | Flag | Description |
-| --- | --- | --- |
+| --- | --- |
 | ConCommandFlag::None | Constant used to indicate the absence of flags. |
 | ConCommandFlag::AdminOnly | If set, the invoking player (if any) must have admin access. |
 | ConCommandFlag::Cheat | If set, the invoking player (if any) must have cheat access. |
@@ -25,7 +25,7 @@ Commands can have a number of flags set on them:
 The following classes are part of the command system API:
 
 | Class | Description |
-| --- | --- | --- |
+| --- | --- |
 | [CCommand](CCommand) | Contains the arguments that were given for this command, including the command name itself. |
 | [CConCommand](CConCommand) | Represents a server command. |
 | [CCVar](CCVar) | Represents a server variable. |

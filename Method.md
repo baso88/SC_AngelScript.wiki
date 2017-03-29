@@ -9,7 +9,7 @@ Inherits from [Callable](Callable).
 ### [](#methods)Methods
 
 | Method | Description |
-| --- | --- | --- |
+| --- | --- |
 | Callable@ opImplCast() | Implicitly casts to base type. |
 | ReturnValue@ Call(?& in thisObject, Arguments@ pArguments) | Calls this method. pArguments must be valid. |
 | ReturnValue@ Call(?& in thisObject, ...) | Calls this method. Supports a [variable number of arguments](Varargs). |

@@ -3,14 +3,14 @@ The `CCVar` class represents a custom server console variable.
 ## [](#constructors)Constructors
 
 | Constructor | Description |
-| --- | --- | --- |
+| --- | --- |
 | CCVar(const string& in szName, float flValue = 0, const string& in szHelpInfo = "", const ConCommandFlags_t flags = ConCommandFlag::None, CVarCallback@ pCallback = null) | Creates a cvar with the given name, float value, help info, flags and callback. |
 | CCVar(const string& in szName, const string& in szValue, const string& in szHelpInfo = "", const ConCommandFlags_t flags = ConCommandFlag::None, CVarCallback@ pCallback = null) | Creates a cvar with the given name, string value, help info, flags and callback. |
 
 ## [](#member-functions)Member functions
 
 | Function | Description |
-| --- | --- | --- |
+| --- | --- |
 | const string& GetName() const | Gets the name of this command. |
 | const string& GetFullyQualifiedName() const | Gets the fully qualified name of this command. This is the name that the command is referred to when called. |
 | const string& GetHelpInfo() const | Gets the help info describing this command. |
@@ -30,5 +30,5 @@ The `CCVar` class represents a custom server console variable.
 ## [](#funcdefs)Funcdefs
 
 | Funcdef | Description |
-| --- | --- | --- |
+| --- | --- |
 | void CVarCallback(CCVar@ cvar, const string& in szOldValue, float flOldValue) | Called when the command is executed. |
