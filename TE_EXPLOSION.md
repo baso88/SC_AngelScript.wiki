@@ -10,11 +10,7 @@ The standard Half-Life explosion. The sprite moves upward at 8 units per second.
 | string | sprite | Animated explosion sprite (additive or alpha transparency) |
 | uint8 | scale | Sprite scale * 0.1 |
 | uint8 | frameRate | Frame rate of the sprite (FPS * 0.1) |
-| uint8 | flags | Combinable options:  
-1 : Sprite will be drawn opaque  
-2 : Do not render the dynamic lights  
-4 : Do not play the explosion sound  
-8 : Do not draw the particles |
+| uint8 | flags | Combinable options:<br />1 : Sprite will be drawn opaque<br />2 : Do not render the dynamic lights<br />4 : Do not play the explosion sound<br />8 : Do not draw the particles |
 
 ### [](#api-function)API Function
 

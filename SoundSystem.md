@@ -67,7 +67,7 @@ Pitch affects playback speed and can be used to simulate different voice depths.
 Values are possible in the range [0, 255], where 255 is very high.
 
 | Constant | Value | Description |
-| --- | --- |
+| --- | --- | --- |
 | PITCH_NORM | 100 | Non-pitch shifted. |
 | PITCH_LOW | 95 | Low pitch. Can be used for deep voices. |
 | PITCH_HIGH | 120 | High pitch. Can be used for high voices (helium, children, etc). |
