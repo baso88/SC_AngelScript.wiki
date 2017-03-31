@@ -1,4 +1,4 @@
-![](images/sc_as_logo.png)
+![](https://github.com/baso88/SC_AngelScript/wiki/images/sc_as_logo.png)
 
 * [Home](Home)
 * [API Documentation](API-Documentation)
