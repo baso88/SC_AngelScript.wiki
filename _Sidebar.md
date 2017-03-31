@@ -1,3 +1,5 @@
+![](images/sc_as_logo.png)
+
 * [Home](Home)
 * [API Documentation](API-Documentation)
 * [API Changes](API-Changes)
