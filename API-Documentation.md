@@ -38,8 +38,7 @@ API documentation is available here.
 | --- | --- |
 | [Map Scripts](Map-Scripts) | Covers the essentials for map script creation and usage. |
 | [trigger_script](trigger_script) | Describes the usage for trigger_script. |
-| [Custom Entities](Custom-Entities) | How to create custom entities. |
-| [Custom Weapons](Custom-Weapons) | How to create custom weapons. Builds on concepts introduced in the Custom Entities tutorial. |
+
 
 ## [](#miscellaneous)Miscellaneous
 
