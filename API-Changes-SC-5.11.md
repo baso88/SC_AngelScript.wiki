@@ -21,7 +21,8 @@ Type and/or name of the following class members was changed:
 | `CPathTrack CPathTrack.m_pprevious` | `EHandle CPathTrack.m_hPrevious` |
 | `CPathTrack CPathTrack.m_paltpath` | `EHandle CPathTrack.m_hAltpath` |
 | `EHandle CBasePlayer.m_pTank` | `EHandle CBasePlayer.m_hTank` |
-| `CBasePlayer CBasePlayerItem.m_pPlayer` | `EHandle CBasePlayerItem.m_hPlayer` |
+| `CBasePlayer@ CBasePlayerItem.m_pPlayer` | `EHandle CBasePlayerItem.m_hPlayer` |
+| `CBasePlayerItem@ CBasePlayerItem.m_pNext` | `EHandle CBasePlayerItem.m_hNextItem` |
 | `edict_t@ CSound.pOwner` | `EHandle CSound.hOwner` |
 | `CItemInventory@ inventory_t.pItem` | `EHandle inventory_t.hItem` |  
 
