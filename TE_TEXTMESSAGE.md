@@ -6,15 +6,15 @@ Basically just a game_text. Don't bother using the NetworkMessage version as the
 | --- | --- | --- |
 | string | test | Text to display (max 512 characters) |
 | uint8 | channel | Text Channel (only 0-3 are valid?) |
-| int16 | x | X position on screen. Expects signed 16-bit fixed-point number with scale 1<<13. <br />Range: 0.0 ... 1.0; -1: center |
-| int16 | y | Y position on screen. Expects signed 16-bit fixed-point number with scale 1<<13. <br />Range: 0.0 ... 1.0; -1: center |
+| int16 | x | X position on screen. <br />Expects signed 16-bit fixed-point number with scale 1<<13. <br />Range: 0.0 ... 1.0; -1: center |
+| int16 | y | Y position on screen. <br />Expects signed 16-bit fixed-point number with scale 1<<13. <br />Range: 0.0 ... 1.0; -1: center |
 | uint8 | effect | Possible effects:  <br />0 : fade in/out  <br />1 : flickery credits  <br />2 : Scan in (write char by char) |
 | Color | textColor | Color of the text |
 | Color | effectColor | Text color during effect animation |
-| uint16 | fadeInTime | Time to fade in. Expects unsigned 16-bit fixed-point number with scale 1<<8. |
-| uint16 | fadeOutTime | Time to fade out. Expects unsigned 16-bit fixed-point number with scale 1<<8. |
-| uint16 | holdTime | Time to display text after the initial animation/fade in. Expects unsigned 16-bit fixed-point number with scale 1<<8. |
-| uint16 | scanTime | Time between character prints when effect is set to "2". Expects unsigned 16-bit fixed-point number with scale 1<<8. |
+| uint16 | fadeInTime | Time to fade in. <br />Expects unsigned 16-bit fixed-point number with scale 1<<8. |
+| uint16 | fadeOutTime | Time to fade out. <br />Expects unsigned 16-bit fixed-point number with scale 1<<8. |
+| uint16 | holdTime | Time to display text after the initial animation/fade in. <br />Expects unsigned 16-bit fixed-point number with scale 1<<8. |
+| uint16 | scanTime | Time between character prints when effect is set to "2". <br />Expects unsigned 16-bit fixed-point number with scale 1<<8. |
 
 See the [sample script](https://github.com/baso88/SC_AngelScript/tree/SC_AngelScript/samples/scripts/plugins/Effects.as) for floating-point to fixed-point conversion functions.
 
