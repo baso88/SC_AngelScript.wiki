@@ -10,17 +10,13 @@ The global trace variables can be retrieved as a [`TraceResult`](Tracelines#trac
 
 **Note**: you cannot modify the engine's instance of this data. All of the `CEngine` variables are copies of the actual data.
 
-**Note**: the global instance for this class is currently marked const, but has configuration variables in it. Until this is fixed, you cannot use them. [Bug report](https://github.com/baso88/SC_AngelScript/issues/20)
-
-**Note**: the `force_retouch` variable is currently missing from the API. [Bug report](https://github.com/baso88/SC_AngelScript/issues/19)
-
 ## [](#variables)Variables
 
 | Variable | Description |
 | --- | --- |
 | time | The current map time. Starts at `1.0f` on map spawn, increases in real time. If the game is paused, this is also paused. |
 | frametime | Time between 2 frames. This can be used to increase variables at a rate equal to the passage of time, e.g. `flTimeSpent += g_Engine.frametime.` |
-| force_retouch | If set to a `value > 0`, forces all non-moving entities to touch entities they are currently touching, resulting in [Touch being called](Entity-Intermediate#touch-functions) for all involved entities. This value is equal to the number of frames to perform forced retouching. It is decremented each frame by the engine until is becomes 0\. Avoid incrementing it with arbitrary values. Do not set this to a value smaller than 0\. Currently missing from the API. |
+| force_retouch | If set to a `value > 0`, forces all non-moving entities to touch entities they are currently touching, resulting in [Touch being called](Entity-Intermediate#touch-functions) for all involved entities. This value is equal to the number of frames to perform forced retouching. It is decremented each frame by the engine until is becomes 0\. Avoid incrementing it with arbitrary values. Do not set this to a value smaller than 0\. |
 | mapname | Name of the current map. This is the name of the file, without the path or extension. This may not match the case of the actual filename if the command used to change to this map had a different case in the name. |
 | startspot | Start location in the map. Used as a landmark when loading a saved game. |
 | deathmatch | Acts as a boolean value indicating whether the deathmatch cvar is non-zero or not. |
