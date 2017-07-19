@@ -1,6 +1,6 @@
 ### [](#api-changes)API Changes:
 
-* Survival Mode API is now available to server plugins.
+* Survival Mode interface is now available to server plugins.
 * CPlayerFuncs::FindPlayerByIndex() function now returns valid pointer only if the given player is actually connected to the server.
 * Added CASSoundEngine::FindMaterialType() function that returns material type for given texture. ([issue #24](https://github.com/baso88/SC_AngelScript/issues/24))
 * Added CASConCommandSystem::ServerCommand() - more convenient way of executing custom AS commands from scripts. ([issue #21](https://github.com/baso88/SC_AngelScript/issues/21))
@@ -24,7 +24,7 @@
 * CEntityFuncs methods will now release array references correctly if the array type is invalid. ([issue #34](https://github.com/baso88/SC_AngelScript/issues/34))
 * Added missing ItemInfo opAssign method. ([issue #37](https://github.com/baso88/SC_AngelScript/issues/37))
 
-### [](#api-changes)Hooks:
+#### [](#hooks)Hooks:
 
 * PlayerUse, PlayerPreThink, PlayerPostThink, GetPlayerSpawnSpot hooks are now available to server plugins.
 * Added PlayerEnteredObserver and PlayerLeftObserver hooks. Available to both - map scripts and server plugins.
@@ -34,8 +34,8 @@
 ### [](#doc-changes)API Documentation Changes:
 
 * Doc. generator now stores values for enum items.
-* Doc. generator now stores document version and game version (for use with new version of ASDocGenerator).
+* Doc. generator now stores document version and game version.
 * Tweaked few documentation strings. (including [issue #25](https://github.com/baso88/SC_AngelScript/issues/25))
-* Changed problematic <br/> and </br> tags in the documentation strings to "\n".
+* Changed all the problematic <br/> and </br> tags in the documentation strings to "\n".
 
 Format of the generated documentation was changed in SC 5.13. If you want to generate your own AS API documentation in HTML format, please use the updated ASDocGenerator utility (sources available [here](https://github.com/baso88/SC_AngelScript/tree/SC_AngelScript/tools/ASDocGenerator/current)).
