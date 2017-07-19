@@ -181,7 +181,7 @@ Called when a player is killed. pAttacker is the entity responsible for killing 
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, uint& out uiFlags )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `ON_HANDLED`
 
@@ -193,7 +193,7 @@ Called when the game is processing player use input. Note that this occurs even 
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, uint& out uiFlags )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `ON_HANDLED`
 
@@ -205,7 +205,7 @@ Called when the player is processing pre think events. uiFlags is used to skip p
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `CALL_ALL`
 
@@ -217,7 +217,7 @@ Called when the player is processing post think events.
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBaseEntity@& out ppEntSpawnSpot )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `MODULE_HANDLED`
 
@@ -235,13 +235,37 @@ Called when the game is trying to find a spawn spot for a player. To specify a s
 
 Called when a player is spraypainting a decal onto a surface. The given trace result contains the surface information.
 
+### [](#playerenteredobserver)PlayerEnteredObserver
+
+**Constant:** `Player::PlayerEnteredObserver`
+
+**Signature:** `HookReturnCode PlayerEnteredObserverHook(CBasePlayer@ pPlayer)`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a player enters observer mode.
+
+### [](#playerleftobserver)PlayerLeftObserver
+
+**Constant:** `Player::PlayerLeftObserver`
+
+**Signature:** `HookReturnCode PlayerLeftObserverHook(CBasePlayer@ pPlayer)`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a player leaves observer mode.
+
 ### [](#weaponprimaryattack)WeaponPrimaryAttack
 
 **Constant:** `Player::WeaponPrimaryAttack`
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `ON_HANDLED`
 
@@ -253,7 +277,7 @@ Called when a player fires a weapon's primary attack.
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `ON_HANDLED`
 
@@ -265,7 +289,7 @@ Called when a player fires a weapon's secondary attack.
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
-**Availability:** Map scripts only
+**Availability:** All
 
 **Stop Mode:** `ON_HANDLED`
 
