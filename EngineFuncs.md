@@ -67,7 +67,7 @@ Moves an entity that can fly (`pev.flags & FL_FLY`), swim (`pev.flags & FL_SWIM`
 | pEntity | Entity to move. |
 | vecGoal | Destination origin. |
 | flDist | Number of units to move. |
-| iMoveType | Indicates how the entity should move. (Note: constants are missing: [https://github.com/baso88/SC_AngelScript/issues/30](https://github.com/baso88/SC_AngelScript/issues/30)) |
+| iMoveType | Indicates how the entity should move. |
 
 #### [](#changeyaw)`ChangeYaw`
 
