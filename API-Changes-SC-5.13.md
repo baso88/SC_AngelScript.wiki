@@ -1,5 +1,9 @@
 ### [](#api-changes)API Changes:
 
+* Survival Mode API is now available to server plugins.
+* CPlayerFuncs::FindPlayerByIndex() function now returns valid pointer only if the given player is actually connected to the server.
+* Added CASSoundEngine::FindMaterialType() function that returns material type for given texture. ([issue #24](https://github.com/baso88/SC_AngelScript/issues/24))
+* Added CASConCommandSystem::ServerCommand() - more convenient way of executing custom AS commands from scripts. ([issue #21](https://github.com/baso88/SC_AngelScript/issues/21))
 * Added CHAN_MUSIC value to the SOUND_CHANNEL enum.
 * Removed CHAN_NETWORKVOICE_BASE and CHAN_NETWORKVOICE_END from the SOUND_CHANNEL enum.
 * Added overloaded CSoundEngine::PrecacheSound() method that supports sound replacement for entities ([issue #28](https://github.com/baso88/SC_AngelScript/issues/28))
@@ -16,17 +20,16 @@
 * Added MOVE_TYPE enum for MoveToOrigin() movement types. ([issue #30](https://github.com/baso88/SC_AngelScript/issues/30))
 * Removed CEngineFuncs::AnimationAutomove(). Corresponding function in the engine is empty. ([issue #32](https://github.com/baso88/SC_AngelScript/issues/32))
 * Fixed return type of CEngineFuncs::Voice_GetClientListening and Voice_SetClientListening(). ([issue #33](https://github.com/baso88/SC_AngelScript/issues/33))
-* Added CASSoundEngine::FindMaterialType() function that returns material type for given texture. ([issue #24](https://github.com/baso88/SC_AngelScript/issues/24))
-* Added CASConCommandSystem::ServerCommand() - more convenient way of executing custom AS commands from scripts. ([issue #21](https://github.com/baso88/SC_AngelScript/issues/21))
 * CCVar constructors now have proper default value for string arguments. ([issue #22](https://github.com/baso88/SC_AngelScript/issues/22))
 * CEntityFuncs methods will now release array references correctly if the array type is invalid. ([issue #34](https://github.com/baso88/SC_AngelScript/issues/34))
 * Added missing ItemInfo opAssign method. ([issue #37](https://github.com/baso88/SC_AngelScript/issues/37))
-* Survival Mode AS API is now available to server plugins.
-* PlayerUse, PlayerPreThink, PlayerPostThink, GetPlayerSpawnSpot AS hooks are now available to server plugins.
-* Added PlayerEnteredObserver and PlayerLeftObserver AS hooks. Available to both - map scripts and server plugins.
+
+### [](#api-changes)Hooks:
+
+* PlayerUse, PlayerPreThink, PlayerPostThink, GetPlayerSpawnSpot hooks are now available to server plugins.
+* Added PlayerEnteredObserver and PlayerLeftObserver hooks. Available to both - map scripts and server plugins.
 * WeaponPrimaryAttack, WeaponSecondaryAttack and WeaponTertiaryAttack hooks are now available to server plugins.
-* WeaponPrimaryAttack, WeaponSecondaryAttack and WeaponTertiaryAttack - fixed invalid data type being used for the first function argument (caused run-time AS errors when hook arguments were accessed).
-* CPlayerFuncs::FindPlayerByIndex() function now returns valid pointer only if the given player is actually connected to the server.
+* WeaponPrimaryAttack, WeaponSecondaryAttack and WeaponTertiaryAttack hooks - fixed invalid data type being used for the first function argument (caused run-time AS errors when hook arguments were accessed).
 
 ### [](#doc-changes)API Documentation Changes:
 
