@@ -33,8 +33,8 @@
 
 ### [](#doc-changes)API Documentation Changes:
 
-* Doc. generator now stores values for enum items.
-* Doc. generator now stores document version and game version.
+* Built-in doc. generator now stores values for enum items.
+* Built-in doc. generator now stores document version and game version.
 * Tweaked few documentation strings. (including [issue #25](https://github.com/baso88/SC_AngelScript/issues/25))
 * Changed all the problematic <br/> and </br> tags in the documentation strings to "\n".
 
