@@ -261,7 +261,7 @@ Called when a player leaves observer mode.
 
 ### [](#weaponprimaryattack)WeaponPrimaryAttack
 
-**Constant:** `Player::WeaponPrimaryAttack`
+**Constant:** `Weapon::WeaponPrimaryAttack`
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
@@ -273,7 +273,7 @@ Called when a player fires a weapon's primary attack.
 
 ### [](#weaponsecondaryattack)WeaponSecondaryAttack
 
-**Constant:** `Player::WeaponSecondaryAttack`
+**Constant:** `Weapon::WeaponSecondaryAttack`
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
@@ -285,7 +285,7 @@ Called when a player fires a weapon's secondary attack.
 
 ### [](#weapontertiaryattack)WeaponTertiaryAttack
 
-**Constant:** `Player::WeaponTertiaryAttack`
+**Constant:** `Weapon::WeaponTertiaryAttack`
 
 **Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
 
