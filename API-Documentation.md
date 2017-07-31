@@ -38,7 +38,7 @@ API documentation is available here.
 | --- | --- |
 | [Map Scripts](Map-Scripts) | Covers the essentials for map script creation and usage. |
 | [trigger_script](trigger_script) | Describes the usage for trigger_script. |
-
+| [squadmaker](squadmaker) | Describes the usage of the squadmaker entity to call script functions. |
 
 ## [](#miscellaneous)Miscellaneous
 
