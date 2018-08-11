@@ -1,7 +1,7 @@
 ### [](#changelog)Changelog
 
 * Exposed the new custom HUD functionality.
-* Exposed the new 'concussion' effect.
+* Exposed the new concussion effect.
 * RegisterWeapon() can be used to specify classname of the dropped ammo and ItemInfo to specify the amount.
 * Any weapon can now use the iClip2 ammo display (enabled by setting iClip2 >= 0).
 * Any weapon can now use the uzi-styled iClip2 ammo display (enabled by specifying ITEM_FLAG_DUALWIELD weapon flags, activated/deactivated on the fly by toggling m_fIsAkimbo).
