@@ -312,7 +312,7 @@ Set bResult to false if the player shouldn't be able to pick up the object.
 
 **Constant:** `PickupObject::Collected`
 
-**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther)
+**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther)`
 
 **Availability:** All
 
