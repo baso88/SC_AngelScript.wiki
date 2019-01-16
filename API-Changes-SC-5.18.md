@@ -9,9 +9,9 @@
 
 ### [](#compatibility)Potential compatibility issues
 
-The compiler in AngelScript 2.33.0 now detects name conflicts between properties and functions. As a result of this change the built-in array data type had to be modified as well. The length property accessors are no longer available to avoid conflict with the length() method. This may trigger compilation errors in existing scripts.
+The compiler in AngelScript 2.33.0 detects name conflicts between properties and functions. As a result of this change the built-in array data type had to be modified as well. The length property accessors are no longer available to avoid conflict with the length() method. This may trigger compilation errors in existing scripts.
 
-If your script uses the array's length property you will have to change it so it uses the length() method instead.
+If your script uses the array's length property, you need to change it to the length() method instead.
 
 For example, the following code
 
@@ -27,4 +27,4 @@ array<int> intArray;
 uint len = intArray.length();
 ```
 
-Additionally if your script uses the same name for a property and a function you will have to rename one or the other.
+Additionally if your script uses the same name for a property and a function, you need to rename one or the other.
