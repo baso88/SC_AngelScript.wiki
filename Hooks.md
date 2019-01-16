@@ -294,3 +294,40 @@ Called when a player fires a weapon's secondary attack.
 **Stop Mode:** `ON_HANDLED`
 
 Called when a player fires a weapon's tertiary attack.
+
+### [](#cancollecthook)CanCollectHook
+
+**Constant:** `PickupObject::CanCollect`
+
+**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther, bool& out bResult)`
+
+**Availability:** All
+
+**Stop Mode:** `ON_HANDLED`
+
+Called when a pickup object is about to be collected by a player. Note that basic checks are done before this hook is called.
+Set bResult to false if the player shouldn't be able to pick up the object.
+
+### [](#collectedhook)CollectedHook
+
+**Constant:** `PickupObject::Collected`
+
+**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther)
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a pickup object is collected by a player.
+
+### [](#materializehook)MaterializeHook
+
+**Constant:** `PickupObject::Materialize`
+
+**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup)`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a pickup object materializes.
