@@ -99,7 +99,7 @@ Note: At this point in time the player's CBasePlayer instance does not yet exist
 
 **Stop Mode:** `CALL_ALL`
 
-Called when a player has finished connecting and is put into the world. It is safe to send network messages to the player at this point. (Note: only in 5.0.4 and newer).
+Called when a player has finished connecting and is put into the world. It is safe to send network messages to the player at this point.
 
 The player's CBasePlayer instance is created right before this hook is executed.
 
@@ -138,6 +138,18 @@ Called when a player says something in game chat. The SayParameters class can be
 **Stop Mode:** `CALL_ALL`
 
 When the map changes, this hook is called. Note that this happens when the world is destroyed. There may still be entities that exist at this point. This is caused by engine limitations.
+
+### [](#entitycreated)EntityCreated
+
+**Constant:** `Game::EntityCreated`
+
+**Signature:** `HookReturnCode EntityCreatedHook( CBaseEntity@ pEntity )`
+
+**Availability:** All
+
+**Stop Mode:** `ON_HANDLED`
+
+Called when a new entity is created. At this point the entity is not spawned yet and may not be fully initialized.
 
 ### [](#playerspawn)PlayerSpawn
 
@@ -211,6 +223,18 @@ Called when the player is processing pre think events. uiFlags is used to skip p
 
 Called when the player is processing post think events.
 
+### [](#playertakedamage)PlayerTakeDamage
+
+**Constant:** `Player::PlayerTakeDamage`
+
+**Signature:** `HookReturnCode PlayerTakeDamageHook( DamageInfo@ pDamageInfo )`
+
+**Availability:** All
+
+**Stop Mode:** `MODULE_HANDLED`
+
+Called when a player takes damage. Note that the victim entity can't be changed at this point.
+
 ### [](#getplayerspawnspot)GetPlayerSpawnSpot
 
 **Constant:** `Player::GetPlayerSpawnSpot`
@@ -239,7 +263,7 @@ Called when a player is spraypainting a decal onto a surface. The given trace re
 
 **Constant:** `Player::PlayerEnteredObserver`
 
-**Signature:** `HookReturnCode PlayerEnteredObserverHook(CBasePlayer@ pPlayer)`
+**Signature:** `HookReturnCode PlayerEnteredObserverHook( CBasePlayer@ pPlayer )`
 
 **Availability:** All
 
@@ -251,7 +275,7 @@ Called when a player enters observer mode.
 
 **Constant:** `Player::PlayerLeftObserver`
 
-**Signature:** `HookReturnCode PlayerLeftObserverHook(CBasePlayer@ pPlayer)`
+**Signature:** `HookReturnCode PlayerLeftObserverHook( CBasePlayer@ pPlayer )`
 
 **Availability:** All
 
@@ -299,7 +323,7 @@ Called when a player fires a weapon's tertiary attack.
 
 **Constant:** `PickupObject::CanCollect`
 
-**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther, bool& out bResult)`
+**Signature:** `HookReturnCode Function( CBaseEntity@ pPickup, CBaseEntity@ pOther, bool& out bResult )`
 
 **Availability:** All
 
@@ -312,7 +336,7 @@ Set bResult to false if the player shouldn't be able to pick up the object.
 
 **Constant:** `PickupObject::Collected`
 
-**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup, CBaseEntity@ pOther)`
+**Signature:** `HookReturnCode Function( CBaseEntity@ pPickup, CBaseEntity@ pOther )`
 
 **Availability:** All
 
@@ -324,7 +348,7 @@ Called when a pickup object is collected by a player.
 
 **Constant:** `PickupObject::Materialize`
 
-**Signature:** `HookReturnCode Function(CBaseEntity@ pPickup)`
+**Signature:** `HookReturnCode Function( CBaseEntity@ pPickup )`
 
 **Availability:** All
 
