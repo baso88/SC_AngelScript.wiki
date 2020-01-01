@@ -257,8 +257,7 @@ Called when the game is trying to find a spawn spot for a player. To specify a s
 
 **Stop Mode:** `CALL_ALL`
 
-Called when a player is spraypainting a decal onto a surface. The given trace result contains the surface information.
-
+Called when a player attempts to spraypaint a decal onto a surface. The given trace result contains the surface information. Set bResult to false if the player shouldn't be able to spray.
 
 ### [](#playerdecal)PlayerDecal
 
