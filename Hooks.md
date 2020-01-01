@@ -127,18 +127,6 @@ Called when a player disconnects. Note that this is only called if the player wa
 
 Called when a player says something in game chat. The SayParameters class can be used to manipulate input and veto the message.
 
-### [](#playerpredecal)PlayerPreDecal
-
-**Constant:** `Player::PlayerPreDecal`
-
-**Signature:** `HookReturnCode Function( CBasePlayer@, const TraceResult& in, bool& out bResult)`
-
-**Availability:** Plugins only
-
-**Stop Mode:** `CALL_ALL`
-
-Called when a player is spraypainting a decal onto a surface. The given trace result contains the surface information.
-
 ### [](#mapchange)MapChange
 
 **Constant:** `Game::MapChange`
@@ -258,6 +246,19 @@ Called when a player takes damage. Note that the victim entity can't be changed 
 **Stop Mode:** `MODULE_HANDLED`
 
 Called when the game is trying to find a spawn spot for a player. To specify a spawn spot (or no spawn spot), set ppEntSpawnSpot to the spot you wish to use, and return `HOOK_HANDLED`. Setting null will cause the game to spawn the player dead.
+
+### [](#playerpredecal)PlayerPreDecal
+
+**Constant:** `Player::PlayerPreDecal`
+
+**Signature:** `HookReturnCode Function( CBasePlayer@, const TraceResult& in, bool& out bResult)`
+
+**Availability:** Plugins only
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a player is spraypainting a decal onto a surface. The given trace result contains the surface information.
+
 
 ### [](#playerdecal)PlayerDecal
 
