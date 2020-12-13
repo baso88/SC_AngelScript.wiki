@@ -2,7 +2,8 @@ This documentation covers some fundamental aspects of scripts in Sven Co-op that
 
 ## [](#built-in-hooks)Built-in hooks
 
-Scripts that are executed by the game have a few standard hooks in it that let you react to state changes in the game. These state changes cover the loading of maps, not gameplay state changes.
+Scripts that are executed by the game have a few standard hooks in it that let you react to state changes in the game. These state changes cover the loading of maps, not gameplay state changes.  
+Note: These methods can not be used in a class or namespace.
 
 ### [](#mapinit)MapInit
 
