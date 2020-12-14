@@ -10,7 +10,7 @@ This class only contains methods.
 ## [](#methods)Methods
 | Methods | Description |
 | --- | --- |
-| void SayText(CBasePlayer@ pTargetPlayer, const string& in szText) |  |
+| void SayText(CBasePlayer@ pTargetPlayer, const string& in szText) | Says text to a specific player. Parameters: Player Handle, Text String. |
 | void SayTextAll(CBasePlayer@ pOriginatingPlayer, const string& in szText) |  |
 | void ClientPrint(CBasePlayer@ pTargetPlayer, HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") |  |
 | void ClientPrintAll(HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") |  |
