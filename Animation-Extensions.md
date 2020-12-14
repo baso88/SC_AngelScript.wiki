@@ -16,8 +16,8 @@ Below are all the Animation Extensions that can be used in the methods above:
 | crowbar | Crowbar |
 | wrench | Pipe Wrench (When winding it up/swinging it) |
 | gren | Grenade |
-| trip | Tripmine |
-| onehanded | Pistol |
+| trip | Tripmine/Satchel/Medkit |
+| onehanded | Pistol/Deagle |
 | python | .357 Magnum |
 | gauss | Gauss |
 | mp5 | MP5 |
