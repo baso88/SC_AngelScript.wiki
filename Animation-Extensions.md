@@ -24,14 +24,14 @@ Below are all the Animation Extensions that can be used in the methods above:
 | rpg | RPG |
 | egon | Egon |
 | squeak | Snarks |
-| hive | Hive Hand |
+| hive | Hive Hand/Barnacle |
 | bow | Crossbow |
 | bowscope | Crossbow (Aiming) |
 | uzis | Double Uzis |
 | uzis_right | Double Uzis (When only shooting/reloading the Right Uzi) |
 | uzis_left | Double Uzis (When only shooting/reloading the Left Uzi) |
 | m16 | M16 |
-| m203 | M16 (When only shooting the Grenade Launcher) |
+| m203 | M16 (When only shooting/reloading the Grenade Launcher) |
 | sniper | Sniper Rifle |
 | sniperscope | Sniper Rifle (Aiming) |
 | saw | M249 |
