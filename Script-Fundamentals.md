@@ -2,16 +2,19 @@ This documentation covers some fundamental aspects of scripts in Sven Co-op that
 
 ## [](#built-in-hooks)Built-in hooks
 
-Scripts that are executed by the game have a few standard hooks in it that let you react to state changes in the game. These state changes cover the loading of maps, not gameplay state changes.  
-Note: These methods can not be used in a class or namespace.
+Scripts that are executed by the game have a few standard hooks in it that let you react to state changes in the game. These state changes cover the loading of maps, not gameplay state changes.
 
-### [](#mapinit)MapInit
+**Note: These methods can not be used inside a class or namespace.**
+
+***
+
+## [](#mapinit)MapInit
 
 When a new map is started, all scripts are initialized by calling their MapInit function.
 
 It has the following signature:
 
-```
+```cpp
 void MapInit()
 {
 	// Code here
@@ -26,13 +29,33 @@ For this reason, if you want to trigger entities, either use MapStart, or use th
 
 If you're writing a map script and have any hooks you want to register, MapInit is where you should do it. It isn't required, but it's guaranteed to happen before any hooks are called.
 
-### [](#mapactivate)MapActivate
+## [](#mapactivate)MapActivate
 
-Like MapInit, only called after all mapper placed entities have been activated and the sound list has been written.
+Like MapInit, only called after all mapper placed entities have been activated and the sound list has been written.  
+It has the following signature:
 
-### [](#mapstart)MapStart
+```cpp
+void MapActivate()
+{
+	// Code here
+}
+```
+From this point onwards you are unable to register entities, or precache anything else as the sound list and resource list are already written and are ready to be sent to the player as soon as they connect.
 
-Called after 0.1 seconds of game activity, this is used to simplify the triggering on map start. Think of it as trigger_auto, only as a script function.
+## [](#mapstart)MapStart
+
+Called after 0.1 seconds of game activity, this is used to simplify the triggering on map start.  
+Think of it as trigger_auto, only as a script function.  
+It has the following signature:
+
+```cpp
+void MapStart()
+{
+	// Code here
+}
+```
+
+***
 
 ## [](#console-commands)Console commands
 
