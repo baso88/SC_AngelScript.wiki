@@ -17,7 +17,7 @@ Below are all the Animation Extensions that can be used in the methods above:
 | wrench | Pipe Wrench (When winding it up/swinging it) |
 | gren | Grenade |
 | trip | Tripmine/Satchel/Medkit |
-| onehanded | Pistol/Deagle |
+| onehanded | Pistol/Deagle/Single Uzi |
 | python | .357 Magnum |
 | gauss | Gauss |
 | mp5 | MP5 |
