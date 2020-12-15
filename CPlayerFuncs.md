@@ -16,6 +16,12 @@ This class only contains methods.
 | AdminLevel_t StringToAdminLevel(const string& in szString) const | Converts a string containing one of AdminLevelToString's return values to an admin level. Returns ADMIN_NO if the string cannot be converted to a suitable constant. Parameters: String. |
 | string AdminLevelToString(const AdminLevel_t adminLevel) const | Converts the admin level to a string. If the level is an invalid value, an empty string is returned. Parameters: Admin Level (See [Admin Level](https://baso88.github.io/SC_AngelScript/docs/AdminLevel_t.htm) enum). |
 
+### [](#bots)Bots
+| Methods | Description |
+| --- | --- |
+| CBasePlayer@ CreateBot(const string& in szName) | Creates a bot with the given name. Parameters: Name String. |
+| void BotDisconnect(CBasePlayer@ pBot) | Disconnects the bot. This will call ClientDisconnect and removes the entity. Do not use the entity after this call. Parameters: Bot Player Handle. |
+
 ### [](#saytext)SayText
 | Methods | Description |
 | --- | --- |
@@ -38,14 +44,23 @@ This class only contains methods.
 ### [](#hudelements)HudElements
 | Methods | Description |
 | --- | --- |
-| void HudCustomSprite(CBasePlayer@ pTargetPlayer, const HUDSpriteParams& in params) | Shows a custom HUD sprite to a given player or to all players if pTargetPlayer is not specified. |
-| void HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to a given player. |
-| void HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to all players. |
-| void HudNumDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom numeric display to a given player or to all players if pTargetPlayer is not specified. |
-| void HudTimeDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom time display to a given player or to all players if pTargetPlayer is not specified. |
-| void HudToggleElement(CBasePlayer@ pTargetPlayer, uint8 iChannel, bool fVisible) | Shows or hides HUD element occupying a given channel. |
-| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) | Updates value of a custom numberic display. |
-| void HudUpdateTime(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flTime) | Updates value of a custom time display. |
+| void HudCustomSprite(CBasePlayer@ pTargetPlayer, const HUDSpriteParams& in params) | Shows a custom HUD sprite to a given player or to all players if pTargetPlayer is not specified. Parameters: Target Player Handle, HUD Sprite Params (See [HUDSpriteParams](https://baso88.github.io/SC_AngelScript/docs/HUDSpriteParams.htm) class). |
+| void HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to a given player. Parameters: Target Player Handle, HUD Text Params (See [HUDTextParams](https://baso88.github.io/SC_AngelScript/docs/HUDTextParams.htm) class), Message String. |
+| void HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to all players. Parameters: HUD Text Params (See [HUDTextParams](https://baso88.github.io/SC_AngelScript/docs/HUDTextParams.htm) class), Message String. |
+| void HudNumDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom numeric display to a given player or to all players if pTargetPlayer is not specified. Parameters: Target Player Handle, HUD Numerical Display Params (See [HUDNumDisplayParams](https://baso88.github.io/SC_AngelScript/docs/HUDNumDisplayParams.htm) class) |
+| void HudTimeDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom time display to a given player or to all players if pTargetPlayer is not specified. Parameters: Target Player Handle, HUD Numerical Display Params (See [HUDNumDisplayParams](https://baso88.github.io/SC_AngelScript/docs/HUDNumDisplayParams.htm) class) |
+| void HudToggleElement(CBasePlayer@ pTargetPlayer, uint8 iChannel, bool fVisible) | Shows or hides HUD element occupying a given channel. Parameters: Target Player Handle, Channel Integer, Visible Bool. |
+| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) | Updates value of a custom numberic display. Parameters: Target Player Handle, Channel Integer, Value Float. |
+| void HudUpdateTime(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flTime) | Updates value of a custom time display. Parameters: Target Player Handle, Channel Integer, Time Float. |
+
+### [](#player-screen-effects)Player Screen Effects
+| Methods | Description |
+| --- | --- |
+| void ConcussionEffect(CBaseEntity@ pEntity, float amplitude, float frequency, float fadeTime) | Applies concussion effect to a given player. Parameters: Player Entity Handle, Amplitude Float, Frequency Float, Fade Out Time Float. |
+| void ScreenFade(CBaseEntity@ pEntity, const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) | Fades the screen of a given player to a given color. Parameters: Player Entity Handle, Color Vector, Fade Out Time Float, Fade Hold Time, Color Brightness Alpha Integer, Flags Integer (See [FFade](https://baso88.github.io/SC_AngelScript/docs/FFADE.htm) enum). |
+| void ScreenFadeAll(const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) | Fades the screen of all players to a given color. Parameters: Color Vector, Fade Out Time Float, Fade Hold Time, Color Brightness Alpha Integer, Flags Integer (See [FFade](https://baso88.github.io/SC_AngelScript/docs/FFADE.htm) enum). |
+| void ScreenShake(const Vector& in center, float amplitude, float frequency, float duration, float radius) | Shakes the screen for players near a certain location. Parameters: Center Vector, Amplitude Float, Frequency Float, Duration Float, Radius Float. |
+| void ScreenShakeAll(const Vector& in center, float amplitude, float frequency, float duration) | Shakes the screen for all players. Parameters: Center Vector, Amplitude Float, Frequency Float, Duration Float, Radius Float. |
 
 ### [](#printkeybindingstring)PrintKeyBindingString
 | Methods | Description |
@@ -60,7 +75,6 @@ This class only contains methods.
 | bool IsSpawnPointOccupied(CBaseEntity@ pSpawnEnt) |  |
 | bool IsSpawnPointValid(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) |  |
 | bool SpawnPointFilterPasses(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) |  |
-| CBasePlayer@ CreateBot(const string& in szName) |  |
 | CBasePlayer@ FindPlayerByIndex(int index) | Finds a player by index. Parameters: Index Integer |
 | CBasePlayer@ FindPlayerByName(const string& in szName, bool bCaseSensitive = true) |  |
 | float SharedRandomFloat(uint iRandomSeed, float iLow, float iHigh) |  |
@@ -68,11 +82,5 @@ This class only contains methods.
 | int GetNumPlayers() const |  |
 | int SharedRandomLong(uint iRandomSeed, int iLow, int iHigh) |  |
 | void ApplyMapCfgToPlayer(CBasePlayer@ pPlayer, bool fReEquip = false) |  |
-| void BotDisconnect(CBasePlayer@ pBot) |  |
-| void ConcussionEffect(CBaseEntity@ pEntity, float amplitude, float frequency, float fadeTime) |  |
 | void RespawnAllPlayers(bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
 | void RespawnPlayer(CBasePlayer@ pPlayer, bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
-| void ScreenFade(CBaseEntity@ pEntity, const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) |  |
-| void ScreenFadeAll(const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) |  |
-| void ScreenShake(const Vector& in center, float amplitude, float frequency, float duration, float radius) |  |
-| void ScreenShakeAll(const Vector& in center, float amplitude, float frequency, float duration) |  |
