@@ -29,6 +29,7 @@ This class only contains methods.
 | void SayTextAll(CBasePlayer@ pOriginatingPlayer, const string& in szText) | Says text to all players. Parameters: Originating Player Handle, Text String. |
 
 ### [](#clientprint)ClientPrint
+**Note: Do not use szLine parameters.**
 | Methods | Description |
 | --- | --- |
 | void CenterPrintAll(const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") | Prints one or more messages centered on the HUD of all players. Parameters: Message String (1st Line), Message String (2nd Line), Message String (3rd Line), Message String (4th Line), Message String (5th Line). |
