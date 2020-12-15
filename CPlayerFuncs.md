@@ -50,7 +50,7 @@ This class only contains methods.
 | void HudNumDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom numeric display to a given player or to all players if pTargetPlayer is not specified. Parameters: Target Player Handle, HUD Numerical Display Params (See [HUDNumDisplayParams](https://baso88.github.io/SC_AngelScript/docs/HUDNumDisplayParams.htm) class) |
 | void HudTimeDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom time display to a given player or to all players if pTargetPlayer is not specified. Parameters: Target Player Handle, HUD Numerical Display Params (See [HUDNumDisplayParams](https://baso88.github.io/SC_AngelScript/docs/HUDNumDisplayParams.htm) class) |
 | void HudToggleElement(CBasePlayer@ pTargetPlayer, uint8 iChannel, bool fVisible) | Shows or hides HUD element occupying a given channel. Parameters: Target Player Handle, Channel Integer, Visible Bool. |
-| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) | Updates value of a custom numberic display. Parameters: Target Player Handle, Channel Integer, Value Float. |
+| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) | Updates value of a custom numeric display. Parameters: Target Player Handle, Channel Integer, Value Float. |
 | void HudUpdateTime(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flTime) | Updates value of a custom time display. Parameters: Target Player Handle, Channel Integer, Time Float. |
 
 ### [](#player-screen-effects)Player Screen Effects
