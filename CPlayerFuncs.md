@@ -9,21 +9,49 @@ This class only contains methods.
 
 ## [](#methods)Methods
 
-### Admin Level
+### [](#admin-level)Admin Level
 | Methods | Description |
 | --- | --- |
 | AdminLevel_t AdminLevel(CBasePlayer@ pPlayer) const | Returns the admin level for a given player. Parameters: Player Handle. |
 | AdminLevel_t StringToAdminLevel(const string& in szString) const | Converts a string containing one of AdminLevelToString's return values to an admin level. Returns ADMIN_NO if the string cannot be converted to a suitable constant. Parameters: String. |
 | string AdminLevelToString(const AdminLevel_t adminLevel) const | Converts the admin level to a string. If the level is an invalid value, an empty string is returned. Parameters: Admin Level (See [Admin Level](https://baso88.github.io/SC_AngelScript/docs/AdminLevel_t.htm) enum). |
 
-### SayText
+### [](#saytext)SayText
 | Methods | Description |
 | --- | --- |
 | void SayText(CBasePlayer@ pTargetPlayer, const string& in szText) | Says text to a specific player. Parameters: Player Handle, Text String. |
 | void SayTextAll(CBasePlayer@ pOriginatingPlayer, const string& in szText) | Says text to all players. Parameters: Originating Player Handle, Text String. |
-### ClientPrint
+
+### [](#clientprint)ClientPrint
 | Methods | Description |
 | --- | --- |
+| void CenterPrintAll(const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") | Prints one or more messages centered on the HUD of all players. Parameters: Message String (1st Line), Message String (2nd Line), Message String (3rd Line), Message String (4th Line), Message String (5th Line). |
+| void ClientPrint(CBasePlayer@ pTargetPlayer, HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") | Prints one or more messages on the HUD of the given player. Parameters: Target Player Handle, Message Destination (See [HUD](https://github.com/baso88/SC_AngelScript/wiki/HUD) enum), Message String (1st Line), Message String (2nd Line), Message String (3rd Line), Message String (4th Line), Message String (5th Line). |
+| void ClientPrintAll(HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") | Prints one or more messages on the HUD of all players. Parameters: Message Destination (See [HUD](https://github.com/baso88/SC_AngelScript/wiki/HUD) enum), Message String (1st Line), Message String (2nd Line), Message String (3rd Line), Message String (4th Line), Message String (5th Line). |
+
+### [](#showmessage)ShowMessage
+| Methods | Description |
+| --- | --- |
+| void ShowMessage(CBasePlayer@ pTargetPlayer, const string& in szString) | Shows a message to the given player. |
+| void ShowMessageAll(const string& in szString) | Shows a message to all players. |
+
+### [](#hudelements)HudElements
+| Methods | Description |
+| --- | --- |
+| void HudCustomSprite(CBasePlayer@ pTargetPlayer, const HUDSpriteParams& in params) | Shows a custom HUD sprite to a given player or to all players if pTargetPlayer is not specified. |
+| void HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to a given player. |
+| void HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage) | Shows a HUD message to all players. |
+| void HudNumDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom numeric display to a given player or to all players if pTargetPlayer is not specified. |
+| void HudTimeDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) | Shows a custom time display to a given player or to all players if pTargetPlayer is not specified. |
+| void HudToggleElement(CBasePlayer@ pTargetPlayer, uint8 iChannel, bool fVisible) | Shows or hides HUD element occupying a given channel. |
+| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) | Updates value of a custom numberic display. |
+| void HudUpdateTime(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flTime) | Updates value of a custom time display. |
+
+### [](#printkeybindingstring)PrintKeyBindingString
+| Methods | Description |
+| --- | --- |
+| void PrintKeyBindingString(CBasePlayer@ pPlayer, const string& in szString) | Prints a string containing key bindings to the screen of the given player. |
+| void PrintKeyBindingStringAll(const string& in szString) | Prints a string containing key bindings to the screen of all players. |
 
 | Methods | Description |
 | --- | --- |
@@ -41,26 +69,10 @@ This class only contains methods.
 | int SharedRandomLong(uint iRandomSeed, int iLow, int iHigh) |  |
 | void ApplyMapCfgToPlayer(CBasePlayer@ pPlayer, bool fReEquip = false) |  |
 | void BotDisconnect(CBasePlayer@ pBot) |  |
-| void CenterPrintAll(const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") |  |
-| void ClientPrint(CBasePlayer@ pTargetPlayer, HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") | Prints one or more messages on the HUD of the given player. Parameters: Target Player Handle, Message Destination (See [HUD](https://github.com/baso88/SC_AngelScript/wiki/HUD) enum), Message String (1st Line), Message String (2nd Line), Message String (3rd Line), Message String (4th Line), Message String (5th Line). |
-| void ClientPrintAll(HUD iMsgDest, const string& in szMessage, const string& in szLine2 = "", const string& in szLine3 = "", const string& in szLine4 = "", const string& in szLine5 = "") |  |
 | void ConcussionEffect(CBaseEntity@ pEntity, float amplitude, float frequency, float fadeTime) |  |
-| void HudCustomSprite(CBasePlayer@ pTargetPlayer, const HUDSpriteParams& in params) |  |
-| void HudMessage(CBasePlayer@ pTargetPlayer, const HUDTextParams& in textParams, const string& in szMessage) |  |
-| void HudMessageAll(const HUDTextParams& in textParams, const string& in szMessage) |  |
-| void HudNumDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) |  |
-| void HudTimeDisplay(CBasePlayer@ pTargetPlayer, const HUDNumDisplayParams& in params) |  |
-| void HudToggleElement(CBasePlayer@ pTargetPlayer, uint8 iChannel, bool fVisible) |  |
-| void HudUpdateNum(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flValue) |  |
-| void HudUpdateTime(CBasePlayer@ pTargetPlayer, uint8 iChannel, float flTime) |  |
-| void PrintKeyBindingString(CBasePlayer@ pPlayer, const string& in szString) |  |
-| void PrintKeyBindingStringAll(const string& in szString) |  |
 | void RespawnAllPlayers(bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
 | void RespawnPlayer(CBasePlayer@ pPlayer, bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
-
 | void ScreenFade(CBaseEntity@ pEntity, const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) |  |
 | void ScreenFadeAll(const Vector& in color, float fadeTime, float fadeHold, int alpha, int flags) |  |
 | void ScreenShake(const Vector& in center, float amplitude, float frequency, float duration, float radius) |  |
 | void ScreenShakeAll(const Vector& in center, float amplitude, float frequency, float duration) |  |
-| void ShowMessage(CBasePlayer@ pTargetPlayer, const string& in szString) |  |
-| void ShowMessageAll(const string& in szString) |  |
