@@ -69,13 +69,23 @@ This class only contains methods.
 | void PrintKeyBindingString(CBasePlayer@ pPlayer, const string& in szString) | Prints a string containing key bindings to the screen of the given player. |
 | void PrintKeyBindingStringAll(const string& in szString) | Prints a string containing key bindings to the screen of all players. |
 
+### [](#respawn)Respawn
+| Methods | Description |
+| --- | --- |
+| void RespawnAllPlayers(bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) | Relocates all players to active spawn points. If a player is dead and fRespawnDeadPlayers is true, the player is respawned. |
+| void RespawnPlayer(CBasePlayer@ pPlayer, bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) | Relocates the given player to an active spawn point. If the player is dead and fRespawnDeadPlayers is true, the player is respawned. |
+
+### [](#spawn-point)SpawnPoint
+| Methods | Description |
+| --- | --- |
+| bool IsSpawnPointOccupied(CBaseEntity@ pSpawnEnt) | Returns whether the given spawn point entity is occupied. |
+| bool IsSpawnPointValid(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) | Returns whether the given spawn point is valid for the given player. |
+| bool SpawnPointFilterPasses(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) | Returns whether the given player passes the given spawn point's filter. |
+
 | Methods | Description |
 | --- | --- |
 | bool CheatsAllowed(CBasePlayer@ pPlayer, const string& in szCheatName, bool fMustBeAlive = true) const |  |
 | bool GetNextBestWeapon(CBasePlayer@ pPlayer, CBasePlayerItem@ pCurrentWeapon) |  |
-| bool IsSpawnPointOccupied(CBaseEntity@ pSpawnEnt) |  |
-| bool IsSpawnPointValid(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) |  |
-| bool SpawnPointFilterPasses(CBaseEntity@ pSpawnEnt, CBaseEntity@ pPlayer) |  |
 | CBasePlayer@ FindPlayerByIndex(int index) | Finds a player by index. Parameters: Index Integer |
 | CBasePlayer@ FindPlayerByName(const string& in szName, bool bCaseSensitive = true) |  |
 | float SharedRandomFloat(uint iRandomSeed, float iLow, float iHigh) |  |
@@ -83,5 +93,3 @@ This class only contains methods.
 | int GetNumPlayers() const |  |
 | int SharedRandomLong(uint iRandomSeed, int iLow, int iHigh) |  |
 | void ApplyMapCfgToPlayer(CBasePlayer@ pPlayer, bool fReEquip = false) |  |
-| void RespawnAllPlayers(bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
-| void RespawnPlayer(CBasePlayer@ pPlayer, bool fMoveLivingPlayers = true, bool fRespawnDeadPlayers = false) |  |
