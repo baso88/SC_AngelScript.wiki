@@ -3,7 +3,7 @@
 * Added `SetClassificationSpecial()` to fix issue with AngelScript crashing the game due to `SetClassification()`'s default arguments not being handled when registered.
 * Class CString now has a `Tokenize()` function to mirror the C++ `strtok()` function:
   * Includes thread safety.
-  * This is designed to be used in a `white` loop.
+  * This is designed to be used in a `while` loop.
   * Each call to `Tokenize()` with your delimiter character/string will return the next token string.
   * If your delimiter isn't found the whole string is returned as the only token.
   * Once the last token has been returned constant NO_MORE_TOKENS will be returned and resets the position of the last token to zero.
