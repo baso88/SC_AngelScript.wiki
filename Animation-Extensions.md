@@ -25,7 +25,7 @@ Below are all the Animation Extensions that can be used in the methods above:
 | egon | Egon |
 | squeak | Snarks |
 | hive | Hive Hand/Barnacle |
-| bow | Crossbow |
+| bow | Crossbow/Shockrifle |
 | bowscope | Crossbow (Aiming) |
 | uzis | Double Uzis |
 | uzis_right | Double Uzis (When only shooting/reloading the Right Uzi) |
