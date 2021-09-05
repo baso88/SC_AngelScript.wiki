@@ -46,7 +46,7 @@ void DoSomethingWithStoredEntity()
 {
 	if( g_hHandle )
 	{
-		CBaseEntity@ pEntity = g_hHandle;
+		CBaseEntity@ pEntity = g_hHandle.GetEntity();
 
 		//Do something here
 	}
