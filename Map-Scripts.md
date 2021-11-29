@@ -45,7 +45,7 @@ There are a few console commands that apply to map scripts:
 Most of the API is available for map scripts to use, but there are a few things that are exclusive to them:
 
 *   Entity user data: only map scripts can use this to avoid plugins altering the behavior of map scripts.
-*   Custom entities: only map scripts can define and use custom entities. This is both to avoid plugins from altering the gameplay of a map, and to avoid creating problems when plugins are (re)loaded while a map is active.
+*   Custom entities: both map scripts and plugins can define and use custom entities. In the past this used to be available only for map scripts to avoid plugins from altering the gameplay of a map, and to avoid creating problems when plugins are (re)loaded while a map is active, this is no longer the case.
 *   Entity loader: since this behaves like the map loading process, only map scripts can access it to prevent plugins from altering gameplay.
 *   map and map temp directories in the filesystem: Ability to read/write files in these directories is restricted to map scripts.
 *   trigger_script
