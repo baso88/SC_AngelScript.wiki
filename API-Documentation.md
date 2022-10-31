@@ -56,3 +56,4 @@ API documentation is available here.
 | [KeyValueBuffer](KeyValueBuffer) | Buffer that stores key value pairs. |
 | [TE_BOUNCE](TE_BOUNCE) | Sounds to play when using [CEntityFuncs::EjectBrass](EntityFuncs#ejectbrass). |
 | [Materials](Materials) | Material types used by breakables. |
+| [Default Ammo Types](Default-Ammo-Types) | Default Ammo Types used by the game. |
