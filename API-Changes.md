@@ -21,3 +21,4 @@ These pages cover Sven Co-op Angelscript API changes.
 | [Sven Co-op 5.23](API-Changes-SC-5.23) | 24/Dec/2020 | 2.34.0 |
 | [Sven Co-op 5.24](API-Changes-SC-5.24) | 24/Jan/2021 | 2.34.0 |
 | [Sven Co-op 5.25](API-Changes-SC-5.25) | 11/Sep/2021 | 2.34.0 |
+| Sven Co-op 5.26 | TBA | 2.36.1 |
