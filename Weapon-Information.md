@@ -1,4 +1,4 @@
-You can assign custom weapons information about its functionality by defining the function `bool GetItemInfo( ItemInfo& out info )` inside the weapon class.  
+You can assign custom weapons information about its functionality by defining the function `bool GetItemInfo(ItemInfo& out info)` inside the weapon class.  
 
 # [](#iteminfo-contents)ItemInfo Contents
 Convers the full contents of `ItemInfo`.
