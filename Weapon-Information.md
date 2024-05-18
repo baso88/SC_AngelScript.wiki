@@ -16,7 +16,7 @@ Convers the full contents of `ItemInfo`.
 | int iMaxClip _**(2)**_   | Weapon's primary ammo max clip contents.                                                      |
 
 _**(1)**_ _The function `CItemRegistry::GetIdForName(string)` be used to automatically assign the weapon's ID._  
-_**(2)**_ _Assigning Secondary ammo clips requires direct assignment of `CBasePlayerWeapon::m_iClip2`._  
+_**(2)**_ _Assigning Secondary ammo clips requires directly setting `CBasePlayerWeapon::m_iClip2` to a value._  
 
 | ItemInfo Functions                           | Description                                                           |
 |----------------------------------------------|-----------------------------------------------------------------------|
