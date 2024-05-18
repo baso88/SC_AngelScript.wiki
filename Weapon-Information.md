@@ -10,7 +10,7 @@ Convers the full contents of `ItemInfo`.
 | int iAmmo2Drop           | Amount of secondary ammo dropped. (Player won't drop anything below this value).              |
 | int iSlot                | Assigns a slot for the Weapon. Any value between 0 and 9 (9 is a hidden weapon slot).         |
 | int iPosition            | Weapon position in the assigned slot. Any value between 0 and 24 (Most slots have positions 0 to 3 covered by the game's weapons). |
-| int iFlags               | Weapon [flags](itemflag-contents)                                                             |
+| int iFlags               | Weapon [flags](#itemflag-contents)                                                             |
 | int iWeight              | Weapon's importance when autoselecting                                                        |
 | int iId _**(1)**_        | Weapon's id                                                                                   |
 | int iMaxClip _**(2)**_   | Weapon's primary ammo max clip contents.                                                      |
