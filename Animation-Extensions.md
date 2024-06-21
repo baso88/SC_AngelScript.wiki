@@ -21,6 +21,7 @@ Below are all the Animation Extensions that can be used in the methods above:
 | python | .357 Magnum |
 | gauss | Gauss |
 | mp5 | MP5 |
+| shotgun | Shotgun |
 | rpg | RPG |
 | egon | Egon |
 | squeak | Snarks |
