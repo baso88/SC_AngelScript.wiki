@@ -36,3 +36,4 @@ Below are all the Animation Extensions that can be used in the methods above:
 | sniper | Sniper Rifle |
 | sniperscope | Sniper Rifle (Aiming) |
 | saw | M249 |
+| minigun | Minigun |
