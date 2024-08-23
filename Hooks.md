@@ -161,7 +161,7 @@ Called when a new entity is created. At this point the entity is not spawned yet
 
 **Stop Mode:** `CALL_ALL`
 
-Called when a player (re)spawns.
+Called when a player (re)spawns. Player render settings and equipment changes are unavailable at this point.
 
 ### [](#playercanrespawn)PlayerCanRespawn
 
