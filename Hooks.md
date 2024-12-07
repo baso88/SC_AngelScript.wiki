@@ -131,7 +131,7 @@ Called when a player says something in game chat. The SayParameters class can be
 
 **Constant:** `Game::MapChange`
 
-**Signature:** `HookReturnCode Function()`
+**Signature:** `HookReturnCode Function( const string& in szNextMap )`
 
 **Availability:** All
 
