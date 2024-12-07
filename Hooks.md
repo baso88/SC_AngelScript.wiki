@@ -29,7 +29,7 @@ CModuleHookManager g_Hooks;
 Registering a hook is done as follows:
 
 ```
-HookReturnCode MapChange()
+HookReturnCode MapChange( const string& in szNextMap )
 {
 	// Handle map change
 }
@@ -367,3 +367,52 @@ Called when a pickup object is collected by a player.
 **Stop Mode:** `CALL_ALL`
 
 Called when a pickup object materializes.
+
+### [](#weaponreloadhook)WeaponReloadHook
+
+**Constant:** `Weapon::WeaponReloadHook`
+
+**Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer, CBasePlayerWeapon@ pWeapon )`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called a player reloads a weapon (or calls BaseClass::Reload()).
+
+### [](#monsterkilledhook)MonsterKilledHook
+
+**Constant:** `Monster::MonsterKilledHook`
+
+**Signature:** `HookReturnCode Function( CBaseMonster@ pMonster, CBaseEntity@ pAttacker, int iGib )`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a monster is killed (This hook isn't called for monster_sentry/monster_barnacle).  
+This hook may have spam issues.
+
+### [](#monstertakedamagehook)MonsterTakeDamageHook
+
+**Constant:** `Monster::MonsterTakeDamage`
+
+**Signature:** `HookReturnCode Function( DamageInfo@ pDamageInfo )`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a monster takes damage.
+
+### [](#playerrevivedhook)PlayerRevivedHook
+
+**Constant:** `Player::PlayerRevived`
+
+**Signature:** `HookReturnCode Function( CBasePlayer@ pPlayer )`
+
+**Availability:** All
+
+**Stop Mode:** `CALL_ALL`
+
+Called when a player is revived. At this point all the revival process is finished.
