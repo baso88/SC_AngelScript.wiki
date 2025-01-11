@@ -8,7 +8,7 @@ Please consult the [Angelscript manual](http://www.angelcode.com/angelscript/sdk
 
 Some tutorials that cover Angelscript itself are available [here](http://angelscript.pbworks.com/w/page/100522576/Tutorials).
 
-Auto-generated HTML documentation for the Sven Co-op Angelscript API is available [here](http://baso88.github.io/SC_AngelScript/docs/).
+Auto-generated HTML documentation for the Sven Co-op Angelscript API is available [here](https://r4to0.github.io/asautodocs/docs/).
 
 ## Table of Contents
 
