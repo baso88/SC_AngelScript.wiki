@@ -390,7 +390,7 @@ Called a player reloads a weapon (or calls BaseClass::Reload()).
 
 **Stop Mode:** `CALL_ALL`
 
-Called when a monster is killed (This hook isn't called for monster_sentry/monster_barnacle).  
+Called when a monster is killed (This hook isn't called for monster_sentry/monster_barnacle/monster_leech/monster_nihilanth).  
 This hook may have spam issues.
 
 ### [](#monstertakedamagehook)MonsterTakeDamageHook
